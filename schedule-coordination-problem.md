@@ -3,6 +3,80 @@ _Author: David Santiago Ortiz Almanza_
 
 ## Interview Structure
 
+* **Introduction**
+
+   * Could you please confirm your understanding and agreement for this interview to be recorded for analysis and research purposes?
+      * **Purpose:** To ensure informed consent and legal compliance for recording the interview.
+
+* **Background Information**
+
+   * Can you tell me about your current role or field of study and how it influences your daily schedule?
+      * **Purpose:** To understand the interviewee's professional or academic context and how it impacts their scheduling needs.
+
+   * What does a typical day or week look like for you in terms of work, study, and personal commitments?
+      * **Purpose:** To gain insight into the interviewee's daily routines and time management challenges
+
+* **Scheduling Habits and Challenges**
+
+   * How frequently do you need to organize meetings or activities with others, and what types of events are these usually?
+      * **Purpose:** To assess the frequency and nature of the interviewee's scheduling interactions with others.
+
+   * What are some common obstacles you encounter when trying to align your schedule with others?
+      * **Purpose:** To identify specific scheduling challenges and conflicts the interviewee faces.
+
+
+* **Current Tools and Methods**
+
+   * What specific tools, apps, or methods do you rely on to manage your calendar and plan meetings?
+      * **Purpose:** To discover what scheduling tools the interviewee currently uses and their dependency on them.
+
+   * Can you describe a situation where your current scheduling method worked particularly well or failed to meet your needs?
+      * **Purpose:** To evaluate the effectiveness and limitations of the interviewee's current scheduling methods.
+
+
+* **Specific Difficulties**
+
+   * Can you recall a time when finding a common free time with a group was particularly difficult? How did you resolve it? 
+      * **Purpose:** To learn about the interviewee's problem-solving strategies in complex scheduling scenarios.
+
+
+* **Digital Tool Experience**
+
+   * Which features of the digital tools you've used for scheduling do you appreciate the most, and why?
+      * **Purpose:** To identify valued functionalities in existing scheduling tools and understand their appeal.
+
+   * What limitations or frustrations have you experienced with these digital scheduling tools?
+      * **Purpose:** To pinpoint shortcomings in current digital scheduling solutions from the user's perspective.
+
+
+* **Privacy and Sharing Preferences**
+
+   * What are your main concerns regarding privacy when sharing your calendar or availability online?
+      * **Purpose:** To gauge privacy concerns and preferences in the context of online schedule sharing.
+
+
+* **Desired Features in a Scheduling Solution**
+
+   * What are the top three features you wish to see in a scheduling tool that you believe would significantly improve your experience?
+      * **Purpose:** To identify key features that could enhance user satisfaction with scheduling tools.
+
+
+* **Integration and Collaboration**
+
+   * Would you find it useful if a scheduling tool allowed for direct collaboration within the platform, such as shared notes or meeting agendas?
+      * **Purpose:**  To explore interest in collaborative features within scheduling platforms for enhanced group coordination.
+
+
+* **Willingness to Adopt New Solutions**
+
+   * What would motivate you to switch to or try out a new scheduling application?
+      * **Purpose:** To understand incentives and motivations that could drive adoption of a new scheduling tool.
+
+* **Conclusion and Next Steps**
+
+   * Is there anything else you'd like to share about your experiences or needs regarding scheduling and time management that we haven't covered?
+      * **Purpose:** To ensure all relevant topics have been discussed and to gather any additional insights the interviewee may have.
+
 ## Interview Summary
 
 ## Insights
