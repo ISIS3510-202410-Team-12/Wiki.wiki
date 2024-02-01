@@ -4,7 +4,7 @@ _Author: Lucciano Franco Márquez_
 
 ## Interview Structure
 
-* Experiencias personales
+### Experiencias personales
   - **Pregunta 1:** ¿Puedes compartir una experiencia personal cuando eras nuevo en el campus?
      - *Objetivo:* Recopilar experiencias específicas de los recién llegados al campus para identificar patrones comunes y desafíos clave relacionados con la orientación.
 
