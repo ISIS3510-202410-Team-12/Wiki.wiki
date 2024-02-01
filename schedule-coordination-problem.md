@@ -77,7 +77,13 @@ _Author: David Santiago Ortiz Almanza_
    * Is there anything else you'd like to share about your experiences or needs regarding scheduling and time management that we haven't covered?
       * **Purpose:** To ensure all relevant topics have been discussed and to gather any additional insights the interviewee may have.
 
+## Full Interview
+
+https://github.com/ISIS3510-202410-Team-12/Wiki/assets/69651671/a6645f51-43d2-44de-a90c-52e88206839d
+
 ## Interview Summary
+
+https://github.com/ISIS3510-202410-Team-12/Wiki/assets/69651671/338934df-1f94-42ee-99a1-6901eb8c1b85
 
 ## Insights
 
