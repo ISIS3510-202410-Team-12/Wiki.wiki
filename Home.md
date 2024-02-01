@@ -19,6 +19,7 @@
 # Table of Content
 
 1. **Sprint 1**
+   * [MS1](https://github.com/ISIS3510-202410-Team-12/Wiki/wiki/Sprint-1-%E2%80%90-MS1)
    * [MS2](https://github.com/ISIS3510-202410-Team-12/Wiki/wiki/Sprint-1-%E2%80%90-MS2)
  
 
