@@ -2,11 +2,11 @@
 _Click on each problem for content detail_
 
 * [Schedule Coordination Problem](schedule-coordination-problem)
-*
+* [University Gastronomic Offer Problem](university-gastronomic-offer-problem)
 *
 *
 # Journey Maps
 
 ## [Journey Map 1]
 
-## [Joruney Map 2]
+## [Journey Map 2]
