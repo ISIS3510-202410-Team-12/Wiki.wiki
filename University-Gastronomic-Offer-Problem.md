@@ -1,12 +1,103 @@
 # Interview 1 
 
+_Author: Juan Esteban Cuellar Argotty_
+
 ## Interview Structure
+
+### Conocimiento del Entrevistado
+- **Pregunta 1:** ¿Podrías contarnos un poco sobre ti y tu relación con la universidad?
+  - *Objetivo:* Establecer un contexto sobre el entrevistado y su vinculación con la comunidad universitaria.
+
+- **Pregunta 2:** ¿Con qué frecuencia visitas los establecimientos gastronómicos dentro o alrededor de la universidad?
+  - *Objetivo:* Entender el nivel de familiaridad y frecuencia de uso de los servicios gastronómicos por parte del entrevistado.
+
+### Comprensión del Problema
+- **Pregunta 3:** En tu experiencia, ¿cuáles son los principales desafíos al buscar opciones gastronómicas en la universidad?
+  - *Objetivo:* Identificar los problemas específicos que enfrentan los usuarios al buscar opciones para comer.
+
+- **Pregunta 4:** ¿Cómo sueles descubrir nuevos lugares para comer cerca de la universidad?
+  - *Objetivo:* Comprender los métodos actuales que los usuarios emplean para encontrar nuevas opciones gastronómicas.
+
+### Necesidades y Preferencias de los Usuarios
+- **Pregunta 5:** Si tuvieras una herramienta que te ayudara a descubrir opciones gastronómicas, ¿qué características considerarías esenciales?
+  - *Objetivo:* Recoger información sobre las funcionalidades y características deseadas en una posible solución.
+
+- **Pregunta 6:** ¿Qué importancia le das a aspectos como la variedad de opciones, precios, valoraciones y comentarios de otros usuarios?
+  - *Objetivo:* Priorizar las características según las necesidades y preferencias de los usuarios.
+
+### Características Deseadas en la Solución
+- **Pregunta 7:** ¿Cómo te gustaría que fuera la experiencia de usuario al utilizar una aplicación para descubrir lugares gastronómicos?
+  - *Objetivo:* Obtener insights sobre el diseño y la usabilidad deseada para la aplicación.
+
+- **Pregunta 8:** ¿Considerarías útil una función de recomendaciones personalizadas basada en tus preferencias y hábitos anteriores?
+  - *Objetivo:* Evaluar el interés en funcionalidades avanzadas como la personalización y las recomendaciones inteligentes.
+
+### Consideraciones Técnicas y Comerciales
+- **Pregunta 9:** ¿Tienes alguna preocupación sobre la privacidad y seguridad de tus datos al usar una aplicación de este tipo?
+  - *Objetivo:* Identificar posibles preocupaciones de los usuarios que podrían afectar la adopción de la aplicación.
+
+- **Pregunta 10:** ¿Estarías dispuesto a pagar por características premium dentro de la aplicación, como ofertas exclusivas o acceso a eventos gastronómicos especiales?
+  - *Objetivo:* Explorar la viabilidad comercial del proyecto y posibles modelos de monetización.
+
+### Feedback Final y Sugerencias
+- **Pregunta 11:** ¿Hay alguna otra característica o funcionalidad que consideres importante y que no hayamos mencionado?
+  - *Objetivo:* Dejar espacio para que el entrevistado aporte ideas adicionales o comentarios que no se hayan cubierto en las preguntas anteriores.
+
+- **Pregunta 12:** ¿Recomendarías esta aplicación a tus compañeros o la usarías regularmente?
+  - *Objetivo:* Evaluar la potencial aceptación y uso recurrente de la aplicación dentro de la comunidad universitaria.
+
 
 ## Full Interview
 
+https://github.com/ISIS3510-202410-Team-12/Wiki/assets/78111224/a96a213e-d597-454b-a018-ff923ca71254
+
 ## Interview Summary
 
+https://github.com/ISIS3510-202410-Team-12/Wiki/assets/78111224/37120a0a-29c2-4a20-a552-a0f7992a66f6
+
 ## Insights
+
+### Situation 1: Discovering Gastronomic Options
+- **What:** The student is consistently looking for new eating options near the university.
+- **How:** The search is based on friend recommendations or passing by places that look interesting, indicating an unsystematic and potentially inefficient process.
+- **Why:** The absence of a centralized platform offering information about diverse gastronomic options makes exploring new places difficult.
+- **Who:** University students who desire variety in their food options but face information limitations.
+
+#### Insight 1:
+There is a clear need for a centralized solution that facilitates the discovery of new gastronomic options for students, suggesting that a mobile app would be very well received.
+
+
+### Situation 2: Dietary Preferences and Restrictions
+- **What:** The student shows interest in finding food options that align with specific preferences or restrictions, such as healthy or vegetarian dishes.
+- **How:** Currently, the selection of places is based on limited knowledge and available information about options that meet these preferences.
+- **Why:** The need to follow a particular diet or personal preferences drives the search for specific food options.
+- **Who:** Students with specific diets or food preferences looking for suitable options near the university.
+
+#### Insight 2:
+An important feature for the app would be the ability to filter gastronomic options based on various dietary preferences and restrictions, highlighting the importance of customization in the proposed solution.
+
+
+### Situation 3: Ratings and Comments from Other Users
+- **What:** The student values other users' opinions and experiences when choosing where to eat.
+- **How:** The decision to try a new place often depends on the ratings and comments left by other students.
+- **Why:** Peer recommendations are perceived as more trustworthy and relevant than traditional advertising.
+- **Who:** Students who rely on shared experiences to make informed decisions about where to eat.
+
+#### Insight 3:
+Incorporating a rating and review system in the mobile app could significantly enhance users' decision-making processes, fostering a community of students who share and benefit from mutual experiences.
+
+
+### Situation 4: Integration with the Student's Daily Routine
+- **What:** The student shows interest in an app that integrates with their schedule and location to suggest the best time and place to eat.
+- **How:** The app could use data from the student's academic calendar and real-time location to make personalized recommendations.
+- **Why:** Students have tight schedules and would prefer to optimize their time, avoiding the search for eating places between classes or academic commitments.
+- **Who:** Students looking to maximize their efficiency during the academic day, balancing studies, social activities, and food needs.
+
+#### Insight 4:
+Functionality that links gastronomic recommendations with the student's schedule and location could be a key differentiator, offering a highly personalized and convenient experience.
+
+
+
 
 
 
