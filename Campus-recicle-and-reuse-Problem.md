@@ -40,14 +40,19 @@ _Author: Juan Diego Castellanos Bonilla
 
 ## Full Interview
 
-
+https://github.com/ISIS3510-202410-Team-12/Wiki/assets/53950946/abfbf9ac-22bc-4d42-a1cd-88150ecaf16a
 
 ## Interview Summary
 
 
+https://github.com/ISIS3510-202410-Team-12/Wiki/assets/53950946/4ad9bdb9-548b-4ffd-a411-650937e7a55c
+
+
 ## Insights
 
-**1. knowledge of the person**
+**1. knowledge of the
+
+ person**
    * **What?** Alejandra talks about the little she knows about the program of recicle and reuse in the university.
    * **How?** Alejandra only knows about the material recicle and reuse of the laboratories. 
    * **Why?** now days is important for people to know what are they doing with their trash and how the institution use them and manage them.
