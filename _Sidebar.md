@@ -5,9 +5,9 @@
 ## Sprint 1
 
 - [MS1 Deliverable](S1_MS1)
-- [MS1 Deliverable](S1_MS2)
-- [MS1 Deliverable](S1_MS3)
-- [MS1 Deliverable](S1_MS4)
+- [MS2 Deliverable](S1_MS2)
+- [MS3 Deliverable](S1_MS3)
+- [MS4 Deliverable](S1_MS4)
 
 ## Sprint 2
 ## Sprint 3
