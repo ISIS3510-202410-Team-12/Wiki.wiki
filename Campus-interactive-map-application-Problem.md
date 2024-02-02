@@ -59,7 +59,7 @@ _Author: Lucciano Franco Márquez_
 
 ## Full Interview
 
-link
+[link](https://github.com/ISIS3510-202410-Team-12/Wiki/assets/88736521/c3175c83-c663-4501-bc85-3c088caa57f9)
 
 ## Interview Summary
 
