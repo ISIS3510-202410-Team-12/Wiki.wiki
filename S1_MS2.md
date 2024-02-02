@@ -3,7 +3,7 @@ _Click on each problem for content detail_
 
 * [Schedule Coordination Problem](schedule-coordination-problem)
 * [University Gastronomic Offer Problem](university-gastronomic-offer-problem)
-* [Campus interactive map application Problem](Campus-interactive-map-application-Problem)
+* [Campus Interactive Map Application Problem](Campus-interactive-map-application-Problem)
 *
 # Journey Maps
 
