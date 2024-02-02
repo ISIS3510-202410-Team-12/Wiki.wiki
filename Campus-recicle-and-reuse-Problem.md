@@ -1,5 +1,5 @@
 # Interview 1
-_Author: Juan Diego Castellanos Bonilla 
+Author: Juan Diego Castellanos Bonilla 
 
 ## Interview Structure
 
