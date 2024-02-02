@@ -63,7 +63,8 @@ _Author: Lucciano Franco Márquez_
 
 ## Interview Summary
 
-link
+https://github.com/ISIS3510-202410-Team-12/Wiki/assets/88736521/a51ec2fe-463e-40ae-b93c-a274c72868c3
+
 ## Insights
 * Situation 1: Personal Experience of Being New to Campus
     - **What:** Collect personal experiences of newcomers to campus to better understand the difficulties they face when moving around and finding important places.
