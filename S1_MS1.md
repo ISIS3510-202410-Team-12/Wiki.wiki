@@ -11,4 +11,4 @@ The Medito app is a 100% free meditation app built with flutter. The app is avai
 
 [Medito-App Github](https://github.com/meditohq/medito-app)
 
-## Kottlin
+## Kotlin
