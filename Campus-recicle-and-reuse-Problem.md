@@ -50,9 +50,7 @@ https://github.com/ISIS3510-202410-Team-12/Wiki/assets/53950946/4ad9bdb9-548b-4f
 
 ## Insights
 
-**1. knowledge of the
-
- person**
+**1. knowledge of the person**
    * **What?** Alejandra talks about the little she knows about the program of recicle and reuse in the university.
    * **How?** Alejandra only knows about the material recicle and reuse of the laboratories. 
    * **Why?** now days is important for people to know what are they doing with their trash and how the institution use them and manage them.
@@ -64,7 +62,7 @@ https://github.com/ISIS3510-202410-Team-12/Wiki/assets/53950946/4ad9bdb9-548b-4f
    * **Why?** Because in the school they always told her that she must recicle and reuse, nevertheless most of the time in a day she don´t know nor have the time. 
    * **Who?**  students in Colombia. 
 
-**3. sharing the program and creating a community with Uniandes surroundings ** 
+**3. sharing the program and creating a community with Uniandes surroundings** 
    * **What?** Alejandra shares that creating a net between the university and the locals next to them can generate and improvement in the recicle and reuse. 
    * **How?** she thinks that creating a connection with the locals and the university can help them know how to implemented and generate that conscious for recicle and reuse. 
    * **Why?**  most of the students although they tend to recicle and try to reuse in the university, when they go to lunch or do some work (papers) they most of the time forget that they need to recicle and reuse. therefore they won´t recicle. 
