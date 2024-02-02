@@ -97,11 +97,12 @@ Incorporating a rating and review system in the mobile app could significantly e
 Functionality that links gastronomic recommendations with the student's schedule and location could be a key differentiator, offering a highly personalized and convenient experience.
 
 
-
-
+***
 
 
 # Interview 2
+
+_Author: Juan Sebastian Urrea Lopez_
 
 ## Interview Structure
 
