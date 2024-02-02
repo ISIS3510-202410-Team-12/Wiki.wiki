@@ -1,9 +1,3 @@
-# Campus interactive map application Problem
-
-
-***
-
-
 # Interview 1 
 
 _Author: Lucciano Franco Márquez_
