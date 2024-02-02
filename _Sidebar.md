@@ -1,6 +1,6 @@
 # Team 12 🙌🧑‍💻
 
-- [Home]()
+- [Home](/)
 
 ## Sprint 1
 
