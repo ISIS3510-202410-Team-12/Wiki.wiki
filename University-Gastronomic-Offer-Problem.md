@@ -104,9 +104,12 @@ Functionality that links gastronomic recommendations with the student's schedule
 
 _Author: Juan Sebastian Urrea Lopez_
 
+
 ## Interview Structure
 
 ## Full Interview
+
+https://github.com/ISIS3510-202410-Team-12/Wiki/assets/68788933/e7d8d977-36f5-40ca-b8d9-8a343af6d29e
 
 ## Interview Summary
 
