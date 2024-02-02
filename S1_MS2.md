@@ -7,6 +7,14 @@ _Click on each problem for content detail_
 *
 # Journey Maps
 
-## [Journey Map 1]
+## Journey Map 1
 
-## [Journey Map 2]
+## Journey Map 2
+
+# Brainstorming Process
+
+## Procedure
+
+## Proposed Solutions
+
+# Video of the solution prototype (blueprint)
