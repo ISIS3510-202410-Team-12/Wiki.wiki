@@ -4,7 +4,7 @@ _Author: Lucciano Franco Márquez_
 
 ## Interview Structure
 
-### Experiencias personales
+**Experiencias personales**
   - **Pregunta 1:** ¿Puedes compartir una experiencia personal cuando eras nuevo en el campus?
      - *Objetivo:* Recopilar experiencias específicas de los recién llegados al campus para identificar patrones comunes y desafíos clave relacionados con la orientación.
 
@@ -15,7 +15,7 @@ _Author: Lucciano Franco Márquez_
   - **Pregunta 3:** ¿Cuáles crees que son las necesidades más comunes que enfrentan los recién llegados al campus en términos de orientación y ubicación?
     - *Objetivo:* Identificar necesidades especificas de los nuevos estudiantes en terminos de ubicación.
 
-###  Preguntas sobre la aplicación propuesta
+**Preguntas sobre la aplicación propuesta**
 * Caracteristicas importantes:
   - **Pregunta 4:** ¿Qué características consideras esenciales en un mapa interactivo para ayudar a los recién llegados?
     - *Objetivo:* Recopilar opiniones sobre las funcionalidades y características deseadas en una posible solución.
@@ -28,11 +28,11 @@ _Author: Lucciano Franco Márquez_
 
   - **Pregunta 7:** ¿Qué detalles consideras importantes para estas rutas?
     - *Objetivo:* Identificar posibles aspectos que se consideran importantes para los usuarios.
-###  Preguntas sobre la experiencia de Usuario
+**Preguntas sobre la experiencia de Usuario**
 * Interactividad y Usabilidad:
   - **Pregunta 8:** ¿Cómo prefieres interactuar con un mapa interactivo? ¿Tienes alguna preferencia en términos de diseño y usabilidad?
     - *Objetivo:* Identificar patrones de uso entre usuarios para poder determinar caracteristicas para la solución.
-###  Preguntas de retroalimentación y mejora continua:
+**Preguntas de retroalimentación y mejora continua:**
 * Retroalimentación continua::
  - **Pregunta 9:** ¿Estarías dispuesto a proporcionar retroalimentación continua durante el desarrollo de la aplicación?
     - *Objetivo:* Conocer la opinion del usuario acerca de tener una retroalimentación sobre el desarrollo de la aplicación.
@@ -41,14 +41,14 @@ _Author: Lucciano Franco Márquez_
  - **Pregunta 10:** ¿Tienes ideas adicionales o características que crees que podrían mejorar aún más la utilidad de la aplicación?
     - *Objetivo:* Identificar puntos potenciales de mejora para la aplicación.
 
-###  Preguntas de privacidad y seguridad:
+**Preguntas de privacidad y seguridad:**
 * Retroalimentación continua:
  - **Pregunta 11:** ¿Tienes alguna preocupación sobre la privacidad de tus datos de ubicación al utilizar una aplicación de este tipo? 
     - *Objetivo:* Conocer la opinion del usuario acerca de tener reglas fundamentadas acerca de sus datos y privacidad.
  - **Pregunta 12:** ¿Qué medidas de seguridad te gustaría ver implementadas?
     - *Objetivo:* Identificar puntos clave de seguridad en la aplicacion para los usuarios.
 
-###  Preguntas finales:
+**Preguntas finales:**
 * Acceso a Internet:
  - **Pregunta 13:** ¿Cómo crees que la disponibilidad de Internet podría afectar el uso de una aplicación como esta?
     - *Objetivo:* Identificar si el uso continuo de red es indispensable o no para el uso de la aplicación.
