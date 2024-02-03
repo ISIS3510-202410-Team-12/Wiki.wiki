@@ -13,7 +13,7 @@ Author: Juan Diego Castellanos Bonilla
    * Can you tell me about your current role or field of study?
       * **Purpose:** To understand the interview's academic context and how it impacts their knowledge in the topic (asked before I interview)
 
-* **Asking basics of recicle and reuse in the university **
+* **Asking basics of recicle and reuse in the university**
 
    * What do you think happens to the university's recyclable and reusable trash?
       * **Purpose:** To assess the knowledge of the people in the university about the topic. 
