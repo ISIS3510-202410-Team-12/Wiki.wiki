@@ -11,10 +11,14 @@ _Click on each problem for content detail_
 
 ## Journey Map 2
 
+
+
 # Brainstorming Process
 
 ## Procedure
-
+ for the brainstorming process the group first selected 4 main ideas for the application, after we define the ideas, the first thing we do where a table on a whiteboard, where we had the type ( rational choice, delight, darling, long shot) after that we took some paper notes and start writing ideas. Each of us put at least 1 idea on each topic. At last we get into a Kanban and decided to put the ideas that we think stand out.
 ## Proposed Solutions
+![WhatsApp Image 2024-02-02 at 7 56 02 PM](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/0c07bcbe-43d9-4fc1-a3a9-f7a629ff98e8)
 
+![brainstorm](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/e00c818e-1a78-4960-b935-612957c73ecc)
 # Video of the solution prototype (blueprint)
