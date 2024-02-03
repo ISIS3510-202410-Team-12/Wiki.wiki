@@ -196,11 +196,39 @@ https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/6883365e-d051-4d
 
 ## Insights
 
-* Situation 1: ...
-  - **What:** 
-  - **How:** 
-  - **Why:** 
-  - **Who:** 
+* Situation 1: Minimizing Time Spent Searching for Food
+  - **What:** The student is concerned about minimizing the time spent searching for food options.
+  - **How:** Currently, the student relies on ad-hoc methods such as quick online searches or asking acquaintances for recommendations.
+  - **Why:** The desire to optimize time usage and reduce the hassle of searching for food given the time constraints of the university.
+  - **Who:** Students with busy schedules who prioritize efficiency in their daily tasks.
 
      - Insight:
+Efficiency is crucial for the student, suggesting the need for a streamlined solution that provides quick access to nearby dining options without extensive searching or deliberation.
+
+* Situation 2: Preferences for Nearby, Affordable, and Sanitary Restaurants
+  - **What:** The student seeks restaurants that are close in distance, affordable, and adhere to proper salubrity protocols.
+  - **How:** The selection process involves considering factors such as proximity, pricing, and perceived cleanliness.
+  - **Why:** Prioritizing convenience, affordability, and health-conscious choices in dining decisions.
+  - **Who:** Students who value accessibility, affordability, and hygiene in their dining experiences.
+
+    - Insight:
+The student's dining preferences underscore the importance of a mobile app that not only provides information on nearby restaurants but also includes filters for location, affordability and hygiene ratings.
+
+* Situation 3: Weekend and Night Dining Needs for Non-local Students
+  - **What:** The student, not being from the city, requires dining options near campus for weekends and evenings.
+  - **How:** Currently, the student may feel limited by unfamiliarity with the area and the potential closure of campus facilities during non-academic hours.
+  - **Why:** The need for sustenance during weekends and evenings, compounded by limited knowledge of local dining establishments.
+  - **Who:** Non-local students who reside near campus and seek dining options outside of regular campus dining hours.
+
+    - Insight:
+Addressing the dining needs of non-local students requires extending access to food options beyond typical campus dining hours, potentially through partnerships with nearby eateries or extended hours for on-campus dining facilities.
+
+* Situation 4: Limited Awareness of On-Campus Dining Options
+  - **What:** There is a diverse range of dining options available on campus, but not all are widely known by the student.
+  - **How:** The student may stick to familiar spots or default to options closest to their classes or residence halls.
+  - **Why:** Lack of awareness about the full range of on-campus dining options, possibly due to inadequate promotion or signage.
+  - **Who:** Students who frequent on-campus dining facilities but may not be aware of the breadth of available choices.
+
+    - Insight:
+Improving visibility and awareness of on-campus dining options could enhance the student dining experience, potentially through better signage, digital promotion, or campus-wide dining guides.
 
