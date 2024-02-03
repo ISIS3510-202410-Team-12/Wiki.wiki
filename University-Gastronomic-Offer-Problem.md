@@ -105,22 +105,24 @@ Functionality that links gastronomic recommendations with the student's schedule
 _Author: Juan Sebastian Urrea Lopez_
 
 
+We define _Ad-hoc_ as a question that was conceived as a result of an interesting point heard during the interview.
+
 ## Interview Structure
 
-* Topic 1
+* Personal Background
   - **Tell me about yourself:** 
      - *Objective:* Gain insight into the interviewee's background and personal information.
 
   - **As a foreign student, where do you live in Bogotá?** 
-    - *Objective:* Understand the interviewee's residential situation in Bogotá as a foreign student.
+    - *Objective:* _(Ad-hoc)_ Understand the interviewee's residential situation in Bogotá as a foreign student.
 
   - **With whom do you live?** 
-    - *Objective:* Gather information about the interviewee's living arrangements in Bogotá.
+    - *Objective:* _(Ad-hoc)_ Gather information about the interviewee's living arrangements in Bogotá.
 
   - **Are you a student, professor, or administrative?** 
     - *Objective:* Determine the interviewee's role within the academic setting.
 
-* Topic 2
+* Daily Routine and Eating Habits
   - **How is a typical day in your life?** 
     - *Objective:* Obtain an overview of the interviewee's daily routine.
 
@@ -128,7 +130,7 @@ _Author: Juan Sebastian Urrea Lopez_
     - *Objective:* Explore the interviewee's eating habits and meal times.
 
   - **Do you often eat "onces"? At what time of the day?** 
-    - *Objective:* Understand if the interviewee partakes in "onces" and the timing of such meals.
+    - *Objective:* _(Ad-hoc)_ Understand if the interviewee partakes in "onces" and the timing of such meals.
 
   - **Which places do you usually go to have breakfast, lunch, and dinner? What about "onces"?** 
     - *Objective:* Identify the interviewee's preferred dining locations for various meals.
@@ -137,22 +139,22 @@ _Author: Juan Sebastian Urrea Lopez_
     - *Objective:* Learn about the interviewee's typical meal choices.
 
   - **Which types of food do you like to eat at your residence's dining hall?** 
-    - *Objective:* Determine the interviewee's food preferences at their residence's dining hall.
+    - *Objective:* _(Ad-hoc)_ Determine the interviewee's food preferences at their residence's dining hall.
 
-* Topic 3
+* Digging deeper into alternative food alternatives _(Ad-hoc)_
   - **How have you felt when searching for a place to eat outside your residence's dining hall?** 
-    - *Objective:* Explore the interviewee's experiences and emotions when seeking dining options beyond their residence.
+    - *Objective:* _(Ad-hoc)_ Explore the interviewee's experiences and emotions when seeking dining options beyond their usual place.
 
   - **How much are you paying to access the dining hall with respect to a residence without such service?** 
-    - *Objective:* Understand the financial aspect of accessing the dining hall compared to other residential arrangements.
+    - *Objective:* _(Ad-hoc)_ Understand the financial decision of accessing the dining hall compared to searching food on his own.
 
   - **What is included in your residence's dining hall?** 
-    - *Objective:* Gather information about the offerings and services provided at the interviewee's residence's dining hall.
+    - *Objective:* _(Ad-hoc)_ Gather information about the offerings and services (meals, days of service) provided at the interviewee's residence's dining hall.
 
   - **How do you search for food when you're not provided for in your residence?** 
-    - *Objective:* Learn about the interviewee's methods for finding food outside of their residence's dining options.
+    - *Objective:* _(Ad-hoc)_ Learn about the interviewee's methods for finding food outside of their residence's dining options.
 
-* Topic 4
+* University Gastronomic Environment
   - **Do you have knowledge about the gastronomic offer in the university surroundings?** 
     - *Objective:* Assess the interviewee's familiarity with the food options available in the university vicinity.
 
@@ -160,7 +162,7 @@ _Author: Juan Sebastian Urrea Lopez_
     - *Objective:* Gather information on specific restaurants known to the interviewee, along with their strengths and weaknesses.
 
   - **Do you consider that crowdedness is a relevant factor when deciding which place to go to eat?** 
-    - *Objective:* Understand the interviewee's perspective on the significance of crowdedness in restaurant selection.
+    - *Objective:* _(Ad-hoc)_ Understand the interviewee's perspective on the significance of crowdedness in restaurant selection.
 
   - **Which other factors do you usually consider when deciding which place to go to eat?** 
     - *Objective:* Explore additional factors influencing the interviewee's dining choices.
@@ -168,7 +170,7 @@ _Author: Juan Sebastian Urrea Lopez_
   - **Have you ever felt that something is lacking in the university gastronomic offer?** 
     - *Objective:* Determine if the interviewee perceives any deficiencies in the university's food offerings.
 
-* Topic 5
+* Eating Preferences
   - **Do you usually go to eat alone or with friends?** 
     - *Objective:* Understand the interviewee's dining companionship preferences.
 
@@ -182,37 +184,7 @@ _Author: Juan Sebastian Urrea Lopez_
     - *Objective:* Determine the interviewee's awareness of newly opened restaurants nearby.
 
   - **If you could come back to your first semester, what would you like to change to make finding food easier for you?** 
-    - *Objective:* Gather insights into potential improvements the interviewee would make regarding their dining experiences during their first semester.
-
-
-Tell me about yourself
-As a foreign student, where do you live in Bogotá?
-With whom do you live?
-Are you a student, professor or administrative?
-
-How is a typical day in your life?
-At what time of the day do you look out for food?
-Do you often eat "onces"? At what time of the day?
-Which places do you usually go to have breakfast, lunch and dinner? What about "onces"?
-What do you usually eat for each meal?
-Which types of food do you like to eat at your residence's dinning hall?
-
-How have you felt when searching for a place to eat outside your residence's dinning hall?
-How much are you paying to access the dinning hall with respect to a residence without such service?
-What is included in your residence's dinning hall?
-How do you search for food when you're not provided for in your residence?
-
-Do you have knowledge about the gastronomic offer in the university surroundings?
-Can you tell me about some restaurants that you know about? What are their pros and cons?
-Do you consider that crowdedness is a relevant factor when deciding which place to go to eat?
-Which other factors do you usually consider when deciding which place to go to eat?
-Have you ever felt that something is lacking in the university gastronomic offer?
-
-Do you usually go to eat alone or with friends?
-How do you decide between one place and the other?
-How did you discover the places you usually go to the first time?
-Do you usually notice when there's a new restaurant in the area?
-If you could come back to your first semester, what would you like to change to make finding food easier for you?
+    - *Objective:* _(Ad-hoc)_ Gather insights into potential improvements the interviewee would make regarding their dining experiences during their first semester, when he didn't had access to a dinning hall in his residence.
 
 ## Full Interview
 
