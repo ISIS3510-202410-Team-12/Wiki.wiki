@@ -39,3 +39,5 @@ In tackling the Schedule Coordination Problem, solutions proposed were identifyi
 Regarding the Search for Tutoring Problem, the solutions centered around optimizing tutoring services, such as monetizing free time for tutors, providing access to specialized subject notes, offering extra compensation for tutoring during unconventional hours, and sending out notifications for tutoring sessions.
 
 # Video of the solution prototype (blueprint)
+
+[Youtube link](https://youtu.be/Ibx6LkS055c)
