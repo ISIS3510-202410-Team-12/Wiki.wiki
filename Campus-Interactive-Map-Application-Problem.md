@@ -4,58 +4,64 @@ _Author: Lucciano Franco Márquez_
 
 ## Interview Structure
 
-**Experiencias personales**
-  - **Pregunta 1:** ¿Puedes compartir una experiencia personal cuando eras nuevo en el campus?
-     - *Objetivo:* Recopilar experiencias específicas de los recién llegados al campus para identificar patrones comunes y desafíos clave relacionados con la orientación.
+### Experiencias personales
+- **Pregunta 1:** ¿Puedes compartir una experiencia personal cuando eras nuevo en el campus?
+  - *Objetivo:* Recopilar experiencias específicas de los recién llegados al campus para identificar patrones comunes y desafíos clave relacionados con la orientación.
 
-  - **Pregunta 2:**  ¿Qué desafíos enfrentaste para moverte y encontrar lugares importantes?
-    - *Objetivo:* Identificar los desafíos específicos que enfrentan los recién llegados al moverse por el campus y encontrar lugares importantes.
+- **Pregunta 2:** ¿Qué desafíos enfrentaste para moverte y encontrar lugares importantes?
+  - *Objetivo:* Identificar los desafíos específicos que enfrentan los recién llegados al moverse por el campus y encontrar lugares importantes.
 
-* Necesidades y preferencias individuales
-  - **Pregunta 3:** ¿Cuáles crees que son las necesidades más comunes que enfrentan los recién llegados al campus en términos de orientación y ubicación?
-    - *Objetivo:* Identificar necesidades especificas de los nuevos estudiantes en terminos de ubicación.
+### Necesidades y preferencias individuales
+- **Pregunta 3:** ¿Cuáles crees que son las necesidades más comunes que enfrentan los recién llegados al campus en términos de orientación y ubicación?
+  - *Objetivo:* Identificar necesidades específicas de los nuevos estudiantes en términos de ubicación.
 
-**Preguntas sobre la aplicación propuesta**
-* Caracteristicas importantes:
-  - **Pregunta 4:** ¿Qué características consideras esenciales en un mapa interactivo para ayudar a los recién llegados?
-    - *Objetivo:* Recopilar opiniones sobre las funcionalidades y características deseadas en una posible solución.
-* Lugares de interés:
-  - **Pregunta 5:** ¿Hay lugares específicos (cafeterías, lugares para estudiar, etc.) que te gustaría ver destacados en un mapa interactivo?
-    - *Objetivo:* Conocer, basado en experiencias propias que lugares se deberían de tener en cuenta para el mapa.
-* Funcionalidad de Ruta
-  - **Pregunta 6:** ¿Sería útil para ti tener la capacidad de obtener rutas desde tu ubicación actual hasta un edificio específico en el campus?
-    - *Objetivo:* Conocer la opinion de poder tener una ruta especifica desde la ubicación del momento.
+### Preguntas sobre la aplicación propuesta
+#### Características importantes
+- **Pregunta 4:** ¿Qué características consideras esenciales en un mapa interactivo para ayudar a los recién llegados?
+  - *Objetivo:* Recopilar opiniones sobre las funcionalidades y características deseadas en una posible solución.
 
-  - **Pregunta 7:** ¿Qué detalles consideras importantes para estas rutas?
-    - *Objetivo:* Identificar posibles aspectos que se consideran importantes para los usuarios.
-**Preguntas sobre la experiencia de Usuario**
-* Interactividad y Usabilidad:
-  - **Pregunta 8:** ¿Cómo prefieres interactuar con un mapa interactivo? ¿Tienes alguna preferencia en términos de diseño y usabilidad?
-    - *Objetivo:* Identificar patrones de uso entre usuarios para poder determinar caracteristicas para la solución.
-**Preguntas de retroalimentación y mejora continua:**
-* Retroalimentación continua::
- - **Pregunta 9:** ¿Estarías dispuesto a proporcionar retroalimentación continua durante el desarrollo de la aplicación?
-    - *Objetivo:* Conocer la opinion del usuario acerca de tener una retroalimentación sobre el desarrollo de la aplicación.
+#### Lugares de interés
+- **Pregunta 5:** ¿Hay lugares específicos (cafeterías, lugares para estudiar, etc.) que te gustaría ver destacados en un mapa interactivo?
+  - *Objetivo:* Conocer, basado en experiencias propias, qué lugares se deberían tener en cuenta para el mapa.
 
-* Mejoras Continuas:
- - **Pregunta 10:** ¿Tienes ideas adicionales o características que crees que podrían mejorar aún más la utilidad de la aplicación?
-    - *Objetivo:* Identificar puntos potenciales de mejora para la aplicación.
+#### Funcionalidad de Ruta
+- **Pregunta 6:** ¿Sería útil para ti tener la capacidad de obtener rutas desde tu ubicación actual hasta un edificio específico en el campus?
+  - *Objetivo:* Conocer la opinión de poder tener una ruta específica desde la ubicación del momento.
 
-**Preguntas de privacidad y seguridad:**
-* Retroalimentación continua:
- - **Pregunta 11:** ¿Tienes alguna preocupación sobre la privacidad de tus datos de ubicación al utilizar una aplicación de este tipo? 
-    - *Objetivo:* Conocer la opinion del usuario acerca de tener reglas fundamentadas acerca de sus datos y privacidad.
- - **Pregunta 12:** ¿Qué medidas de seguridad te gustaría ver implementadas?
-    - *Objetivo:* Identificar puntos clave de seguridad en la aplicacion para los usuarios.
+- **Pregunta 7:** ¿Qué detalles consideras importantes para estas rutas?
+  - *Objetivo:* Identificar posibles aspectos que se consideran importantes para los usuarios.
 
-**Preguntas finales:**
-* Acceso a Internet:
- - **Pregunta 13:** ¿Cómo crees que la disponibilidad de Internet podría afectar el uso de una aplicación como esta?
-    - *Objetivo:* Identificar si el uso continuo de red es indispensable o no para el uso de la aplicación.
+### Preguntas sobre la experiencia de Usuario
+#### Interactividad y Usabilidad
+- **Pregunta 8:** ¿Cómo prefieres interactuar con un mapa interactivo? ¿Tienes alguna preferencia en términos de diseño y usabilidad?
+  - *Objetivo:* Identificar patrones de uso entre usuarios para poder determinar características para la solución.
 
-* Dependencia de la aplicación:
- - **Pregunta 14:** ¿Te preocupa volverte demasiado dependiente de una aplicación para navegar por el campus?
-    - *Objetivo:* Comprobar si el uso continuo de la aplicación podría conllevar una dependencia para movilizarse de forma exacta por la universidad.
+### Preguntas de retroalimentación y mejora continua
+#### Retroalimentación continua
+- **Pregunta 9:** ¿Estarías dispuesto a proporcionar retroalimentación continua durante el desarrollo de la aplicación?
+  - *Objetivo:* Conocer la opinión del usuario acerca de tener una retroalimentación sobre el desarrollo de la aplicación.
+
+#### Mejoras Continuas
+- **Pregunta 10:** ¿Tienes ideas adicionales o características que crees que podrían mejorar aún más la utilidad de la aplicación?
+  - *Objetivo:* Identificar puntos potenciales de mejora para la aplicación.
+
+### Preguntas de privacidad y seguridad
+#### Retroalimentación continua
+- **Pregunta 11:** ¿Tienes alguna preocupación sobre la privacidad de tus datos de ubicación al utilizar una aplicación de este tipo?
+  - *Objetivo:* Conocer la opinión del usuario acerca de tener reglas fundamentadas acerca de sus datos y privacidad.
+
+- **Pregunta 12:** ¿Qué medidas de seguridad te gustaría ver implementadas?
+  - *Objetivo:* Identificar puntos clave de seguridad en la aplicación para los usuarios.
+
+### Preguntas finales
+#### Acceso a Internet
+- **Pregunta 13:** ¿Cómo crees que la disponibilidad de Internet podría afectar el uso de una aplicación como esta?
+  - *Objetivo:* Identificar si el uso continuo de red es indispensable o no para el uso de la aplicación.
+
+#### Dependencia de la aplicación
+- **Pregunta 14:** ¿Te preocupa volverte demasiado dependiente de una aplicación para navegar por el campus?
+  - *Objetivo:* Comprobar si el uso continuo de la aplicación podría conllevar una dependencia para movilizarse de forma exacta por la universidad.
+
 
 ## Full Interview
 
