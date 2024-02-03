@@ -22,5 +22,6 @@
 ## Proposed Solutions
 ![WhatsApp Image 2024-02-02 at 7 56 02 PM](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/0c07bcbe-43d9-4fc1-a3a9-f7a629ff98e8)
 
-![brainstorm](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/e00c818e-1a78-4960-b935-612957c73ecc)
+![Braimstorming](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/9ec43938-bffb-4b4c-b8ee-3fcad0dd07b2)
+
 # Video of the solution prototype (blueprint)
