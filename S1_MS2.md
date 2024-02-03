@@ -1,5 +1,5 @@
 # Problems that interested us the most
-_Click on each problem for content detail_
+**_Click on each problem for content detail_**
 
 * [Schedule Coordination Problem](schedule-coordination-problem)
 * [University Gastronomic Offer Problem](university-gastronomic-offer-problem)
@@ -8,6 +8,8 @@ _Click on each problem for content detail_
 # Journey Maps
 
 ## Journey Map 1
+
+![Journey Map: Juan's Schedule Coordination](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/a8640650-deba-4bfa-b627-4cc8ccc39bdd)
 
 ## Journey Map 2
 
