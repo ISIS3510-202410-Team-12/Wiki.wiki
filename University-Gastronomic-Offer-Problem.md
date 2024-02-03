@@ -107,10 +107,57 @@ _Author: Juan Sebastian Urrea Lopez_
 
 ## Interview Structure
 
+* Topic 1
+  - **Question 1:** 
+     - *Objetive:* 
+
+  - **Question 2:** 
+    - *Objetive:* 
+
+Tell me about yourself
+As a foreign student, where do you live in Bogotá?
+With whom do you live?
+Are you a student, professor or administrative?
+
+How is a typical day in your life?
+At what time of the day do you look out for food?
+Do you often eat "onces"? At what time of the day?
+Which places do you usually go to have breakfast, lunch and dinner? What about "onces"?
+What do you usually eat for each meal?
+Which types of food do you like to eat at your residence's dinning hall?
+
+How have you felt when searching for a place to eat outside your residence's dinning hall?
+How much are you paying to access the dinning hall with respect to a residence without such service?
+What is included in your residence's dinning hall?
+How do you search for food when you're not provided for in your residence?
+
+Do you have knowledge about the gastronomic offer in the university surroundings?
+Can you tell me about some restaurants that you know about? What are their pros and cons?
+Do you consider that crowdedness is a relevant factor when deciding which place to go to eat?
+Which other factors do you usually consider when deciding which place to go to eat?
+Have you ever felt that something is lacking in the university gastronomic offer?
+
+Do you usually go to eat alone or with friends?
+How do you decide between one place and the other?
+How did you discover the places you usually go to the first time?
+Do you usually notice when there's a new restaurant in the area?
+If you could come back to your first semester, what would you like to change to make finding food easier for you?
+
 ## Full Interview
 
 https://github.com/ISIS3510-202410-Team-12/Wiki/assets/68788933/e7d8d977-36f5-40ca-b8d9-8a343af6d29e
 
 ## Interview Summary
 
+
+
 ## Insights
+
+* Situation 1: ...
+  - **What:** 
+  - **How:** 
+  - **Why:** 
+  - **Who:** 
+
+     - Insight:
+
