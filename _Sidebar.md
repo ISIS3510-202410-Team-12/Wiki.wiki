@@ -1,4 +1,4 @@
-# Team 12 🙌🧑‍💻
+# Team 13 🙌🧑‍💻
 
 - [Home](https://github.com/ISIS3510-202410-Team-13/Wiki/wiki)
 
