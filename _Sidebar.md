@@ -1,6 +1,6 @@
 # Team 12 🙌🧑‍💻
 
-- [Home](https://github.com/ISIS3510-202410-Team-12/Wiki/wiki)
+- [Home](https://github.com/ISIS3510-202410-Team-13/Wiki/wiki)
 
 ## Sprint 1
 
