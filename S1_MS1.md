@@ -14,7 +14,7 @@ The Medito app is a 100% free meditation app built with flutter. The app is avai
 ## Kotlin
 ### Kickstarter-App
 The Kickstarter is an app built with Kotlin. The app is available on Android and is used to find proyects of art, cinema, music. videogames.
-* **Programming Language:** ruby on rails.
+* **Programming Language:** Kotlin.
 * **Robust:** Yes
 * **Downloads:** 1M+
 * **It has more than two views:** Yes
