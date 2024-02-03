@@ -69,7 +69,9 @@ _Author: Lucciano Franco Márquez_
 
 ## Interview Summary
 
-https://github.com/ISIS3510-202410-Team-12/Wiki/assets/88736521/a51ec2fe-463e-40ae-b93c-a274c72868c3
+https://github.com/ISIS3510-202410-Team-13/Wiki/assets/88736521/f04f5abb-14e8-41e8-96e4-d3c4e1d78cd0
+
+
 
 ## Insights
 * Situation 1: Personal Experience of Being New to Campus
