@@ -17,11 +17,25 @@
 
 # Brainstorming Process
 
-## Procedure
- for the brainstorming process the group first selected 4 main ideas for the application, after we define the ideas, the first thing we do where a table on a whiteboard, where we had the type ( rational choice, delight, darling, long shot) after that we took some paper notes and start writing ideas. Each of us put at least 1 idea on each topic. At last we get into a Kanban and decided to put the ideas that we think stand out.
-## Proposed Solutions
+## Physical Version
+
 ![WhatsApp Image 2024-02-02 at 7 56 02 PM](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/0c07bcbe-43d9-4fc1-a3a9-f7a629ff98e8)
 
+## Digital Version
+_The brainstorm was digitized for better readability._
+
 ![Braimstorming](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/9ec43938-bffb-4b4c-b8ee-3fcad0dd07b2)
+
+## Procedure
+
+The brainstorming session we conducted commenced by identifying three pressing issues we were keen to address: the Gastronomic Offer Problem, the Schedule Coordination Problem, and the Search for Tutoring Problem. For each issue, we freely generated a variety of solutions, valuing each idea without judgment. These were noted on post-its and arranged under the corresponding problem title on a board, all within a 10-minute brainstorming window.
+
+Subsequently, we examined all the suggested ideas. While we initially categorized these into Rational Choice, Most Likely to Delight, Darling, and Long Shot.
+
+For the Gastronomic Offer Problem, significant solutions included enabling real-time visibility of restaurant occupancy, keeping menus and prices current, providing tailored recommendations, incorporating businesses without physical locations, facilitating advanced orders, and identifying discounts.
+
+In tackling the Schedule Coordination Problem, solutions proposed were identifying available meeting spaces, enhancing privacy settings for events, allowing extensive event customization, integrating with other platforms, implementing automatic tracking, utilizing NFC technology for adding friends, and creating an analytics dashboard.
+
+Regarding the Search for Tutoring Problem, the solutions centered around optimizing tutoring services, such as monetizing free time for tutors, providing access to specialized subject notes, offering extra compensation for tutoring during unconventional hours, and sending out notifications for tutoring sessions.
 
 # Video of the solution prototype (blueprint)
