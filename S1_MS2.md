@@ -13,7 +13,7 @@
 
 ## Journey Map 2
 
-
+![Journey-Map-Restaurants](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/d2a9efd1-f9dd-426c-aec8-8e6135673910)
 
 # Brainstorming Process
 
