@@ -192,7 +192,7 @@ https://github.com/ISIS3510-202410-Team-12/Wiki/assets/68788933/e7d8d977-36f5-40
 
 ## Interview Summary
 
-
+https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/6883365e-d051-4d0f-9e2f-40bbf79e9436
 
 ## Insights
 
