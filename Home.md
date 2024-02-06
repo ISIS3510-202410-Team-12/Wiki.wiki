@@ -2,7 +2,7 @@
 
 ## Android Kotlin
 
-* Laura Daniela Arias Florez - l.ariasf@uniandes.edu.co - [Laudarias](https://github.com/Laudarias)
+*
 * Lucciano Eduardo Franco Marquez - l.francom@uniandes.edu.co - [lfrancom10](https://github.com/lfrancom10)
 * Juan Diego Castellanos Bonilla - jd.castellanosb@uniandes.edu.co - [jdcastellanosb73](https://github.com/jdcastellanosb73)
 
