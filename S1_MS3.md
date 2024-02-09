@@ -80,7 +80,7 @@ _Authors: David Santiago Ortiz Almanza & Juan Esteban Cuellar Argotty_
 
 ## Persona 2
 
-**_Gabriela Lopez: First-year college student_**
+**_Gabriela Lopez: Last-year college student_**
 
 _Authors: Sebastian Urrea & Lucciano Franco_
 
