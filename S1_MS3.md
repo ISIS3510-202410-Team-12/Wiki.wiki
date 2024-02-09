@@ -59,7 +59,7 @@ _Prospective User: Thomas Vela_
 
 _Author: Juan Diego Castellanos Bonilla_
 
-_Prospective User: Maria Fernanda_
+_Prospective User: Maria Fernanda Saavedra_
 
 ![empathy map](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/4ad64c24-bdab-495a-bfa4-2b9349f54b9d)
 
