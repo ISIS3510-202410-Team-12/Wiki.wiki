@@ -19,15 +19,15 @@ Drawing from our User Persona and Empathy Maps, our solutions aimed to streamlin
 
 ## Evidence
 
-> Keep in mind that the following pictures are not in high quality. They're presented here to serve as evidence of the brainstorming process developed in the classroom. The Empathy Maps and User Personas in HD are further below this page.
+> Keep in mind that the following pictures are not meant to be read. They're presented here to serve as evidence of the brainstorming process developed in the classroom. The Empathy Maps and User Personas in high quality are further below this page.
 
 **Evidence of the Empathy Map:**
 
-![Empathy](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/e8d671ab-5663-441e-add2-106479eb7218)
+![Empathy](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/0d054bc3-bfef-469c-b76d-fe05f8fd254d)
 
 **Evidence of the User Persona:**
 
-![Persona](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/6c15988a-9077-4b51-9535-d8d4eacfaaba)
+![Persona](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/ed8cd1a1-8d15-4cbb-b304-3936ad1be927)
 
 # Decision Process
 
