@@ -45,6 +45,7 @@ _Prospective User: Daniel Villar_
 
 ## Empathy Map 3
 
+
 ## Empathy Map 4
 
 _Author: Juan Esteban Cuellar Argotty_
@@ -55,6 +56,12 @@ _Prospective User: Thomas Vela_
 
 
 ## Empathy Map 5
+
+_Author: Juan Diego Castellanos Bonilla_
+
+_Prospective User: Maria Fernanda_
+
+[EmpathyMap.pdf](https://github.com/ISIS3510-202410-Team-13/Wiki/files/14226976/EmpathyMap.pdf)
 
 ## Empathy Map 6
 
@@ -78,6 +85,13 @@ _Authors: Sebastían Urrea & Lucciano Franco_
 
 
 ![personamap (1)_page-0001](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/88736521/9f077594-ac04-4097-94b5-c18d91e4633f)
+
+## Persona 3
+
+**_Maria Fernanda: chemistry student at college_**
+
+_Authors: Laura Daniela Arias Florez & Juan Diego Castellanos Bonilla_
+
 
 
 # Description of the Solution
