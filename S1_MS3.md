@@ -17,7 +17,7 @@ Drawing from our User Persona and Empathy Maps, our solutions aimed to streamlin
 - Add information on grades and weekly to-do lists for each course.
 
 
-> Keep in min
+> Keep in mind 
 
 **Evidence of the Empathy Map:**
 
