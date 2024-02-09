@@ -1,5 +1,12 @@
 # Brainstorming Process
 
+To kickstart our brainstorming session, we honed in on our user base: university students at Los Andes University. Through interviews, we pinpointed recurring challenges, particularly the Schedule Coordination Problem. We crafted a User Persona and Empathy Maps, offering a comprehensive view of our target user's daily life, struggles, and aspirations.
+
+Armed with these insights, we employed a divergence-convergence pattern in brainstorming. The divergence phase encouraged a wide range of ideas, fostering creativity without judgment. Our focus remained on solutions catering to the specific needs of Los Andes University students.
+
+Moving into the convergence phase, we carefully assessed and refined our ideas, categorizing them based on feasibility, desirability, and alignment with user needs. The Schedule Coordination Problem emerged as the primary focus for our solutions.
+
+Drawing from our User Persona and Empathy Maps, our solutions aimed to streamline schedule management, enhance organization, and reduce the stress of juggling commitments. The culmination of our brainstorming yielded innovative ideas tailored to improve the overall university experience for our target users.
 
 **Evidence of the Empathy Map**
 
