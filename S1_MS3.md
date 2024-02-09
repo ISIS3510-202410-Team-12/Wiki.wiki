@@ -1,5 +1,8 @@
 # Brainstorming Process
 
+![Empathy](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/e8d671ab-5663-441e-add2-106479eb7218)
+![Persona](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/6c15988a-9077-4b51-9535-d8d4eacfaaba)
+
 # Decision Process
 
 # Empathy Maps
