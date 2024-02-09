@@ -18,6 +18,13 @@ _Prospective User: Daniel Villar_
 
 ## Empathy Map 4
 
+_Author: Juan Esteban Cuellar Argotty_
+
+_Prospective User: Thomas Vela_
+
+![Untitled](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/21be128c-8726-4e48-9aae-c6d212a040e9)
+
+
 ## Empathy Map 5
 
 ## Empathy Map 6
