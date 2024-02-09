@@ -17,7 +17,9 @@ Drawing from our User Persona and Empathy Maps, our solutions aimed to streamlin
 - Add information on grades and weekly to-do lists for each course.
 
 
-> Keep in mind 
+## Evidence
+
+> Keep in mind that the following pictures are not in high quality. They're presented here to serve as evidence of the brainstorming process developed in the classroom. The Empathy Maps and User Personas in HD are further below this page.
 
 **Evidence of the Empathy Map:**
 
