@@ -41,6 +41,15 @@ _Authors: David Santiago Ortiz Almanza & Juan Esteban Cuellar Argotty_
 
 ![Person](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/b62d042f-dd7b-4556-8ab7-05bae7601be2)
 
+## Persona 2
+
+**_Gabriela Lopez: First-year college student_**
+
+_Authors: Sebastían Urrea & Lucciano Franco_
+
+
+![personamap (1)_page-0001](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/88736521/9f077594-ac04-4097-94b5-c18d91e4633f)
+
 
 # Description of the Solution
 
