@@ -60,6 +60,7 @@ _Prospective User: Thomas Vela_
 _Author: Juan Diego Castellanos Bonilla_
 
 _Prospective User: Maria Fernanda_
+
 ![empathy map](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/4ad64c24-bdab-495a-bfa4-2b9349f54b9d)
 
 
@@ -71,7 +72,7 @@ _Prospective User: Maria Fernanda_
 
 ## Persona 1
 
-**_Daniel Martinez: University Teaching Assitant_**
+**_Daniel Martinez: University Teaching Assistant_**
 
 _Authors: David Santiago Ortiz Almanza & Juan Esteban Cuellar Argotty_
 
@@ -81,14 +82,14 @@ _Authors: David Santiago Ortiz Almanza & Juan Esteban Cuellar Argotty_
 
 **_Gabriela Lopez: First-year college student_**
 
-_Authors: Sebastían Urrea & Lucciano Franco_
+_Authors: Sebastian Urrea & Lucciano Franco_
 
 
 ![personamap (1)_page-0001](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/88736521/9f077594-ac04-4097-94b5-c18d91e4633f)
 
 ## Persona 3
 
-**_Maria Fernanda: chemistry student at college_**
+**_Maria Fernanda: Chemistry student at college_**
 
 _Authors: Laura Daniela Arias Florez & Juan Diego Castellanos Bonilla_
 
