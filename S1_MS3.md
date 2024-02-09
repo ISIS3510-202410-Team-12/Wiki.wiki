@@ -1,6 +1,12 @@
 # Brainstorming Process
 
+
+**Evidence of the Empathy Map**
+
 ![Empathy](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/e8d671ab-5663-441e-add2-106479eb7218)
+
+**Evidence of the Persona brainstorming**
+
 ![Persona](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/6c15988a-9077-4b51-9535-d8d4eacfaaba)
 
 # Decision Process
