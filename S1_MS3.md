@@ -26,5 +26,14 @@ _Prospective User: Daniel Villar_
 
 # Personas
 
+## Persona 1
+
+**_Daniel Martinez: University Teaching Assitant_**
+
+_Authors: David Santiago Ortiz Almanza & Juan Esteban Cuellar Argotty_
+
+![Person](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/b62d042f-dd7b-4556-8ab7-05bae7601be2)
+
+
 # Description of the Solution
 
