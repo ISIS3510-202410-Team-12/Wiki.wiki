@@ -4,7 +4,17 @@ To kickstart our brainstorming session, we delved deeper in on our user base: un
 
 Armed with these insights, we employed a divergence-convergence pattern in brainstorming. The divergence phase encouraged a wide range of ideas, fostering creativity without judgment. Our focus remained on solutions catering to the specific needs of Los Andes University students. Moving into the convergence phase, we carefully assessed and refined our ideas, categorizing them based on feasibility, desirability, and alignment with user needs. The Schedule Coordination Problem emerged as the primary focus for our solutions.
 
-Drawing from our User Persona and Empathy Maps, our solutions aimed to streamline schedule management, enhance organization, and reduce the stress of juggling commitments. 
+Drawing from our User Persona and Empathy Maps, our solutions aimed to streamline schedule management, enhance organization, and reduce the stress of juggling commitments. Some of the features that came from this process were:
+- Student Profile and Login
+- Create your schedule manually or import it from other apps/systems (including Banner).
+- Personalize your classes and events with privacy, colors, titles, icons, sounds, etc.
+- See your daily schedule in a glance.
+- Add friends and share with them my schedule (with QR code or NFC).
+- Easily propose an event with several friends.
+- Be able to comment on a proposal, suggest a new time or activity.
+- Automatically suggest a classroom or available space on campus for the event.
+- Associate events with Courses
+- Add information on grades and weekly to-do lists for each course.
 
 **Evidence of the Empathy Map:**
 
