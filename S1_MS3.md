@@ -1,18 +1,16 @@
 # Brainstorming Process
 
-To kickstart our brainstorming session, we honed in on our user base: university students at Los Andes University. Through interviews, we pinpointed recurring challenges, particularly the Schedule Coordination Problem. We crafted a User Persona and Empathy Maps, offering a comprehensive view of our target user's daily life, struggles, and aspirations.
+To kickstart our brainstorming session, we delved deeper in on our user base: university students at Los Andes University. Through interviews, we pinpointed recurring challenges, particularly the Schedule Coordination Problem. We crafted a User Persona and Empathy Maps, offering a comprehensive view of our target user's daily life, struggles, and aspirations.
 
-Armed with these insights, we employed a divergence-convergence pattern in brainstorming. The divergence phase encouraged a wide range of ideas, fostering creativity without judgment. Our focus remained on solutions catering to the specific needs of Los Andes University students.
+Armed with these insights, we employed a divergence-convergence pattern in brainstorming. The divergence phase encouraged a wide range of ideas, fostering creativity without judgment. Our focus remained on solutions catering to the specific needs of Los Andes University students. Moving into the convergence phase, we carefully assessed and refined our ideas, categorizing them based on feasibility, desirability, and alignment with user needs. The Schedule Coordination Problem emerged as the primary focus for our solutions.
 
-Moving into the convergence phase, we carefully assessed and refined our ideas, categorizing them based on feasibility, desirability, and alignment with user needs. The Schedule Coordination Problem emerged as the primary focus for our solutions.
+Drawing from our User Persona and Empathy Maps, our solutions aimed to streamline schedule management, enhance organization, and reduce the stress of juggling commitments. 
 
-Drawing from our User Persona and Empathy Maps, our solutions aimed to streamline schedule management, enhance organization, and reduce the stress of juggling commitments. The culmination of our brainstorming yielded innovative ideas tailored to improve the overall university experience for our target users.
-
-**Evidence of the Empathy Map**
+**Evidence of the Empathy Map:**
 
 ![Empathy](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/e8d671ab-5663-441e-add2-106479eb7218)
 
-**Evidence of the Persona brainstorming**
+**Evidence of the User Persona:**
 
 ![Persona](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/6c15988a-9077-4b51-9535-d8d4eacfaaba)
 
