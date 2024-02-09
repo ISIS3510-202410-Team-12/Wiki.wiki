@@ -89,11 +89,11 @@ _Authors: Sebastian Urrea & Lucciano Franco_
 
 ## Persona 3
 
-**_Maria Fernanda: Chemistry student at college_**
+**_Maria Fernanda: Chemistry major_**
 
-_Authors: Laura Daniela Arias Florez & Juan Diego Castellanos Bonilla_
+_Authors: Laura Daniela Arias Flórez & Juan Diego Castellanos Bonilla_
 
-
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/b764252f-cf57-495e-ae4e-096f99f41e2a)
 
 # Description of the Solution
 
