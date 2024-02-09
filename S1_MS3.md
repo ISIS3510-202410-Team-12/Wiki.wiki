@@ -16,6 +16,9 @@ Drawing from our User Persona and Empathy Maps, our solutions aimed to streamlin
 - Associate events with Courses
 - Add information on grades and weekly to-do lists for each course.
 
+
+> Keep in min
+
 **Evidence of the Empathy Map:**
 
 ![Empathy](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/e8d671ab-5663-441e-add2-106479eb7218)
