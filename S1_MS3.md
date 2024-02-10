@@ -36,6 +36,7 @@ Drawing from our User Persona and Empathy Maps, our solutions aimed to streamlin
 # Empathy Maps
 
 ## Empathy Map 1
+
 _Author: David Santiago Ortiz Almanza_
 
 _Prospective User: Daniel Villar_
@@ -44,6 +45,10 @@ _Prospective User: Daniel Villar_
 
 
 ## Empathy Map 2
+
+_Author: Juan Sebastian Urrea Lopez_
+
+_Prospective User: Steven Solano_
 
 ## Empathy Map 3
 
