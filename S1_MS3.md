@@ -48,6 +48,8 @@ _Author: Juan Sebastian Urrea Lopez_
 
 _Prospective User: Steven Solano_
 
+![Untitled](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/d1d39b1a-bb49-451b-83d3-8b51a6316591)
+
 ## Empathy Map 3
 
 
