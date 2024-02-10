@@ -19,7 +19,7 @@ Drawing from our User Persona and Empathy Maps, our solutions aimed to streamlin
 
 ## Evidence
 
-> Keep in mind that the following pictures are not meant to be read. They're presented here to serve as evidence of the brainstorming process developed in the classroom. The Empathy Maps and User Personas in high quality are further below this page.
+> Keep in mind that the following pictures are not meant to be read. They're presented here to serve as evidence of the brainstorming process developed in the classroom. The Empathy Maps and User Personas in high quality are further below this page. However, if you open the image in a new tab, it can be readed.
 
 **Evidence of the Empathy Map:**
 
