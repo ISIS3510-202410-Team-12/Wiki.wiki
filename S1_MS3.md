@@ -76,7 +76,7 @@ _Prospective User: Alejandra torres_
 
 _Authors: David Santiago Ortiz Almanza & Juan Esteban Cuellar Argotty_
 
-![Person](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/b62d042f-dd7b-4556-8ab7-05bae7601be2)
+![Untitled-images-1](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/a2d9c376-fd58-4f28-b094-def3da3584e6)
 
 ## Persona 2
 
