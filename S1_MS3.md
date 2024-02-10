@@ -72,6 +72,7 @@ _Author: Laura Daniela Arias Flórez_
 
 _Prospective User: Sara Villa_
 
+![Empathy Map](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/05f27c28-6dbf-4fea-a9b5-7206232e0840)
 
 
 # Personas
