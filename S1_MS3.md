@@ -19,9 +19,7 @@ Armed with these insights, we employed a divergence-convergence pattern in brain
 
 # Decision Process
 
-Moving into the convergence phase, we carefully assessed and refined our ideas, categorizing them based on feasibility, desirability, and alignment with user needs. The Schedule Coordination Problem emerged as the primary focus for our solutions.
-
-Drawing from our User Persona and Empathy Maps, our solutions aimed to streamline schedule management, enhance organization, and reduce the stress of juggling commitments. Some of the features that came from this process were:
+Moving into the convergence phase, we carefully assessed and refined our ideas. We catategorized them based on feasibility, desirability, and alignment with user needs identified not only from our Empathy Maps, but also from the User Personas derived from them. These personas we constructed gifted us a better understanding of the features that would benefit our different types of users the most. Like so, our solutions were narrowed down to streamline schedule management, enhance organization, and reduce the stress of juggling commitments. The most important features that came from this process were:
 - Student Profile and Login
 - Create your schedule manually or import it from other apps/systems (including Banner).
 - Personalize your classes and events with privacy, colors, titles, icons, sounds, etc.
