@@ -52,6 +52,9 @@ _Prospective User: Steven Solano_
 
 ## Empathy Map 3
 
+_Author: Lucciano Eduardo Franco Marquez_
+
+_Prospective User: Mariana Rodriguez_
 
 ## Empathy Map 4
 
