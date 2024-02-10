@@ -48,13 +48,15 @@ _Author: Juan Sebastian Urrea Lopez_
 
 _Prospective User: Steven Solano_
 
-![Untitled](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/d1d39b1a-bb49-451b-83d3-8b51a6316591)
+![Empathy](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/d1d39b1a-bb49-451b-83d3-8b51a6316591)
 
 ## Empathy Map 3
 
 _Author: Lucciano Eduardo Franco Marquez_
 
 _Prospective User: Mariana Rodriguez_
+
+![Empathy Lucciano](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/c7f7b134-b5ea-4971-9f9c-c077bf59ebe2)
 
 ## Empathy Map 4
 
