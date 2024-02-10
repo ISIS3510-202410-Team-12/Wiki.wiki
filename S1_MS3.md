@@ -97,3 +97,7 @@ _Authors: Laura Daniela Arias Flórez & Juan Diego Castellanos Bonilla_
 
 # Description of the Solution
 
+
+The solution for the challenges of schedule coordination and meeting management lies in UniSchedule, an advanced mobile application tailored mainly for university students but for anyone in need of a comprehensive time management tool. This app seamlessly integrates personal calendars, virtual conference platforms, and collaboration tools into one intuitive platform, streamlining the process of finding common availabilities and setting up meetings with ease. With features like customizable reminders and a user-friendly interface, UniSchedule ensures that users can efficiently organize their commitments without the risk of overlooking any important engagements.
+
+Addressing concerns about privacy and data security, UniSchedule is equipped with sophisticated privacy controls, allowing users to have full control over the visibility of their schedule and personal information. This ensures a secure environment where users can manage their time and collaborate with others, confident that their data is protected. Through its holistic approach to schedule management, UniSchedule offers a practical solution that simplifies the complex task of coordinating across multiple calendars, providing a streamlined, secure, and user-centric experience.
