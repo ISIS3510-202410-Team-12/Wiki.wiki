@@ -43,6 +43,8 @@ Solution:  An app in which each person can type their free time on a schedule , 
 
 ## PAS 5
 
+_Author: Juan Sebastian Urrea Lopez_
+
 **Problem:**
 Coordinating schedules among group members to find a common available time slot and space for meetings is time-consuming and often ineffective.
 
@@ -84,6 +86,16 @@ Develop a dedicated mobile app or web platform specifically designed for your un
 _Author: Juan Sebastian Urrea Lopez_
 
 ## Type 2
+### BQ 2.1
+
+_Author: Juan Esteban Cuellar Argotty_
+
+**Question:**
+How effective do users find the app's space booking feature in terms of ease of use and availability of spaces? Are there any specific features within this process that users find cumbersome or lacking?
+
+**Justification:**
+This question aims to directly enhance the user experience by identifying any difficulties users may encounter while navigating the app, particularly when booking spaces for meetings. Understanding these challenges allows for immediate improvements in the app's interface and functionality, ensuring a smoother booking process. The feedback can be used to refine the app's design, making daily interactions more intuitive and satisfying for users.
+
 
 ## Type 3
 
@@ -96,6 +108,17 @@ Which segment is more frequently used by users, 'My schedule' or 'shared'?
 Importance for the App: The developers uses the information in order to adjust the view's structure, considering the importance by frequently segment visited .
 
 Why this type: Because the user experience is enhanced when developers redesign the view accordingly, but the data is not shown to the user.
+
+### BQ 3.2
+
+_Author: Juan Esteban Cuellar Argotty_
+
+**Question:**
+Would users appreciate a feature that allows them to view real-time occupancy of desired meeting spaces, and how often would they anticipate using this feature within a typical week?
+
+**Justification:**
+This question helps evaluate the potential impact and demand for a new feature that provides real-time occupancy information of meeting spaces. By understanding user interest and anticipated usage frequency, the business can make informed decisions on whether to develop and implement this feature. This addition could significantly enhance the app's utility by enabling users to make more informed decisions about space availability, thereby improving the overall user experience and satisfaction.
+
 
 ## Type 4
 
