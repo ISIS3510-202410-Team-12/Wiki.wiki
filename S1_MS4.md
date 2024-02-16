@@ -98,7 +98,7 @@ Implement an integrated scheduling tool within the university's existing systems
 _Author: Juan Esteban Cuellar Argotty_
 
 **Problem:**
-Difficulty in finding available spaces for university group meetings due to lack of information and coordination among students.
+Difficulty in finding available spaces for peer tutoring meetings due to lack of information and coordination among students.
 
 **Alternatives:**
 1. **Manual Coordination:** Use social media or messaging apps to manually coordinate and share information about available spaces.
