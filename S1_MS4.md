@@ -28,9 +28,16 @@ Develop a feature within the app that allows users to integrate their extracurri
 
 _Author: Juan Sebastian Urrea Lopez_
 
-Problem:  
-Alternatives List:  
-Solution:  
+**Problem:**
+Students often face last-minute changes in their schedules, leading to difficulties in finding available spaces for impromptu study sessions or group meetings. The current challenge lies in the lack of real-time information about space availability, making it challenging to adapt plans quickly based on the dynamic nature of students' schedules.
+
+**Alternatives:**
+- Utilize ad-hoc locations: Settle for available spaces on a first-come, first-served basis, often resulting in crowded and less-than-ideal study environments.
+- Rely on word of mouth: Depend on informal communication channels to discover available spaces, leading to delays and missed opportunities for spontaneous collaboration.
+- Check physical signage: Refer to physical signage on campus for information about space availability, which may not always be up-to-date or easily accessible.
+
+**Solution:**
+Implement a feature within the app that provides real-time updates on space availability, allowing users to quickly identify and reserve spaces on short notice. The app can leverage geolocation technology to guide users to the nearest available spaces, making it easier for students to adapt to schedule changes and find suitable environments for spontaneous study sessions or group meetings. This solution enhances the flexibility and responsiveness of the app in supporting dynamic scheduling needs.
 
 ## PAS 3
 
