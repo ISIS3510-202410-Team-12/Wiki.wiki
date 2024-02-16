@@ -235,6 +235,16 @@ Which of the features available in the current market attract the attention of u
 **Justification:**
 The answer to this question allows us to identify which key features should be implemented/constantly refined within out own application. If we’re aware of the public’s preferences and needs based on what’s currently available to them, we can improve our apps performance (feature wise) and allocate feature-development resources more effectively.
 
+## BQ 3.4
+
+_Author: David Santiago Ortiz Almanza_
+
+**Question:**
+Which schedule customization features in UniSchedule are underutilized or not utilized by the users in the last semester?
+
+**Justificaction:**
+This question is categorized under Type 3 because it directly focuses on assessing the utility and relevance of specific features within the app. By identifying which schedule customization features are less used or ignored by the users, the business can gain valuable insights into which features might need improvements, redesign, or even removal
+
 
 
 ## Type 4
