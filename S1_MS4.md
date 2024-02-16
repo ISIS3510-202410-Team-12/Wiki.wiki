@@ -139,7 +139,7 @@ _Author: Laura Daniela Arias Flórez_
 Constantly changing schedules that alter a persons free-time availability within their friend groups, leading to complications when trying to find a space to hang out together.
 
 **Alternatives:**
-1. **“Voice-to-voice”:* Update each individual friend/friend group as soon as possible on schedule changes before they organize their time based on no longer truthful information.
+1. **“Voice-to-voice”:** Update each individual friend/friend group as soon as possible on schedule changes before they organize their time based on no longer truthful information.
 2. **Shared file/calendar:** Use an online document or calendar where friends can constantly check if the schedule they knew of was still accurate, and recalculating individually available times if changes indeed happened.
 3. **Immediate confirmation:** Simply let everyone set meeting times based on their schedules and later confirm whether or not they can attend.
 
