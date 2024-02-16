@@ -243,6 +243,17 @@ How many available time slots does the user have with their friends this week?
 This question tackles directly what the user is experiencing when using our proposed solution. We can make good use of this information by noticing how easy it is for the user to identify common hang out time with their friends and, based on this, improve their experience if need be.
 
 
+### BQ 2.4
+
+_Author: Lucciano Eduardo Franco Márquez_
+
+**Question:**
+How effectively does the app's automatic suggestion feature for available spaces on campus enhance users' ability to find suitable locations for their events?
+
+**Justification:**
+This question belongs to the type 2 definition because it is focused on improving the user experience in daily interaction with the application. It focuses on how a specific feature of the app, in this case the auto-suggestion of available spaces feature, affects users' ability to find suitable locations for their events.
+
+
 ## Type 3
 
 ### BQ 3.1
@@ -290,6 +301,15 @@ This question is categorized under Type 3 because it directly focuses on assessi
 
 ## Type 4
 
+## BQ 4.1
+
+_Author: Lucciano Eduardo Franco Márquez_
+
+**Question:**
+How can user data collected internally be used to identify market trends and opportunities to collaborate with external companies to generate additional economic benefits?
+
+**Justificaction:**
+The question fits the definition of type 4 because it focuses on how the company can use user data and third-party information to identify collaboration opportunities that generate economic or reputational benefits, without directly providing a benefit to the user. Additionally, it recognizes the influence of external factors, such as market trends, on the response.
 ## Type 5
 
 ### BQ 5.1
