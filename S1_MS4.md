@@ -201,6 +201,16 @@ How effectively does the app's automatic suggestion feature for available spaces
 **Justification:**
 This question focuses specifically on evaluating the effectiveness of one key feature of the app: the automatic suggestion of available spaces on campus for events. By honing in on this aspect, we can assess users' experiences with finding and selecting suitable locations for their activities. Insights from this question can inform refinements to the suggestion algorithm and user interface, ensuring that users can easily discover and book appropriate spaces for their events, ultimately enhancing their overall experience with the app.
 
+### BQ 2.3
+
+_Author: Laura Daniela Arias Flórez_
+
+**Question:**
+How many available time slots does the user have with their friends this week?
+
+**Justification:**
+This question tackles directly what the user is experiencing when using our proposed solution. We can make good use of this information by noticing how easy it is for the user to identify common hang out time with their friends and, based on this, improve their experience if need be.
+
 
 ## Type 3
 
