@@ -96,6 +96,29 @@ Difficulty in finding available spaces for university group meetings due to lack
 **Solution:**
 Develop a dedicated mobile app or web platform specifically designed for your university community that allows students and faculty to post real-time availability of rooms and spaces on campus. The platform could include features like real-time updates, the ability to reserve spaces, notifications for space availability, and integration with the university's existing scheduling systems. This solution leverages technology to streamline the process of finding and booking spaces for group meetings, making it more efficient and accessible for all students.
 
+## PAS 7
+_Author: David Santiago Ortiz Almanza_
+
+**Problem:**
+"As a teaching assistant, my main need is to conduct regular, conflict-free tutoring sessions that respect my students' busy schedules and my academic responsibilities."
+
+**Alternatives:**
+"To work around scheduling conflicts, I've been rescheduling sessions on an ad-hoc basis, which is unreliable and disruptive. At times, I've had to rely on inefficient email chains or deal with the impracticality of shared spreadsheets that quickly become outdated."
+
+**Solution:**
+Implementing an intelligent scheduling platform that integrates with university systems and personal calendars, providing real-time updates and notifications. This platform would use smart algorithms to find the best meeting times and would offer the flexibility to adjust for last-minute changes. Its value lies in reducing the time spent on scheduling and ensuring higher attendance and engagement in tutoring sessions.
+
+## PAS 8
+_Author: David Santiago Ortiz Almanza_
+
+**Problem:**
+"I need to efficiently coordinate study sessions for multiple students with varying schedules without invading their privacy or my own."
+
+**Alternatives:**
+"Currently, I try to manually match everyone's availability, which is time-consuming and often leads to conflicts. I've also tried using group chats and messaging apps, but this results in a clutter of messages and the need for constant back-and-forth communication. Some solutions have raised concerns about privacy when sharing available times."
+
+**Solution:**
+A dedicated privacy-conscious group scheduling tool specifically designed for educational settings. This tool would allow students to input their available times without revealing their entire schedule. The system could automatically suggest optimal times for group study and allow for quick polling on finalizing the best slot. This not only streamlines the process but also keeps personal schedules private.
 
 
 # Context Canvas
