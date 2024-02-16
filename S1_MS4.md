@@ -1,3 +1,34 @@
+# Table of Contents
+
+1. [Description of the Problems and the Proposed Solution](#description-of-the-problems-and-the-proposed-solution)
+    - [Description of the Problem](#description-of-the-problem)
+    - [Proposed Solution](#proposed-solution)
+2. [Analytics Persona](#analytics-persona)
+3. [Problems-Alternative-Solutions (PAS)](#problems-alternative-solutions-pas)
+    - [PAS 1](#pas-1)
+    - [PAS 2](#pas-2)
+    - [PAS 3](#pas-3)
+    - [PAS 4](#pas-4)
+    - [PAS 5](#pas-5)
+    - [PAS 6](#pas-6)
+    - [PAS 7](#pas-7)
+    - [PAS 8](#pas-8)
+4. [Context Canvas](#context-canvas)
+5. [Business Questions](#business-questions)
+    - [Type 1](#type-1)
+    - [Type 2](#type-2)
+        - [BQ 2.1](#bq-21)
+        - [BQ 2.2](#bq-22)
+    - [Type 3](#type-3)
+        - [BQ 3.1](#bq-31)
+        - [BQ 3.2](#bq-32)
+    - [Type 4](#type-4)
+    - [Type 5](#type-5)
+        - [BQ 5.1](#bq-51)
+        - [BQ 5.2](#bq-52)
+6. [VD Map](#vd-map)
+
+
 # Description of the problems and the proposed solution
 
 ## Description of the problem
