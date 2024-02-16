@@ -53,7 +53,7 @@ An app in which each person can type their free time on a schedule , providing t
 
 ## PAS 5
 
-_Author: Juan Sebastian Urrea Lopez_
+_Author: Juan Esteban Cuellar Argotty_
 
 **Problem:**
 Coordinating schedules among group members to find a common available time slot and space for meetings is time-consuming and often ineffective.
@@ -106,7 +106,7 @@ This question aims to directly enhance the user experience by identifying any di
 
 ## Type 3
 
-### BQ 3
+### BQ 3.1
 
 _Author: Juan Diego Castellanos Bonilla_
 
@@ -130,7 +130,7 @@ This question helps evaluate the potential impact and demand for a new feature t
 
 ## Type 4
 
-## Type 5 (*)
+## Type 5
 
 ### BQ 5.1
 
