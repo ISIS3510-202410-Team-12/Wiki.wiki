@@ -36,7 +36,7 @@ Solution: To address this issue, a mobile app is proposed. The app provides a co
 ## PAS 4
 
 _Author: Juan Diego Castellanos Bonilla_
-A student has difficulty finding directions, often gets lost, and struggles to find places because he has trouble orienting himself.
+
 Problem: A student has difficulty finding spaces to work with teammates and often gets called or dropout of the group. This lead to struggles and poor academic performance as he has trouble managing his time. 
 Alternatives: The student tell his group his free time and skips lunch because of that or classes.   
 Solution:  An app in which each person can type their free time on a schedule , providing the free spaces for them to work.
