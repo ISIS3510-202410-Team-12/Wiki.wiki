@@ -163,6 +163,37 @@ Having too many schedules to organize together in order to identify available ti
 Offer an app that is capable of integrating the schedules of different people and point out possible reunion times based on how many people are capable of meeting up at the given times.
 
 
+## PAS 11
+
+_Author: Lucciano Eduardo Franco Márquez_
+
+**Problem:**
+Many college students face difficulties balancing their academic commitments with their extracurricular responsibilities, resulting in inefficient time and stress management. This can lead to decreased academic performance and a feeling of overwhelm among students.
+
+**Alternatives:**
+1. **Plan flexible schedules with friends to meet responsibilities
+2. **Structure a plan that covers personal activities without leaving aside curricular activities
+
+**Solution:**
+An app could allow students to create to-do lists and set short- and long-term goals, helping them prioritize their activities and stay focused on their goals.
+
+
+## PAS 12
+
+_Author: Lucciano Eduardo Franco Márquez_
+
+**Problem:**
+Students often encounter last-minute changes to their class schedules or assignment requirements, making it difficult for them to find available time to study, participate in extracurricular activities, or get adequate rest.
+
+**Alternatives:**
+1. **Develop an online system that allows students to reserve study spaces, meeting rooms or common areas in real time. This platform could display up-to-date availability of spaces and allow students to make reservations quickly and conveniently.
+2. **Create a mobile application dedicated exclusively to helping students find available spaces to study or meet. This application could show in real time the availability of different areas on campus and allow users to make reservations or receive notifications about changes in the status of spaces.
+
+**Solution:**
+Such a mobile app would make it easier for students to find and reserve study or meeting spaces on campus, helping them quickly adapt to changes in their schedules and maximizing their study and collaboration time.
+
+
+
 # Context Canvas
 
 
