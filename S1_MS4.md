@@ -155,6 +155,14 @@ Implement a platform that allows for schedule coordination, offering each indivi
 
 ## Type 1
 
+### BQ 1.1
+
+_Author: David Santiago Ortiz Almanza_
+
+**Question:** What are the most common devices and operating systems experiencing crashes within the UniSchedule app, and are there specific features associated with these crashes?
+
+**Justification:** This question is categorized under App's Telemetry because it directly addresses app stability issues (crashes) and seeks to correlate them with specific types of devices and operating systems, which is essential for identifying and rectifying compatibility or performance-related problems.
+
 ## Type 2
 
 ### BQ 2.1
