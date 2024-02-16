@@ -13,9 +13,16 @@
 
 _Author: Juan Sebastian Urrea Lopez_
 
-Problem:  
-Alternatives List:  
-Solution:  
+**Problem:**
+Many university students struggle with organizing their extracurricular activities and commitments alongside their academic schedules, leading to missed opportunities and fragmented time management.
+
+**Alternatives:**
+- Manual Tracking: Students rely on handwritten planners or digital calendars to track their schedules, which can become overwhelming and difficult to manage.
+- Ad Hoc Coordination: Students informally communicate with group members via messaging apps or in-person discussions to schedule meetings, resulting in confusion and missed opportunities.
+- Limited Visibility: Students lack visibility into each other's schedules and availability, making it challenging to find common meeting times and coordinate effectively.
+
+**Solution:**
+Develop a feature within the app that allows users to integrate their extracurricular activities and commitments into their existing schedules. This feature could include options to categorize activities, set reminders, and share schedules with group members. By providing a centralized platform for managing both academic and extracurricular schedules, the app empowers users to better organize their time and coordinate meetings with greater efficiency, ultimately enhancing their overall productivity and success.
 
 ## PAS 2
 
