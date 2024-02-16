@@ -133,6 +133,7 @@ _Author: David Santiago Ortiz Almanza_
 A dedicated privacy-conscious group scheduling tool specifically designed for educational settings. This tool would allow students to input their available times without revealing their entire schedule. The system could automatically suggest optimal times for group study and allow for quick polling on finalizing the best slot. This not only streamlines the process but also keeps personal schedules private.
 
 ## PAS 9
+
 _Author: Laura Daniela Arias Flórez_
 
 **Problem:**
@@ -146,6 +147,20 @@ Constantly changing schedules that alter a persons free-time availability within
 **Solution:**
 Implement a platform that allows for schedule coordination, offering each individual the possibility to simply update their own schedule and have their friends automatically have access to the updated information and how this affects their free time as a whole. 
 
+## PAS 10
+
+_Author: Laura Daniela Arias Flórez_
+
+**Problem:**
+Having too many schedules to organize together in order to identify available time slots where everyone is free.
+
+**Alternatives:**
+1. **Online simple schedule app:** Use an online schedule app that simply meets the need to link everything together or even make a new schedule that indicates free time slots instead of occupied time slots.
+2. **Pen and paper:** Print or hand-draw the schedule to markup everyone’s free time.
+3. **Voice/text message:** Ask every time who is available and when in order to find common grounds.
+
+**Solution:**
+Offer an app that is capable of integrating the schedules of different people and point out possible reunion times based on how many people are capable of meeting up at the given times.
 
 
 # Context Canvas
