@@ -187,6 +187,17 @@ Would users appreciate a feature that allows them to view real-time occupancy of
 **Justification:**
 This question helps evaluate the potential impact and demand for a new feature that provides real-time occupancy information of meeting spaces. By understanding user interest and anticipated usage frequency, the business can make informed decisions on whether to develop and implement this feature. This addition could significantly enhance the app's utility by enabling users to make more informed decisions about space availability, thereby improving the overall user experience and satisfaction.
 
+### BQ 3.3
+
+_Author: Laura Daniela Arias Flórez_
+
+**Question:**
+Which of the features available in the current market attract the attention of users the most? 
+
+**Justification:**
+The answer to this question allows us to identify which key features should be implemented/constantly refined within out own application. If we’re aware of the public’s preferences and needs based on what’s currently available to them, we can improve our apps performance (feature wise) and allocate feature-development resources more effectively.
+
+
 
 ## Type 4
 
