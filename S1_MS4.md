@@ -41,6 +41,35 @@ Problem: A student has difficulty finding spaces to work with teammates and ofte
 Alternatives: The student tell his group his free time and skips lunch because of that or classes.   
 Solution:  An app in which each person can type their free time on a schedule , providing the free spaces for them to work.
 
+## PAS 5
+
+**Problem:**
+Coordinating schedules among group members to find a common available time slot and space for meetings is time-consuming and often ineffective.
+
+**Alternatives:**
+1. **Doodle Polls or Similar Tools:** Use external scheduling tools to find common availability but still face the challenge of finding an available space.
+2. **Group Chats:** Discuss and agree on meeting times in group chats, which can be chaotic and inefficient.
+3. **Fixed Schedule:** Set a fixed weekly meeting time and space, which may not always accommodate everyone's changing schedules.
+
+**Solution:**
+Implement an integrated scheduling tool within the university's existing systems or as a standalone app that combines space availability with group members' schedules. This tool would allow users to input their available times, and then it would automatically suggest meeting times and available spaces that fit everyone's schedule. The solution would incorporate features such as automatic calendar updates, reminders, and the ability to book spaces directly through the app, ensuring that finding and scheduling group meetings is seamless and efficient.
+
+
+## PAS 6
+
+_Author: Juan Esteban Cuellar Argotty_
+
+**Problem:**
+Difficulty in finding available spaces for university group meetings due to lack of information and coordination among students.
+
+**Alternatives:**
+1. **Manual Coordination:** Use social media or messaging apps to manually coordinate and share information about available spaces.
+2. **Centralized Physical Bulletin Board:** Establish a physical bulletin board on campus where available spaces are posted daily.
+3. **Existing University Resources:** Rely on university-provided scheduling systems or apps, which might not be fully updated or user-friendly.
+
+**Solution:**
+Develop a dedicated mobile app or web platform specifically designed for your university community that allows students and faculty to post real-time availability of rooms and spaces on campus. The platform could include features like real-time updates, the ability to reserve spaces, notifications for space availability, and integration with the university's existing scheduling systems. This solution leverages technology to streamline the process of finding and booking spaces for group meetings, making it more efficient and accessible for all students.
+
 
 
 # Context Canvas
