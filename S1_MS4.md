@@ -257,7 +257,7 @@ This question tackles directly what the user is experiencing when using our prop
 _Author: Lucciano Eduardo Franco Márquez_
 
 **Question:**
-How effectively does the app's automatic suggestion feature for available spaces on campus enhance users' ability to find suitable locations for their events?
+How does the app's auto-suggestion of available campus spaces improve users' ability to find suitable locations for their events? Are there specific aspects of this feature that users find particularly useful or that could be improved?
 
 **Justification:**
 This question belongs to the type 2 definition because it is focused on improving the user experience in daily interaction with the application. It focuses on how a specific feature of the app, in this case the auto-suggestion of available spaces feature, affects users' ability to find suitable locations for their events.
