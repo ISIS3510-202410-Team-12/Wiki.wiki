@@ -196,6 +196,9 @@ Such a mobile app would make it easier for students to find and reserve study or
 
 # Context Canvas
 
+![Untitled](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/324a1cdd-b968-4ca2-a5f3-2e515e0fcdfc)
+
+
 
 # Business questions
 
