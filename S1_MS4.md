@@ -24,8 +24,8 @@ UniSchedule is a comprehensive mobile application designed primarily for univers
 
 ![Analytics Persona](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/28191d6e-a0fd-4d1a-b1c9-7bfc36359a82)
 
+![persona M4 analitica](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/52b603e2-f3e4-4302-83e6-c59c3734c7ab)
 
-[persona MS4 analisis.pdf](https://github.com/ISIS3510-202410-Team-13/Wiki/files/14318001/persona.MS4.analisis.pdf)
 
 # Problems-Alternative-Solutions (PAS)
 
