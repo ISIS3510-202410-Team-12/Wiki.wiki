@@ -20,10 +20,12 @@ The problem addressed by UniSchedule is the complexity and inconvenience faced b
 
 UniSchedule is a comprehensive mobile application designed primarily for university students, aiming to simplify schedule coordination and meeting management. It integrates personal calendars, virtual conference platforms, and collaboration tools into a single, user-friendly platform, making it easier to find common availabilities and set up meetings. The app also prioritizes user privacy and data security with advanced privacy controls, ensuring users can manage their schedules and collaborate securely. Overall, UniSchedule provides a streamlined and secure solution for efficient time management and meeting coordination.
 
-
 # Analytics Persona
 
 ![Analytics Persona](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/28191d6e-a0fd-4d1a-b1c9-7bfc36359a82)
+
+
+[persona MS4 analisis.pdf](https://github.com/ISIS3510-202410-Team-13/Wiki/files/14318001/persona.MS4.analisis.pdf)
 
 # Problems-Alternative-Solutions (PAS)
 
