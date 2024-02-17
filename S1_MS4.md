@@ -287,7 +287,7 @@ Which of the features available in the current market attract the attention of u
 **Justification:**
 The answer to this question allows us to identify which key features should be implemented/constantly refined within out own application. If we’re aware of the public’s preferences and needs based on what’s currently available to them, we can improve our apps performance (feature wise) and allocate feature-development resources more effectively.
 
-## BQ 3.4
+### BQ 3.4
 
 _Author: David Santiago Ortiz Almanza_
 
@@ -301,7 +301,7 @@ This question is categorized under Type 3 because it directly focuses on assessi
 
 ## Type 4
 
-## BQ 4.1
+### BQ 4.1
 
 _Author: Lucciano Eduardo Franco Márquez_
 
