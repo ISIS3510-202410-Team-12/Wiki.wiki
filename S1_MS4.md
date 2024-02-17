@@ -189,14 +189,14 @@ An app could allow students to create to-do lists and set short- and long-term g
 _Author: Lucciano Eduardo Franco Márquez_
 
 **Problem:**
-Students often encounter last-minute changes to their class schedules or assignment requirements, making it difficult for them to find available time to study, participate in extracurricular activities, or get adequate rest.
+Students have problems keeping up with personal and family activities due to university commitments or simple physical fatigue.
 
 **Alternatives:**
-1. **Develop an online system that allows students to reserve study spaces, meeting rooms or common areas in real time. This platform could display up-to-date availability of spaces and allow students to make reservations quickly and conveniently.
-2. **Create a mobile application dedicated exclusively to helping students find available spaces to study or meet. This application could show in real time the availability of different areas on campus and allow users to make reservations or receive notifications about changes in the status of spaces.
+1. **Develop a weekly to-do to know and have the time measured so that you can rest or do pending items and fulfill your aspirations.
+2. **Have an app that examines your tasks and proposes a rest or concentration schedule to complete your week.
 
 **Solution:**
-Such a mobile app would make it easier for students to find and reserve study or meeting spaces on campus, helping them quickly adapt to changes in their schedules and maximizing their study and collaboration time.
+An app that, depending on their homework, has different times to rest and give students the opportunity to do everything they set out to do
 
 
 
