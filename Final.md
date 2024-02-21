@@ -344,26 +344,26 @@ What are the preferred times and locations for users to hold their meetings?
 
 _Author: Juan Diego Castellanos Bonilla_
 
-**context:**
+**context:** I´m a undergraduate student who´s starting to work for a company. For me is very important to study, to strive in college and having time free in my weekends to share with loveones. I usually waste a lot of time looking for someone free because of this.
 
-**User Action:**
+**User Action:** Open the app and look up for the loveones schedule. so I can spend my free time with them and having all my work done for that moment.
 
-**System Response:**
+**System Response:** The app recommends me friends whos I can see the schedule without searching so I dont waste time looking for the schedule or asking them.
 
-**EXecution Context:**
+**Execution Context:** The user sends a request to obtain a list of friends with they schedule and a comparation with his schedule so he can know who´s free at that time. 
 
 
 ### Funcional scenario 2
 
 _Author: Juan Diego Castellanos Bonilla_
 
-**context:**
+**context:** I´m in my last semester of university, i don´t have a lot of courses. However, it is dificult for me to keep dividing my free time and the time I need to spend on the courses. A friend recommended me this app and with it i can separate my schedule to work at the same time as he is in class and then share my free time and lunch with him. Also I can check my metrics to see how much time I spend working.
 
-**User Action:**
+**User Action:** I log into the app and look at my information. 
 
-**System Response:**
+**System Response:** If the username and password are correct show the account information, otherwise report that credentials are invalid and send him to log screen again.
 
-**EXecution Context:**
+**Execution Context:** The user is sending a login request.
 
 # QS quality scenarios (At least 12 quality scenarios for the group of 6)
 
