@@ -371,15 +371,15 @@ _Author: Juan Diego Castellanos Bonilla_
 
 _Author: Juan Diego Castellanos Bonilla_
 
-**Scenario Name:**
+**Scenario Name:** high luminosity enviroment 
 
-**Quality Attributes:**
+**Quality Attributes:** Usability 
 
-**App Status and Context:**
+**App Status and Context:** The user is using the app to search for some time together with friends during the morning in an area with no covers, resulting in high luminosity.
 
-**Changes in the Context:**
+**Changes in the Context:** The user's phone screen is set to automatic brightness adjustment, increasing screen brightness due to the high ambient light.
 
-**System Reaction:**
+**System Reaction:** The app detects the high luminosity environment and automatically adjusts its user interface to provide enhanced visibility in high-light conditions. This includes increasing text size, enhancing contrast, and enabling a dark mode option if available, ensuring that users can comfortably navigate the app and see the schedule even in challenging lighting conditions.
 
 
 ### Quality scenario 2
