@@ -189,3 +189,155 @@ Students have problems keeping up with personal and family activities due to uni
 **Solution:**
 An app that, depending on their homework, has different times to rest and give students the opportunity to do everything they set out to do
 
+# Context Canvas
+
+![Untitled](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/324a1cdd-b968-4ca2-a5f3-2e515e0fcdfc)
+
+# Describe the XZ persona for your problem
+
+(At least 3 prospective personas and an Analytics personas in total
+for the group of 6)
+
+# Describe the XY Empathy maps for your problem
+
+(At least 4 empathy maps in total for the group of 5 or 6.)
+
+# Business questions
+
+## Type 1
+
+### BQ 1.1
+
+_Author: David Santiago Ortiz Almanza_
+
+**Question:** What are the most common devices and operating systems experiencing crashes within the UniSchedule app, and are there specific features associated with these crashes?
+
+**Justification:** This question is categorized under App's Telemetry because it directly addresses app stability issues (crashes) and seeks to correlate them with specific types of devices and operating systems, which is essential for identifying and rectifying compatibility or performance-related problems.
+
+## Type 2
+
+### BQ 2.1
+
+_Author: Juan Esteban Cuellar Argotty_
+
+**Question:**
+How effective do users find the app's space booking feature in terms of ease of use and availability of spaces? Are there any specific features within this process that users find cumbersome or lacking?
+
+**Justification:**
+This question aims to directly enhance the user experience by identifying any difficulties users may encounter while navigating the app, particularly when booking spaces for meetings. Understanding these challenges allows for immediate improvements in the app's interface and functionality, ensuring a smoother booking process. The feedback can be used to refine the app's design, making daily interactions more intuitive and satisfying for users.
+
+
+### BQ 2.2
+
+_Author: Juan Sebastian Urrea Lopez_
+
+**Question:**
+How effectively does the app's automatic suggestion feature for available spaces on campus enhance users' ability to find suitable locations for their events?
+
+**Justification:**
+This question focuses specifically on evaluating the effectiveness of one key feature of the app: the automatic suggestion of available spaces on campus for events. By honing in on this aspect, we can assess users' experiences with finding and selecting suitable locations for their activities. Insights from this question can inform refinements to the suggestion algorithm and user interface, ensuring that users can easily discover and book appropriate spaces for their events, ultimately enhancing their overall experience with the app.
+
+### BQ 2.3
+
+_Author: Laura Daniela Arias Flórez_
+
+**Question:**
+How many available time slots does the user have with their friends this week?
+
+**Justification:**
+This question tackles directly what the user is experiencing when using our proposed solution. We can make good use of this information by noticing how easy it is for the user to identify common hang out time with their friends and, based on this, improve their experience if need be.
+
+
+### BQ 2.4
+
+_Author: Lucciano Eduardo Franco Márquez_
+
+**Question:**
+How satisfied are users with the app's notification system for informing them about changes in space availability and upcoming events?
+
+**Justification:**
+This question aims to assess the effectiveness of the app's notification system in keeping users informed about changes in space availability and upcoming events. By understanding users' satisfaction levels with this feature, we can identify any areas for improvement and ensure that users receive timely and relevant notifications, enhancing their overall experience with the app.
+
+## Type 3
+
+### BQ 3.1
+
+_Author: Juan Diego Castellanos Bonilla_
+
+**Question:**
+Which segment is more frequently used by users, 'My schedule' or 'shared'?
+
+**Justification:**
+- Importance for the App: The developers uses the information in order to adjust the view's structure, considering the importance by frequently segment visited .
+- Why this type: Because the user experience is enhanced when developers redesign the view accordingly, but the data is not shown to the user.
+
+### BQ 3.2
+
+_Author: Juan Esteban Cuellar Argotty_
+
+**Question:**
+Would users appreciate a feature that allows them to view real-time occupancy of desired meeting spaces, and how often would they anticipate using this feature within a typical week?
+
+**Justification:**
+This question helps evaluate the potential impact and demand for a new feature that provides real-time occupancy information of meeting spaces. By understanding user interest and anticipated usage frequency, the business can make informed decisions on whether to develop and implement this feature. This addition could significantly enhance the app's utility by enabling users to make more informed decisions about space availability, thereby improving the overall user experience and satisfaction.
+
+### BQ 3.3
+
+_Author: Laura Daniela Arias Flórez_
+
+**Question:**
+Which of the features available in the current market attract the attention of users the most? 
+
+**Justification:**
+The answer to this question allows us to identify which key features should be implemented/constantly refined within out own application. If we’re aware of the public’s preferences and needs based on what’s currently available to them, we can improve our apps performance (feature wise) and allocate feature-development resources more effectively.
+
+### BQ 3.4
+
+_Author: David Santiago Ortiz Almanza_
+
+**Question:**
+Which schedule customization features in UniSchedule are underutilized or not utilized by the users in the last semester?
+
+**Justificaction:**
+This question is categorized under Type 3 because it directly focuses on assessing the utility and relevance of specific features within the app. By identifying which schedule customization features are less used or ignored by the users, the business can gain valuable insights into which features might need improvements, redesign, or even removal
+
+
+
+## Type 4
+
+### BQ 4.1
+
+_Author: Lucciano Eduardo Franco Márquez_
+
+**Question:**
+How can user data collected internally be used to identify market trends and opportunities to collaborate with external companies to generate additional economic benefits?
+
+**Justificaction:**
+The question fits the definition of type 4 because it focuses on how the company can use user data and third-party information to identify collaboration opportunities that generate economic or reputational benefits, without directly providing a benefit to the user. Additionally, it recognizes the influence of external factors, such as market trends, on the response.
+## Type 5
+
+### BQ 5.1
+
+_Author: Juan Diego Castellanos Bonilla_
+
+**Question:**
+Which of the most popular features that are available in the last version of the app can cause the most amount of crashes or bugs?
+
+**Justification:**
+- Importance for the App: it helps determine the popular feature that generates more crashes in the app, therefore help the programmer  getting rid of unstable behavior for the user.
+- Why this type: This is a type 3 and type 1 question. as developers, can improve the user experience by fixing these crashes that are generated by a feature.
+
+
+### BQ 5.2
+
+_Author: Juan Sebastian Urrea Lopez_
+
+**Question:**
+What are the preferred times and locations for users to hold their meetings?
+
+
+# VD Map 
+
+#FS funcional scenarios  (a. At least 12 functional scenarios for the group of 6)
+
+# QS quality scenarios (At least 12 quality scenarios for the group of 6)
