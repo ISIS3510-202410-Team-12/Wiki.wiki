@@ -340,4 +340,58 @@ What are the preferred times and locations for users to hold their meetings?
 
 #FS funcional scenarios  (a. At least 12 functional scenarios for the group of 6)
 
+### Funcional scenario 1
+
+_Author: Juan Diego Castellanos Bonilla_
+
+**context:**
+
+**User Action:**
+
+**System Response:**
+
+**EXecution Context:**
+
+
+### Funcional scenario 2
+
+_Author: Juan Diego Castellanos Bonilla_
+
+**context:**
+
+**User Action:**
+
+**System Response:**
+
+**EXecution Context:**
+
 # QS quality scenarios (At least 12 quality scenarios for the group of 6)
+
+### Quality scenario 1
+
+_Author: Juan Diego Castellanos Bonilla_
+
+**Scenario Name:**
+
+**Quality Attributes:**
+
+**App Status and Context:**
+
+**Changes in the Context:**
+
+**System Reaction:**
+
+
+### Quality scenario 2
+
+_Author: Juan Diego Castellanos Bonilla_
+
+**Scenario Name:**
+
+**Quality Attributes:**
+
+**App Status and Context:**
+
+**Changes in the Context:**
+
+**System Reaction:**
