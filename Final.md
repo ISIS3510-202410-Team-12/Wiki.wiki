@@ -11,12 +11,12 @@ The problem addressed by UniSchedule is the complexity and inconvenience faced b
 
 UniSchedule is a comprehensive mobile application designed primarily for university students, aiming to simplify schedule coordination and meeting management. It integrates personal calendars, virtual conference platforms, and collaboration tools into a single, user-friendly platform, making it easier to find common availabilities and set up meetings. The app also prioritizes user privacy and data security with advanced privacy controls, ensuring users can manage their schedules and collaborate securely. Overall, UniSchedule provides a streamlined and secure solution for efficient time management and meeting coordination.
 
-##Revenue Value 
+## Revenue Value 
 
-##Value proposal
+## Value proposal
 
-##Describe problem with XY(PAS) structure 
-# Problems-Alternative-Solutions (PAS)
+# Describe problem with XY(PAS) structure 
+## Problems-Alternative-Solutions (PAS)
 
 ## PAS 1
 
