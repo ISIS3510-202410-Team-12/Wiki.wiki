@@ -386,12 +386,12 @@ _Author: Juan Diego Castellanos Bonilla_
 
 _Author: Juan Diego Castellanos Bonilla_
 
-**Scenario Name:**
+**Scenario Name:** Maintenance of the app 
 
-**Quality Attributes:**
+**Quality Attributes:**  Availability
 
-**App Status and Context:**
+**App Status and Context:** The user just went out of class and want to look for some friends who are available since it just finish all the activities.
 
-**Changes in the Context:**
+**Changes in the Context:** The user is trying to log in the app to look up the schedule of friends and see if they are free, or important information the user want to know, however they app is in maintenance at that moment.
 
-**System Reaction:**
+**System Reaction:** The app displays a message to notify the user that the app is unavailable at the moment do to programmed maintenance. 
