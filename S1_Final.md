@@ -401,32 +401,23 @@ _Author: Juan Diego Castellanos Bonilla_
 
 **Execution Context:** The user is sending a login request.
 
-### Funcional scenario 3
-
-_Author: Lucciano Eduardo Franco Márquez_
-
-
-**Context:** I am a university student committed to my academic performance, but I also want to maintain an active and balanced social life. I often find myself struggling to find time to study while organizing get-togethers with friends to relax.
-
-**User Action:** I access the app and look for a feature that allows me to integrate my class schedule and extracurricular activities with those of my closest friends. I want to make sure I can set aside time to study and also spend time with them.
-
-**System Response:** The app displays a combined view of my academic schedule and that of my friends, highlighting overlaps and times when we are both free. Additionally, it suggests optimal periods for studying and ideal times to schedule social activities.
-
-**Execution Context:** After reviewing the information provided by the application, I plan my studies at the suggested times and reserve spaces in my calendar for social gatherings with my friends. The app also allows me to easily send invitations via messages to coordinate meetups.
+| Funcional scenario 3                         |                                                                                   |
+|--------------------------------------------|-----------------------------------------------------------------------------------|
+| Context                              | I am a university student committed to my academic performance, but I also want to maintain an active and balanced social life. I often find myself struggling to find time to study while organizing get-togethers with friends to relax.          |
+| Author                                     | Lucciano Eduardo Franco Márquez                                                      |
+| User Action                         | I access the app and look for a feature that allows me to integrate my class schedule and extracurricular activities with those of my closest friends. I want to make sure I can set aside time to study and also spend time with them. |
+| System Response                     |The app displays a combined view of my academic schedule and that of my friends, highlighting overlaps and times when we are both free. Additionally, it suggests optimal periods for studying and ideal times to schedule social activities.|
+| Execution Context                     | After reviewing the information provided by the application, I plan my studies at the suggested times and reserve spaces in my calendar for social gatherings with my friends. The app also allows me to easily send invitations via messages to coordinate meetups.|
 
 
-### Funcional scenario 4
+| Funcional scenario 4                         |                                                                                   |
+|--------------------------------------------|-----------------------------------------------------------------------------------|
+| Context                              | I am an advanced undergraduate student who is working on a major research project as part of my degree program. I need to effectively coordinate my work with that of my teammates and ensure I meet established deadlines.                           |
+| Author                                     | Lucciano Eduardo Franco Márquez                                                      |
+| User Action                         | I access the application and look for a feature that allows me to collaborate effectively with my research team. I want to be able to assign specific tasks, set deadlines, and keep track of project progress in a way that is transparent and accessible to all team members.                                      |
+| System Response                     |The application offers me a project management platform that includes online collaboration tools. I can create a dedicated space for my research team where we can share documents, discuss ideas, and set deadlines for different stages of the project.                      |
+| Execution Context                     | Using the application, I invite my teammates to join the collaborative space and assign specific tasks to each member. The app allows us to track project progress, schedule regular meetings, and communicate efficiently to resolve any issues that arise during the research process. Thanks to this tool, our team can work in a more collaborative and organized way, which helps us achieve our academic goals more effectively. 
 
-_Author: Lucciano Eduardo Franco Márquez_
-
-
-**Context:** I am an advanced undergraduate student who is working on a major research project as part of my degree program. I need to effectively coordinate my work with that of my teammates and ensure I meet established deadlines.
-
-**User Action:** I access the application and look for a feature that allows me to collaborate effectively with my research team. I want to be able to assign specific tasks, set deadlines, and keep track of project progress in a way that is transparent and accessible to all team members.
-
-**System Response:** The application offers me a project management platform that includes online collaboration tools. I can create a dedicated space for my research team where we can share documents, discuss ideas, and set deadlines for different stages of the project.
-
-**Execution Context:** Using the application, I invite my teammates to join the collaborative space and assign specific tasks to each member. The app allows us to track project progress, schedule regular meetings, and communicate efficiently to resolve any issues that arise during the research process. Thanks to this tool, our team can work in a more collaborative and organized way, which helps us achieve our academic goals more effectively.
 
 | FS5                     |                                                                                   |
 |--------------------------------------------|-----------------------------------------------------------------------------------|
@@ -481,33 +472,24 @@ _Author: Juan Diego Castellanos Bonilla_
 **System Reaction:** The app displays a message to notify the user that the app is unavailable at the moment do to programmed maintenance. 
 
 
-### Quality scenario 3
+| Quality scenario 3                         |                                                                                   |
+|--------------------------------------------|-----------------------------------------------------------------------------------|
+| Scenario Name                              | Efficient Data Management on Low Speed Connections                           |
+| Author                                     | Lucciano Eduardo Franco Márquez                                                      |
+| Quality Attributes                         | Performance, Eventual Connectivity                                      |
+| App Status and Context                     | The user is using the app in an area with low-speed or intermittent mobile data connection.                      |
+| Changes in the Context                     | While the user attempts to upload data to the application, they experience slow connection speed or intermittent disconnection periods. |
+| System Reaction                            | The application is designed to optimize performance under conditions of limited connectivity. It uses smart caching and progressive loading techniques to ensure a smooth experience even on slow connections. Additionally, it provides clear visual indicators to inform the user of connection status and offers options to reduce data usage, such as loading low-resolution images or prioritizing critical content. |
 
-_Author: Lucciano Eduardo Franco Márquez_
 
-**Scenario Name:** Efficient Data Management on Low Speed Connections 
-
-**Quality Attributes:**  Performance, Eventual Connectivity
-
-**App Status and Context:** The user is using the app in an area with low-speed or intermittent mobile data connection.
-
-**Changes in the Context:** While the user attempts to upload data to the application, they experience slow connection speed or intermittent disconnection periods.
-
-**System Reaction:** The application is designed to optimize performance under conditions of limited connectivity. It uses smart caching and progressive loading techniques to ensure a smooth experience even on slow connections. Additionally, it provides clear visual indicators to inform the user of connection status and offers options to reduce data usage, such as loading low-resolution images or prioritizing critical content.
-
-### Quality scenario 4
-
-_Author: Lucciano Eduardo Franco Márquez_
-
-**Scenario Name:** Accessibility for Users with Visual Impairments 
-
-**Quality Attributes:**  Accessibility, Usability
-
-**App Status and Context:** The user has low vision and needs to access the application to manage their agenda and find availability of friends.
-
-**Changes in the Context:** The user uses a screen reader or assistive technologies to interact with the application due to their visual impairment.
-
-**System Reaction:** The app is designed with accessibility principles in mind and supports assistive technologies such as screen readers. It uses descriptive labels for visual elements, provides keyboard shortcuts and voice navigation options, and offers a consistent and understandable user experience for those who are visually impaired. Additionally, the app offers the ability to customize accessibility settings based on individual user needs, ensuring an optimal experience for all users, regardless of their visual abilities.
+|Quality scenario 4                         |                                                                                   |
+|--------------------------------------------|-----------------------------------------------------------------------------------|
+| Scenario Name                              | Accessibility for Users with Visual Impairments                           |
+| Author                                     | Lucciano Eduardo Franco Márquez                                                      |
+| Quality Attributes                         | Accessibility, Usability                                      |
+| App Status and Context                     | The user has low vision and needs to access the application to manage their agenda and find availability of friends.                      |
+| Changes in the Context                     | The user uses a screen reader or assistive technologies to interact with the application due to their visual impairment. |
+| System Reaction                            | The app is designed with accessibility principles in mind and supports assistive technologies such as screen readers. It uses descriptive labels for visual elements, provides keyboard shortcuts and voice navigation options, and offers a consistent and understandable user experience for those who are visually impaired. Additionally, the app offers the ability to customize accessibility settings based on individual user needs, ensuring an optimal experience for all users, regardless of their visual abilities. |
 
 | QS5                         |                                                                                   |
 |--------------------------------------------|-----------------------------------------------------------------------------------|
