@@ -338,7 +338,7 @@ What are the preferred times and locations for users to hold their meetings?
 
 # VD Map 
 
-#FS funcional scenarios  (a. At least 12 functional scenarios for the group of 6)
+# FS funcional scenarios  (a. At least 12 functional scenarios for the group of 6)
 
 ### Funcional scenario 1
 
