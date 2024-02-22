@@ -3,31 +3,33 @@
 
 # Detailed Description
 
-## Description of the problem
+## Description of the Problem
 
 The problem addressed by UniSchedule is the complexity and inconvenience faced by university students and others in coordinating schedules and managing meetings. Traditional methods of finding common availabilities, organizing commitments, and setting up meetings across multiple platforms can be cumbersome and time-consuming. Additionally, concerns about privacy and data security in managing personal information and schedules further complicate the process. This creates a need for a unified, secure, and efficient tool to streamline time management and enhance collaboration without compromising personal data integrity.
 
-## Proposed solution
+## Proposed Solution
 
 Schedule is a comprehensive mobile application designed primarily for university students, aiming to simplify schedule coordination and meeting management. It integrates personal calendars, virtual conference platforms, and collaboration tools into a single, user-friendly platform, making it easier to find common availability and set up meetings. The app also prioritizes user privacy and data security with advanced privacy controls, ensuring users can manage their schedules and collaborate securely. Overall, Schedule provides a streamlined and secure solution for efficient time management and meeting coordination.
 
-## Revenue Value 
+## Revenue Model
 
-The main source of income that we propose for the application are ads, since we believe that being a solution with a massive purpose it would not make sense to charge and it would be better to be a freemium app, however, if the user does not want ads, they can pay a one-time fee to be ad-free in the app.
+We could define the first fraction of our proposed revenue model as in-app advertising that follows a “freemium” methodology. What we mean by this is that we intend to have banner ads—not necessarily related to our operation—in some specific views. However, if any user wants to remove them completely, they can pay a one-time fee to access an ad-free version of the platform—hence the “freemium” part. We opt for banner ads specifically because they are not as invasive as others and don’t quite affect the app’s normal course of use.
 
-Banner Ads: In some specific views it would make sense to have banner ads not necessarily related with the app, we opt for this type of ads because they are not invasive and would not affect the normal use of the app.
+The other revenue model we thought of implementing was that of data monetization. As stated by one of our analytics personas, since we collect data on students’ schedules and possible whereabouts with friends and colleagues, we could provide this information to entities such as restaurant chains and other businesses that believe could make good use of knowing when, where, and with what purpose could students be meeting in order to offer specific services or plan strategies to improve their own business. By “taking advantage” of this need we could further monetize our idea.
 
-## Value proposal
+## Value Proposal
 
-Our schedule mobile application offers a one-stop solution to the persistent problem of finding suitable time with friends and close ones. It enable students and administrative to make informed choices, save time and enjoy a more satisfying and break with friends while contributing to a more efficient and productive day.
+Our scheduling mobile application offers a one-stop solution to the persistent problem of finding suitable time with friends and colleagues as a busy uni student with an ever-changing schedule. By allowing students to easily sync their schedules with others, it enables them to make informed choices, administrate their time wisely, and enjoy a more satisfying break with friends while contributing to having a more efficient and productive day each day.
 
-Save Time: With TimeTrek, you can streamline your schedule, eliminate time-wasting activities, and focus on what truly matters.
+Further elaborating, we offer students an effective way of finding common time slots with their peers in a way that no other application is able to.
+
+Save Time: You can streamline your schedule, eliminate time-wasting activities, and focus on what truly matters.
 
 Reduce Stress: By staying organized and on top of your commitments, you can reduce stress and anxiety associated with missed deadlines and forgotten appointments.
 
-Boost Productivity: TimeTrek empowers you to make the most out of your time by prioritizing tasks, avoiding distractions, and optimizing your schedule for peak performance.
+Boost Productivity: The app empowers you to make the most out of your time by prioritizing tasks, avoiding distractions, and optimizing your schedule for peak performance.
 
-Improve Work-Life Balance: With TimeTrek, you can strike a better balance between work, personal life, and leisure activities, allowing you to enjoy more free time without sacrificing productivity
+Improve Work-Life Balance: You can strike a better balance between work, personal life, and leisure activities, allowing you to enjoy more free time without sacrificing productivity
 
 # Describe problem with XY(PAS) structure 
 ## Problems-Alternative-Solutions (PAS)
