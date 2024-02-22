@@ -244,7 +244,7 @@ _Author: David Santiago Ortiz Almanza_
 _Author: Juan Esteban Cuellar Argotty_
 
 **Question:**
-How effective do users find the app's space booking feature in terms of ease of use and availability of spaces? Are there any specific features within this process that users find cumbersome or lacking?
+What is the mean User Satisfaction Score regarding the ease of use and the availability of spaces provided by the app's space booking feature, and which elements of the booking process are users identifying as particularly challenging or lacking, as indicated by qualitative feedback?
 
 **Justification:**
 This question aims to directly enhance the user experience by identifying any difficulties users may encounter while navigating the app, particularly when booking spaces for meetings. Understanding these challenges allows for immediate improvements in the app's interface and functionality, ensuring a smoother booking process. The feedback can be used to refine the app's design, making daily interactions more intuitive and satisfying for users.
@@ -276,7 +276,7 @@ This question tackles directly what the user is experiencing when using our prop
 _Author: Lucciano Eduardo Franco Márquez_
 
 **Question:**
-How satisfied are users with the app's notification system for informing them about changes in space availability and upcoming events?
+What is the notification satisfaction index among users concerning the app's notification system for updates on space availability and event reminders, and what specific aspects of the notification system do users believe could be improved for better clarity, timeliness, and relevance?
 
 **Justification:**
 This question aims to assess the effectiveness of the app's notification system in keeping users informed about changes in space availability and upcoming events. By understanding users' satisfaction levels with this feature, we can identify any areas for improvement and ensure that users receive timely and relevant notifications, enhancing their overall experience with the app.
