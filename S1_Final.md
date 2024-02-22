@@ -406,6 +406,20 @@ _Author: Juan Diego Castellanos Bonilla_
 
 **Execution Context:** The user is sending a login request.
 
+### Funcional scenario 3
+
+_Author: Lucciano EduardoFranco Márquez_
+
+
+**Context:** I am a university student committed to my academic performance, but I also want to maintain an active and balanced social life. I often find myself struggling to find time to study while organizing get-togethers with friends to relax.
+
+**User Action:** I access the app and look for a feature that allows me to integrate my class schedule and extracurricular activities with those of my closest friends. I want to make sure I can set aside time to study and also spend time with them.
+
+**System Response:** The app displays a combined view of my academic schedule and that of my friends, highlighting overlaps and times when we are both free. Additionally, it suggests optimal periods for studying and ideal times to schedule social activities.
+
+**Execution Context:** After reviewing the information provided by the application, I plan my studies at the suggested times and reserve spaces in my calendar for social gatherings with my friends. The app also allows me to easily send invitations via messages to coordinate meetups.
+
+
 # QS quality scenarios (At least 12 quality scenarios for the group of 6)
 
 ### Quality scenario 1
