@@ -265,11 +265,10 @@ This question focuses specifically on evaluating the effectiveness of one key fe
 _Author: Laura Daniela Arias Flórez_
 
 **Question:**
-How many available time slots does the user have with their friends this week?
+How does the integration of social features within UniSchedule, like schedule sharing and group event planning, influence user retention and daily active usage?
 
 **Justification:**
-This question tackles directly what the user is experiencing when using our proposed solution. We can make good use of this information by noticing how easy it is for the user to identify common hang out time with their friends and, based on this, improve their experience if need be.
-
+This question is aimed at understanding how social features within the app enhance the daily user experience by facilitating easier coordination and engagement among students. It directly relates to improving user interaction with the app, making it more valuable and user-friendly, which is central to enhancing direct user experience.
 
 ### BQ 2.4
 
@@ -288,11 +287,10 @@ This question aims to assess the effectiveness of the app's notification system 
 _Author: Juan Diego Castellanos Bonilla_
 
 **Question:**
-Which segment is more frequently used by users, 'My schedule' or 'shared'?
+In what ways do users utilize the 'My Schedule' and 'Shared' features for academic versus personal events, and how does this usage impact their perceived value of UniSchedule?
 
 **Justification:**
-- Importance for the App: The developers uses the information in order to adjust the view's structure, considering the importance by frequently segment visited .
-- Why this type: Because the user experience is enhanced when developers redesign the view accordingly, but the data is not shown to the user.
+This question delves into the specific usage patterns of key features within the app and assesses their impact on the perceived value of the app by its users. By analyzing how these features are used for different types of events, we can gain insights into user needs and preferences, which can inform decisions on feature enhancement or development.
 
 ### BQ 3.2
 
@@ -309,10 +307,10 @@ This question helps evaluate the potential impact and demand for a new feature t
 _Author: Laura Daniela Arias Flórez_
 
 **Question:**
-Which of the features available in the current market attract the attention of users the most? 
+Which functionalities within competitor apps are most utilized by our target demographic, and how do these compare with the current feature set of UniSchedule?
 
 **Justification:**
-The answer to this question allows us to identify which key features should be implemented/constantly refined within out own application. If we’re aware of the public’s preferences and needs based on what’s currently available to them, we can improve our apps performance (feature wise) and allocate feature-development resources more effectively.
+This question compares UniSchedule's features against those of competitors, focusing on user engagement and preferences. The analysis is aimed at identifying gaps in the app's feature set or opportunities for innovation, directly informing the development or refinement of features to better meet user needs.
 
 ### BQ 3.4
 
@@ -333,11 +331,10 @@ This question is categorized under Type 3 because it directly focuses on assessi
 _Author: Lucciano Eduardo Franco Márquez_
 
 **Question:**
-How can user data collected internally be used to identify market trends and opportunities to collaborate with external companies to generate additional economic benefits?
+How can anonymized user data regarding campus navigation and space utilization trends be leveraged to identify partnership opportunities with local businesses or campus services?
 
 **Justificaction:**
-The question fits the definition of type 4 because it focuses on how the company can use user data and third-party information to identify collaboration opportunities that generate economic or reputational benefits, without directly providing a benefit to the user. Additionally, it recognizes the influence of external factors, such as market trends, on the response.
-
+This question explores the potential of using anonymized user data to uncover trends that are valuable for business development purposes, such as forming partnerships with local businesses. It focuses on deriving commercial benefit from data without compromising user privacy, aligning with the objective of benefiting from data through third-party collaborations.
 
 ### BQ 4.2
 
