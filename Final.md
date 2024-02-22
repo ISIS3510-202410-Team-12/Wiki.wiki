@@ -9,11 +9,25 @@ The problem addressed by UniSchedule is the complexity and inconvenience faced b
 
 ## Proposed solution
 
-UniSchedule is a comprehensive mobile application designed primarily for university students, aiming to simplify schedule coordination and meeting management. It integrates personal calendars, virtual conference platforms, and collaboration tools into a single, user-friendly platform, making it easier to find common availabilities and set up meetings. The app also prioritizes user privacy and data security with advanced privacy controls, ensuring users can manage their schedules and collaborate securely. Overall, UniSchedule provides a streamlined and secure solution for efficient time management and meeting coordination.
+Schedule is a comprehensive mobile application designed primarily for university students, aiming to simplify schedule coordination and meeting management. It integrates personal calendars, virtual conference platforms, and collaboration tools into a single, user-friendly platform, making it easier to find common availability and set up meetings. The app also prioritizes user privacy and data security with advanced privacy controls, ensuring users can manage their schedules and collaborate securely. Overall, Schedule provides a streamlined and secure solution for efficient time management and meeting coordination.
 
 ## Revenue Value 
 
+The main source of income that we propose for the application are ads, since we believe that being a solution with a massive purpose it would not make sense to charge and it would be better to be a freemium app, however, if the user does not want ads, they can pay a one-time fee to be ad-free in the app.
+
+Banner Ads: In some specific views it would make sense to have banner ads not necessarily related with the app, we opt for this type of ads because they are not invasive and would not affect the normal use of the app.
+
 ## Value proposal
+
+Our schedule mobile application offers a one-stop solution to the persistent problem of finding suitable time with friends and close ones. It enable students and administrative to make informed choices, save time and enjoy a more satisfying and break with friends while contributing to a more efficient and productive day.
+
+Save Time: With TimeTrek, you can streamline your schedule, eliminate time-wasting activities, and focus on what truly matters.
+
+Reduce Stress: By staying organized and on top of your commitments, you can reduce stress and anxiety associated with missed deadlines and forgotten appointments.
+
+Boost Productivity: TimeTrek empowers you to make the most out of your time by prioritizing tasks, avoiding distractions, and optimizing your schedule for peak performance.
+
+Improve Work-Life Balance: With TimeTrek, you can strike a better balance between work, personal life, and leisure activities, allowing you to enjoy more free time without sacrificing productivity
 
 # Describe problem with XY(PAS) structure 
 ## Problems-Alternative-Solutions (PAS)
