@@ -337,6 +337,18 @@ How can user data collected internally be used to identify market trends and opp
 
 **Justificaction:**
 The question fits the definition of type 4 because it focuses on how the company can use user data and third-party information to identify collaboration opportunities that generate economic or reputational benefits, without directly providing a benefit to the user. Additionally, it recognizes the influence of external factors, such as market trends, on the response.
+
+
+### BQ 4.2
+
+_Author: David Santiago Ortiz Almanza_
+
+**Question:**
+What is the average weekly usage time per user within UniSchedule, and which specific section of the app engages users the longest for placing advertisement?
+
+**Justificaction:**
+This question is classified as Type 4 because it focuses on understanding user engagement metrics within the app, such as average usage time and most visited sections, with the aim of leveraging this data for monetization purposes. By identifying the sections of the app where users are most active, the business can optimize advertisement placements to ensure maximum visibility and engagement, thereby enhancing the value proposition for potential advertisers.
+
 ## Type 5
 
 ### BQ 5.1
