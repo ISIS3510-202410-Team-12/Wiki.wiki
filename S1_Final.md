@@ -464,3 +464,33 @@ _Author: Juan Diego Castellanos Bonilla_
 **Changes in the Context:** The user is trying to log in the app to look up the schedule of friends and see if they are free, or important information the user want to know, however they app is in maintenance at that moment.
 
 **System Reaction:** The app displays a message to notify the user that the app is unavailable at the moment do to programmed maintenance. 
+
+
+### Quality scenario 3
+
+_Author: Lucciano Eduardo Franco Márquez_
+
+**Scenario Name:** Efficient Data Management on Low Speed Connections 
+
+**Quality Attributes:**  Performance, Eventual Connectivity
+
+**App Status and Context:** The user is using the app in an area with low-speed or intermittent mobile data connection.
+
+**Changes in the Context:** While the user attempts to upload data to the application, they experience slow connection speed or intermittent disconnection periods.
+
+**System Reaction:** The application is designed to optimize performance under conditions of limited connectivity. It uses smart caching and progressive loading techniques to ensure a smooth experience even on slow connections. Additionally, it provides clear visual indicators to inform the user of connection status and offers options to reduce data usage, such as loading low-resolution images or prioritizing critical content.
+
+### Quality scenario 4
+
+_Author: Lucciano Eduardo Franco Márquez_
+
+**Scenario Name:** Accessibility for Users with Visual Impairments 
+
+**Quality Attributes:**  Accessibility, Usability
+
+**App Status and Context:** The user has low vision and needs to access the application to manage their agenda and find availability of friends.
+
+**Changes in the Context:** The user uses a screen reader or assistive technologies to interact with the application due to their visual impairment.
+
+**System Reaction:** The app is designed with accessibility principles in mind and supports assistive technologies such as screen readers. It uses descriptive labels for visual elements, provides keyboard shortcuts and voice navigation options, and offers a consistent and understandable user experience for those who are visually impaired. Additionally, the app offers the ability to customize accessibility settings based on individual user needs, ensuring an optimal experience for all users, regardless of their visual abilities.
+
