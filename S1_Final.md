@@ -22,14 +22,10 @@ The other revenue model we thought of implementing was that of data monetization
 Our scheduling mobile application offers a one-stop solution to the persistent problem of finding suitable time with friends and colleagues as a busy uni student with an ever-changing schedule. By allowing students to easily sync their schedules with others, it enables them to make informed choices, administrate their time wisely, and enjoy a more satisfying break with friends while contributing to having a more efficient and productive day each day.
 
 Further elaborating, we offer students an effective way of finding common time slots with their peers in a way that no other application is able to.
-
-Save Time: You can streamline your schedule, eliminate time-wasting activities, and focus on what truly matters.
-
-Reduce Stress: By staying organized and on top of your commitments, you can reduce stress and anxiety associated with missed deadlines and forgotten appointments.
-
-Boost Productivity: The app empowers you to make the most out of your time by prioritizing tasks, avoiding distractions, and optimizing your schedule for peak performance.
-
-Improve Work-Life Balance: You can strike a better balance between work, personal life, and leisure activities, allowing you to enjoy more free time without sacrificing productivity
+* Save Time: You can streamline your schedule, eliminate time-wasting activities, and focus on what truly matters.
+* Reduce Stress: By staying organized and on top of your commitments, you can reduce stress and anxiety associated with missed deadlines and forgotten appointments.
+* Boost Productivity: The app empowers you to make the most out of your time by prioritizing tasks, avoiding distractions, and optimizing your schedule for peak performance.
+* Improve Work-Life Balance: You can strike a better balance between work, personal life, and leisure activities, allowing you to enjoy more free time without sacrificing productivity
 
 # Describe problem with XY(PAS) structure 
 ## Problems-Alternative-Solutions (PAS)
