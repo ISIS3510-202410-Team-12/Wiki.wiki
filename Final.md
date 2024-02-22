@@ -228,6 +228,15 @@ _Author: David Santiago Ortiz Almanza_
 
 **Justification:** This question is categorized under App's Telemetry because it directly addresses app stability issues (crashes) and seeks to correlate them with specific types of devices and operating systems, which is essential for identifying and rectifying compatibility or performance-related problems.
 
+
+### BQ 1.2
+
+_Author: David Santiago Ortiz Almanza_
+
+**Question:** What are the most reported bugs within UniSchedule's latest version, and how do these impact app functionality?
+
+**Justification:** This question is categorized under App's Telemetry because it directly addresses app stability issues (crashes) and seeks to correlate them with specific types of devices and operating systems, which is essential for identifying and rectifying compatibility or performance-related problems.
+
 ## Type 2
 
 ### BQ 2.1
