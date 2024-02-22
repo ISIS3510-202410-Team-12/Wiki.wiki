@@ -218,7 +218,16 @@ _Author: David Santiago Ortiz Almanza_
 
 **Question:** What are the most common devices and operating systems experiencing crashes within the UniSchedule app, and are there specific features associated with these crashes?
 
+**Justification:** This question falls under Type 1 because it directly pertains to identifying and analyzing bugs, which are critical telemetry data for any app. Understanding the most reported bugs helps in pinpointing areas of the app that may not be performing as intended, directly impacting user satisfaction and the overall functionality of the app.
+
+### BQ 1.2
+
+_Author: David Santiago Ortiz Almanza_
+
+**Question:** What are the most reported bugs within UniSchedule's latest version, and how do these impact app functionality?
+
 **Justification:** This question is categorized under App's Telemetry because it directly addresses app stability issues (crashes) and seeks to correlate them with specific types of devices and operating systems, which is essential for identifying and rectifying compatibility or performance-related problems.
+
 
 ## Type 2
 
