@@ -511,7 +511,7 @@ _Author: Lucciano Eduardo Franco Márquez_
 
 **System Reaction:** The app is designed with accessibility principles in mind and supports assistive technologies such as screen readers. It uses descriptive labels for visual elements, provides keyboard shortcuts and voice navigation options, and offers a consistent and understandable user experience for those who are visually impaired. Additionally, the app offers the ability to customize accessibility settings based on individual user needs, ensuring an optimal experience for all users, regardless of their visual abilities.
 
-| Quality Scenario 5                         |                                                                                   |
+| QS5                         |                                                                                   |
 |--------------------------------------------|-----------------------------------------------------------------------------------|
 | Scenario Name                              | Resilient Data Sync in Unstable Connection Environments                           |
 | Author                                     | Juan Esteban Cuellar Argotty                                                      |
@@ -520,7 +520,7 @@ _Author: Lucciano Eduardo Franco Márquez_
 | Changes in the Context                     | The user gets into a lie-fi zone (i.e., connection is poor) and eventually the data connection is lost. |
 | System Reaction                            | The app notifies the user about the poor connection and the “download” task is moved to a local queue for being resumed later. |
 
-| Quality Scenario 6                         |                                                                                   |
+| QS6                         |                                                                                   |
 |--------------------------------------------|-----------------------------------------------------------------------------------|
 | Scenario Name                              | Efficient Memory Management Under High Load                                       |
 | Author                                     | Juan Esteban Cuellar Argotty                                                      |
