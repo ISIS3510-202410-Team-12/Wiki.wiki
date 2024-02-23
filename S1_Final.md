@@ -203,7 +203,8 @@ An app that, depending on their homework, has different times to rest and give s
 
 # Context Canvas
 
-![Untitled](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/324a1cdd-b968-4ca2-a5f3-2e515e0fcdfc)
+![Context Canvas](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/d2d8fb3a-98d4-4716-8a4b-7d55d14307f6)
+
 
 # Describe the XZ persona for your problem
 
