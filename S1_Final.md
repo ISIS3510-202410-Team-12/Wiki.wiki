@@ -494,23 +494,13 @@ _Author: Juan Diego Castellanos Bonilla_
 | Execution Context                     | Using the application, I invite my teammates to join the collaborative space and assign specific tasks to each member. The app allows us to track project progress, schedule regular meetings, and communicate efficiently to resolve any issues that arise during the research process. Thanks to this tool, our team can work in a more collaborative and organized way, which helps us achieve our academic goals more effectively. 
 
 
-| Funcional scenario 5                       |                                                                                   |
-|--------------------------------------------|-----------------------------------------------------------------------------------|
-| Scenario Name                              | Seamless Schedule Coordination for Busy Students                                  |
-| Author                                     | Juan Esteban Cuellar Argotty                                                      |
-| Context                                    |  I'm an undergraduate student who's actively involved in various campus groups and also works part-time. My schedule is packed, and I struggle to find time to coordinate meetings with my project groups, study sessions, and social activities. |
-| User Action                                | I open the app and use the 'Group Scheduler' feature to find overlapping free times between my schedule and those of my project teammates and study groups. |
-| System Response                            | The app aggregates the schedules from all participants, identifies common free slots, and suggests optimal times for group activities. It then allows me to send out meeting requests for those times directly from the app. |
-| Execution Context                          | I'm in the library, between classes, quickly trying to arrange a project meeting. The app not only finds a time slot that works for everyone but also reserves a group study room, sending confirmation notifications to all participants, ensuring that I can arrange everything efficiently without having to switch between different apps or communication channels. |
+### Functional Scenario 5
+A student athlete, between classes and after training, uses the app to synchronize academic and athletic schedules, which then suggests a 90-minute study session tailored to their personalized study and training routine. (by clicking on the screen)
 
-| Funcional scenario 6                       |                                                                                   |
-|--------------------------------------------|-----------------------------------------------------------------------------------|
-| Scenario Name                              | Efficient Study Time Allocation Amidst Varied Activities                          |
-| Author                                     | Juan Esteban Cuellar Argotty                                                      |
-| Context                                    | As a student athlete, my days are divided between classes, training sessions, and personal study time. I need to make sure I'm allocating enough time for academic preparation without overbooking myself. |
-| User Action                                | After training, I check the app to review my academic and athletic schedules side by side, using the 'Time Optimizer' feature to find ideal study periods that won't conflict with my existing commitments. |
-| System Response                            | The app displays a harmonized calendar view, highlighting potential study windows. It suggests focused study intervals based on my class and training intensity, taking into account my personal best study times, which I've indicated in the app's preferences. |
-| Execution Context                          | I'm at the cafeteria, just finished lunch, and I have my next class in two hours. The app intelligently suggests a 90-minute study session based on my historical productive patterns and reminds me 15 minutes before it's time to head to my next class. The app also auto-enables a 'Do Not Disturb' mode during these study times to help me focus. |
+### Functional Scenario 6
+
+A student project team, struggling to coordinate meeting times due to conflicting schedules, utilizes the app to automatically find and agree on a common free slot, facilitating seamless collaboration. (by clicking on the screen)
+
 
 | Funcional scenario 7                         |                                                                                   |
 |--------------------------------------------|-----------------------------------------------------------------------------------|
