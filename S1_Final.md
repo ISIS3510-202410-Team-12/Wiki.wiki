@@ -517,9 +517,9 @@ _Author: Juan Diego Castellanos Bonilla_
 | Scenario Name                              | Seamless Data Sync Across Multiple Devices                           |
 | Author                                     | Juan Sebastian Urrea Lopez                                                      |
 | Quality Attributes                         | Reliability, Data Integrity, Usability                                      |
-| App Status and Context                     | The user accesses the UniSchedule app from their laptop to update their schedule with a newly booked meeting room, intending to later access the same information from their mobile device while on the go.                      |
-| Changes in the Context                     | After updating the schedule on their laptop, the user closes the app and switches to their mobile device to access the updated information.                        |
-| System Reaction                            | The UniSchedule app ensures seamless data synchronization across all devices associated with the user's account. Upon opening the app on their mobile device, the schedule is automatically updated to reflect the changes made on the laptop, preserving data integrity and ensuring a consistent user experience across platforms.                      |
+| App Status and Context                     | The user accesses other schedule services (Banner, Google Calendar, Outlook Calendar) from their laptop to update their schedule, intending to later access the same information from their mobile device while on the go.                      |
+| Changes in the Context                     | After updating the schedule on other synced application, the user closes the app and switches to their mobile device to access the updated information.                        |
+| System Reaction                            | The UniSchedule app ensures seamless data synchronization across all devices associated with the user's account. Upon opening the app on their mobile device, the schedule is automatically updated to reflect the changes made on the other accounts, preserving data integrity and ensuring a consistent user experience across platforms.                      |
 
 | Quality scenario 8                         |                                                                                   |
 |--------------------------------------------|-----------------------------------------------------------------------------------|
