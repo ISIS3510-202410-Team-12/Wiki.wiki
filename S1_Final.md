@@ -574,11 +574,11 @@ _Author: Laura Daniela Arias Flórez_
 _Author: Laura Daniela Arias Flórez_
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/c23efccf-a77d-44e2-b3a6-c249c3598702)
 
-
+_Author: Juan Diego Castellanos Bonilla_
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/afdf9048-db6a-4cb8-9268-1baf90557832)
 
 _Author: Juan Diego Castellanos Bonilla_
 
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/b18e9c5c-272e-4404-b5e1-3d6bc8d0f0fb)
 
-_Author: Juan Diego Castellanos Bonilla_
+
