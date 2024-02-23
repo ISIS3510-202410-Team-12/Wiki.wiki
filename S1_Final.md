@@ -485,7 +485,7 @@ _Author: Juan Diego Castellanos Bonilla_
 | System Reaction                            | The application is designed to optimize performance under conditions of limited connectivity. It uses smart caching and progressive loading techniques to ensure a smooth experience even on slow connections. Additionally, it provides clear visual indicators to inform the user of connection status and offers options to reduce data usage, such as loading low-resolution images or prioritizing critical content. |
 
 
-|Quality scenario 4                         |                                                                                   |
+| Quality scenario 4                         |                                                                                   |
 |--------------------------------------------|-----------------------------------------------------------------------------------|
 | Scenario Name                              | Accessibility for Users with Visual Impairments                           |
 | Author                                     | Lucciano Eduardo Franco Márquez                                                      |
@@ -494,7 +494,7 @@ _Author: Juan Diego Castellanos Bonilla_
 | Changes in the Context                     | The user uses a screen reader or assistive technologies to interact with the application due to their visual impairment. |
 | System Reaction                            | The app is designed with accessibility principles in mind and supports assistive technologies such as screen readers. It uses descriptive labels for visual elements, provides keyboard shortcuts and voice navigation options, and offers a consistent and understandable user experience for those who are visually impaired. Additionally, the app offers the ability to customize accessibility settings based on individual user needs, ensuring an optimal experience for all users, regardless of their visual abilities. |
 
-| QS5                         |                                                                                   |
+| Quality scenario 5                         |                                                                                   |
 |--------------------------------------------|-----------------------------------------------------------------------------------|
 | Scenario Name                              | Resilient Data Sync in Unstable Connection Environments                           |
 | Author                                     | Juan Esteban Cuellar Argotty                                                      |
@@ -503,7 +503,7 @@ _Author: Juan Diego Castellanos Bonilla_
 | Changes in the Context                     | As the user transitions between campus buildings, they pass through areas with spotty Wi-Fi coverage, causing intermittent internet connectivity which could disrupt the synchronization process. |
 | System Reaction                            | When the connection is unstable, the app automatically switches to an offline mode, saving the sync task state and securely caching any unsynced data. It notifies the user of the connectivity issue and reassures them that their data is intact and will sync once the connection is stable. The app periodically checks for connectivity and resumes syncing without user intervention, ensuring no data is lost and the latest information is always available across all user devices when they regain a stable connection. |
 
-| QS6                         |                                                                                   |
+| Quality scenario 6                         |                                                                                   |
 |--------------------------------------------|-----------------------------------------------------------------------------------|
 | Scenario Name                              | Efficient Memory Management Under High Load                                       |
 | Author                                     | Juan Esteban Cuellar Argotty                                                      |
@@ -511,5 +511,23 @@ _Author: Juan Diego Castellanos Bonilla_
 | App Status and Context                     | The user is browsing through a dense schedule with high-resolution images of event flyers and maps, placing significant memory demands on the mobile app. |
 | Changes in the Context                     | The user receives a phone call, causing them to switch from the UniSchedule app to the phone application. Meanwhile, the Android OS begins to close background processes and apps to free up memory.                      |
 | System Reaction                            | The UniSchedule app is designed to handle low-memory warnings gracefully. Before being sent to the background, the app compresses and saves the current state, including which schedules and images were being viewed, to a local database. This ensures that when the user returns to the app, they can quickly pick up where they left off without the need to reload the entire schedule, thus providing a seamless user experience and efficient memory utilization. The app also monitors its own memory footprint and preemptively adjusts image resolutions and data usage to align with current system resources, ensuring stable performance even under heavy memory pressure. |
+
+| Quality scenario 7                         |                                                                                   |
+|--------------------------------------------|-----------------------------------------------------------------------------------|
+| Scenario Name                              | Seamless Data Sync Across Multiple Devices                           |
+| Author                                     | Juan Sebastian Urrea Lopez                                                      |
+| Quality Attributes                         | Reliability, Data Integrity, Usability                                      |
+| App Status and Context                     | The user accesses the UniSchedule app from their laptop to update their schedule with a newly booked meeting room, intending to later access the same information from their mobile device while on the go.                      |
+| Changes in the Context                     | After updating the schedule on their laptop, the user closes the app and switches to their mobile device to access the updated information.                        |
+| System Reaction                            | The UniSchedule app ensures seamless data synchronization across all devices associated with the user's account. Upon opening the app on their mobile device, the schedule is automatically updated to reflect the changes made on the laptop, preserving data integrity and ensuring a consistent user experience across platforms.                      |
+
+| Quality scenario 8                         |                                                                                   |
+|--------------------------------------------|-----------------------------------------------------------------------------------|
+| Scenario Name                              | Efficient Resource Utilization During Peak Hours                         |
+| Author                                     | Juan Sebastian Urrea Lopez                                                      |
+| Quality Attributes                         | Performance, Scalability, Resource Management                                      |
+| App Status and Context                     | The user attempts to book a meeting room through the UniSchedule app during peak hours when demand for available spaces is highest.                      |
+| Changes in the Context                     | Due to high demand, the app's servers experience increased traffic and processing load, potentially leading to delays or system slowdowns.                      |
+| System Reaction                            | The UniSchedule app is designed to handle peak usage periods effectively by leveraging scalable cloud infrastructure and resource management techniques. It dynamically allocates server resources based on demand, prioritizing critical operations such as booking requests and ensuring optimal performance even during periods of high traffic. Additionally, the app implements caching mechanisms and efficient data retrieval strategies to minimize latency and maintain responsiveness, providing users with a seamless experience regardless of server load.                       |
 
 
