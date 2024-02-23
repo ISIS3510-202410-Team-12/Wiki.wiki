@@ -422,7 +422,7 @@ _Author: Juan Diego Castellanos Bonilla_
 | Execution Context                     | Using the application, I invite my teammates to join the collaborative space and assign specific tasks to each member. The app allows us to track project progress, schedule regular meetings, and communicate efficiently to resolve any issues that arise during the research process. Thanks to this tool, our team can work in a more collaborative and organized way, which helps us achieve our academic goals more effectively. 
 
 
-| FS5                     |                                                                                   |
+| Funcional scenario 5                       |                                                                                   |
 |--------------------------------------------|-----------------------------------------------------------------------------------|
 | Scenario Name                              | Seamless Schedule Coordination for Busy Students                                  |
 | Author                                     | Juan Esteban Cuellar Argotty                                                      |
@@ -431,7 +431,7 @@ _Author: Juan Diego Castellanos Bonilla_
 | System Response                            | The app aggregates the schedules from all participants, identifies common free slots, and suggests optimal times for group activities. It then allows me to send out meeting requests for those times directly from the app. |
 | Execution Context                          | I'm in the library, between classes, quickly trying to arrange a project meeting. The app not only finds a time slot that works for everyone but also reserves a group study room, sending confirmation notifications to all participants, ensuring that I can arrange everything efficiently without having to switch between different apps or communication channels. |
 
-| FS6                     |                                                                                   |
+| Funcional scenario 6                       |                                                                                   |
 |--------------------------------------------|-----------------------------------------------------------------------------------|
 | Scenario Name                              | Efficient Study Time Allocation Amidst Varied Activities                          |
 | Author                                     | Juan Esteban Cuellar Argotty                                                      |
@@ -440,6 +440,23 @@ _Author: Juan Diego Castellanos Bonilla_
 | System Response                            | The app displays a harmonized calendar view, highlighting potential study windows. It suggests focused study intervals based on my class and training intensity, taking into account my personal best study times, which I've indicated in the app's preferences. |
 | Execution Context                          | I'm at the cafeteria, just finished lunch, and I have my next class in two hours. The app intelligently suggests a 90-minute study session based on my historical productive patterns and reminds me 15 minutes before it's time to head to my next class. The app also auto-enables a 'Do Not Disturb' mode during these study times to help me focus. |
 
+| Funcional scenario 7                         |                                                                                   |
+|--------------------------------------------|-----------------------------------------------------------------------------------|
+| Scenario Name                              | Streamlined Meeting Room Booking Process                           |
+| Author                                     | Juan Sebastian Urrea Lopez                                                    |
+| Context                                    | As a student group leader, I need to organize regular meetings with my team to discuss project progress and plan upcoming tasks. However, finding available meeting rooms on campus is often time-consuming and inefficient. |
+| User Action                                | I open the UniSchedule app and navigate to the 'Book Meeting Room' feature, where I input the desired date, time, and duration for our meeting.                                      |
+| System Response                            | The app displays a list of available meeting rooms on campus for the specified date and time, along with their respective capacities and amenities. It allows me to filter the results based on preferences such as room size or equipment availability. Once I select a room, the app prompts me to confirm the booking, and upon confirmation, it sends out automated notifications to all team members with the meeting details.                     |
+| Execution Context                          | I'm in the library, trying to find a suitable meeting room for our group discussion scheduled for later this afternoon. With just a few taps on my phone, I can quickly browse available options and secure a reservation, saving time and ensuring a productive meeting environment for my team. |
+
+| Funcional scenario 8                         |                                                                                   |
+|--------------------------------------------|-----------------------------------------------------------------------------------|
+| Scenario Name                              | Collaborative Event Scheduling for Student Organizations                         |
+| Author                                     | Juan Sebastian Urrea Lopez                                                      |
+| Context                                    | As the president of a student organization, I need to coordinate events and activities for our members, ensuring they don't conflict with their academic schedules. Additionally, I want to encourage collaboration and input from all members in the event planning process. |
+| User Action                                | I access the UniSchedule app and create a new event under our organization's calendar, providing details such as date, time, location, and event description. I then invite all members to participate and contribute their availability and preferences for the event.                                     |
+| System Response                            | The app sends out notifications to all organization members, prompting them to RSVP and provide input on the proposed event. It aggregates their responses and suggests optimal dates and times based on the availability of the majority. It also facilitates group discussions and decision-making within the app, allowing members to propose alternative dates or locations and vote on their preferences.                     |
+| Execution Context                          | I'm at the student union building, brainstorming ideas for our next social event with my fellow organization members. With the UniSchedule app, we can efficiently coordinate our schedules, gather feedback from everyone, and finalize the event details, ensuring a successful and inclusive experience for all members involved. |
 
 
 
