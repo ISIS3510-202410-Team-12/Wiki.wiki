@@ -375,6 +375,9 @@ This question serves a dual purpose (Type 2 and 4).
 
 # VD Map 
 
+![VD-map drawio](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/a734308c-960b-488e-a135-51b6f2c29385)
+
+
 # FS funcional scenarios  (a. At least 12 functional scenarios for the group of 6)
 
 ### Funcional scenario 1
