@@ -208,12 +208,84 @@ An app that, depending on their homework, has different times to rest and give s
 
 # Describe the XZ persona for your problem
 
-(At least 3 prospective personas and an Analytics personas in total
-for the group of 6)
+## Persona 1
+
+**_Daniel Martinez: University Teaching Assistant_**
+
+_Authors: David Santiago Ortiz Almanza & Juan Esteban Cuellar Argotty_
+
+![Untitled-images-1](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/a2d9c376-fd58-4f28-b094-def3da3584e6)
+
+## Persona 2
+
+**_Gabriela Lopez: Last-year college student_**
+
+_Authors: Sebastian Urrea & Lucciano Franco_
+
+
+![personamap (1)_page-0001](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/88736521/9f077594-ac04-4097-94b5-c18d91e4633f)
+
+## Persona 3
+
+**_Maria Fernanda: Chemistry major_**
+
+_Authors: Laura Daniela Arias Flórez & Juan Diego Castellanos Bonilla_
+
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/b764252f-cf57-495e-ae4e-096f99f41e2a)
 
 # Describe the XY Empathy maps for your problem
 
-(At least 4 empathy maps in total for the group of 5 or 6.)
+## Empathy Map 1
+
+_Author: David Santiago Ortiz Almanza_
+
+_Prospective User: Daniel Villar_
+
+![Empathy Map](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/be145c4a-48d7-4b24-b273-68a2b0b2b28c)
+
+
+## Empathy Map 2
+
+_Author: Juan Sebastian Urrea Lopez_
+
+_Prospective User: Steven Solano_
+
+![Empathy](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/d1d39b1a-bb49-451b-83d3-8b51a6316591)
+
+## Empathy Map 3
+
+_Author: Lucciano Eduardo Franco Marquez_
+
+_Prospective User: Mariana Rodriguez_
+
+![Empathy Lucciano](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/c7f7b134-b5ea-4971-9f9c-c077bf59ebe2)
+
+## Empathy Map 4
+
+_Author: Juan Esteban Cuellar Argotty_
+
+_Prospective User: Thomas Vela_
+
+![Untitled](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/21be128c-8726-4e48-9aae-c6d212a040e9)
+
+
+## Empathy Map 5
+
+_Author: Juan Diego Castellanos Bonilla_
+
+_Prospective User: Alejandra Torres_
+
+![empathy map](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/4ad64c24-bdab-495a-bfa4-2b9349f54b9d)
+
+
+## Empathy Map 6
+
+_Author: Laura Daniela Arias Flórez_
+
+_Prospective User: Sara Villa_
+
+![Empathy Map](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/05f27c28-6dbf-4fea-a9b5-7206232e0840)
+
 
 # Business questions
 
