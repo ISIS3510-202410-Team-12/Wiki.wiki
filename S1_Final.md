@@ -574,8 +574,10 @@ _Author: Juan Diego Castellanos Bonilla_
 | Changes in the Context                     | The user receives a phone call, causing them to switch from the UniSchedule app to the phone application. Meanwhile, the Android OS begins to close background processes and apps to free up memory.                      |
 | System Reaction                            | The UniSchedule app is designed to handle low-memory warnings gracefully. Before being sent to the background, the app compresses and saves the current state, including which schedules and images were being viewed, to a local database. This ensures that when the user returns to the app, they can quickly pick up where they left off without the need to reload the entire schedule, thus providing a seamless user experience and efficient memory utilization. The app also monitors its own memory footprint and preemptively adjusts image resolutions and data usage to align with current system resources, ensuring stable performance even under heavy memory pressure. |
 
-![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/8f6c7d77-5439-4666-b7a0-7e2f9faf73ec)                     |
+_Author: Laura Daniela Arias Flórez_
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/8f6c7d77-5439-4666-b7a0-7e2f9faf73ec)
 
+_Author: Laura Daniela Arias Flórez_
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/c23efccf-a77d-44e2-b3a6-c249c3598702)
 
 
