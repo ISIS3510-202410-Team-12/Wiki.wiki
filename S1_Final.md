@@ -574,23 +574,9 @@ _Author: Juan Diego Castellanos Bonilla_
 | Changes in the Context                     | The user receives a phone call, causing them to switch from the UniSchedule app to the phone application. Meanwhile, the Android OS begins to close background processes and apps to free up memory.                      |
 | System Reaction                            | The UniSchedule app is designed to handle low-memory warnings gracefully. Before being sent to the background, the app compresses and saves the current state, including which schedules and images were being viewed, to a local database. This ensures that when the user returns to the app, they can quickly pick up where they left off without the need to reload the entire schedule, thus providing a seamless user experience and efficient memory utilization. The app also monitors its own memory footprint and preemptively adjusts image resolutions and data usage to align with current system resources, ensuring stable performance even under heavy memory pressure. |
 
-| Quality scenario 7                         |                                                                                   |
-|--------------------------------------------|-----------------------------------------------------------------------------------|
-| Scenario Name                              | Seamless Data Sync Across Multiple Devices                           |
-| Author                                     | Juan Sebastian Urrea Lopez                                                      |
-| Quality Attributes                         | Reliability, Data Integrity, Usability                                      |
-| App Status and Context                     | The user accesses other schedule services (Banner, Google Calendar, Outlook Calendar) from their laptop to update their schedule, intending to later access the same information from their mobile device while on the go.                      |
-| Changes in the Context                     | After updating the schedule on other synced application, the user closes the app and switches to their mobile device to access the updated information.                        |
-| System Reaction                            | The UniSchedule app ensures seamless data synchronization across all devices associated with the user's account. Upon opening the app on their mobile device, the schedule is automatically updated to reflect the changes made on the other accounts, preserving data integrity and ensuring a consistent user experience across platforms.                      |
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/8f6c7d77-5439-4666-b7a0-7e2f9faf73ec)                     |
 
-| Quality scenario 8                         |                                                                                   |
-|--------------------------------------------|-----------------------------------------------------------------------------------|
-| Scenario Name                              | Efficient Resource Utilization During Peak Hours                         |
-| Author                                     | Juan Sebastian Urrea Lopez                                                      |
-| Quality Attributes                         | Performance, Scalability, Resource Management                                      |
-| App Status and Context                     | The user attempts to book a meeting room through the UniSchedule app during peak hours when demand for available spaces is highest.                      |
-| Changes in the Context                     | Due to high demand, the app's servers experience increased traffic and processing load, potentially leading to delays or system slowdowns.                      |
-| System Reaction                            | The UniSchedule app is designed to handle peak usage periods effectively by leveraging scalable cloud infrastructure and resource management techniques. It dynamically allocates server resources based on demand, prioritizing critical operations such as booking requests and ensuring optimal performance even during periods of high traffic. Additionally, the app implements caching mechanisms and efficient data retrieval strategies to minimize latency and maintain responsiveness, providing users with a seamless experience regardless of server load.                       |
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/c23efccf-a77d-44e2-b3a6-c249c3598702)
 
 
 ![FQ 1](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/f850623c-4a93-4606-afab-92e743caa975)
