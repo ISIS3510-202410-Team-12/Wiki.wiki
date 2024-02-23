@@ -523,8 +523,12 @@ A student project team, struggling to coordinate meeting times due to conflictin
 
 
 # QS quality scenarios (At least 12 quality scenarios for the group of 6)
+### Quality scenario 1 
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/2e4dbce8-31c9-4aed-a53b-853dde8d3fc6)
 
+### Quality scenario 2
 
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/1803276f-f2c6-4feb-9867-bbe9b77708d5)
 
 
 | Quality scenario 3                         |                                                                                   |
