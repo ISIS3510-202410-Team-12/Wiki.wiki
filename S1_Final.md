@@ -19,7 +19,7 @@ The other revenue model we thought of implementing was that of data monetization
 
 ## Value Proposal
 
-Our scheduling mobile application offers a one-stop solution to the persistent problem of finding suitable time with friends and colleagues as a busy uni student with an ever-changing schedule. By allowing students to easily sync their schedules with others, it enables them to make informed choices, administrate their time wisely, and enjoy a more satisfying break with friends while contributing to having a more efficient and productive day each day.
+Our scheduling mobile application offers a one-stop solution to the persistent problem of finding suitable time with friends and colleagues as a busy uni student with an ever-changing schedule. By allowing students to easily sync their schedules with others, it enables them to make informed choices, by notifying the user the amount of time it spends according to the schedule. This allow the user to Administrate their time wisely to avoid procrastinate, and enjoy a more satisfying break with friends while contributing to having a more efficient and productive day each day. 
 
 Further elaborating, we offer students an effective way of finding common time slots with their peers in a way that no other application is able to.
 * Save Time: You can streamline your schedule, eliminate time-wasting activities, and focus on what truly matters.
@@ -534,34 +534,7 @@ _Author: Juan Diego Castellanos Bonilla_
 
 # QS quality scenarios (At least 12 quality scenarios for the group of 6)
 
-### Quality scenario 1
 
-_Author: Juan Diego Castellanos Bonilla_
-
-**Scenario Name:** high luminosity enviroment 
-
-**Quality Attributes:** Usability 
-
-**App Status and Context:** The user is using the app to search for some time together with friends during the morning in an area with no covers, resulting in high luminosity.
-
-**Changes in the Context:** The user's phone screen is set to automatic brightness adjustment, increasing screen brightness due to the high ambient light.
-
-**System Reaction:** The app detects the high luminosity environment and automatically adjusts its user interface to provide enhanced visibility in high-light conditions. This includes increasing text size, enhancing contrast, and enabling a dark mode option if available, ensuring that users can comfortably navigate the app and see the schedule even in challenging lighting conditions.
-
-
-### Quality scenario 2
-
-_Author: Juan Diego Castellanos Bonilla_
-
-**Scenario Name:** Maintenance of the app 
-
-**Quality Attributes:**  Availability
-
-**App Status and Context:** The user just went out of class and want to look for some friends who are available since it just finish all the activities.
-
-**Changes in the Context:** The user is trying to log in the app to look up the schedule of friends and see if they are free, or important information the user want to know, however they app is in maintenance at that moment.
-
-**System Reaction:** The app displays a message to notify the user that the app is unavailable at the moment do to programmed maintenance. 
 
 
 | Quality scenario 3                         |                                                                                   |
@@ -619,4 +592,10 @@ _Author: Juan Diego Castellanos Bonilla_
 | Changes in the Context                     | Due to high demand, the app's servers experience increased traffic and processing load, potentially leading to delays or system slowdowns.                      |
 | System Reaction                            | The UniSchedule app is designed to handle peak usage periods effectively by leveraging scalable cloud infrastructure and resource management techniques. It dynamically allocates server resources based on demand, prioritizing critical operations such as booking requests and ensuring optimal performance even during periods of high traffic. Additionally, the app implements caching mechanisms and efficient data retrieval strategies to minimize latency and maintain responsiveness, providing users with a seamless experience regardless of server load.                       |
 
+![FQ 1](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/fc15204c-0571-435e-b23f-11e325f22868)
 
+_Author: Juan Diego Castellanos Bonilla_
+
+![FQ 2](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/8b6bb4fa-33a3-4f99-b3c1-fd2ac3db1f50)
+
+_Author: Juan Diego Castellanos Bonilla_
