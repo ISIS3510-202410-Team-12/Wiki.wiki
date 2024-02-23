@@ -592,10 +592,11 @@ _Author: Juan Diego Castellanos Bonilla_
 | Changes in the Context                     | Due to high demand, the app's servers experience increased traffic and processing load, potentially leading to delays or system slowdowns.                      |
 | System Reaction                            | The UniSchedule app is designed to handle peak usage periods effectively by leveraging scalable cloud infrastructure and resource management techniques. It dynamically allocates server resources based on demand, prioritizing critical operations such as booking requests and ensuring optimal performance even during periods of high traffic. Additionally, the app implements caching mechanisms and efficient data retrieval strategies to minimize latency and maintain responsiveness, providing users with a seamless experience regardless of server load.                       |
 
-![FQ 1](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/fc15204c-0571-435e-b23f-11e325f22868)
+
+![FQ 1](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/f850623c-4a93-4606-afab-92e743caa975)
 
 _Author: Juan Diego Castellanos Bonilla_
 
-![FQ 2](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/8b6bb4fa-33a3-4f99-b3c1-fd2ac3db1f50)
+![FQ 2](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/deb021ae-3d60-4e16-82b9-a6222b48d3b5)
 
 _Author: Juan Diego Castellanos Bonilla_
