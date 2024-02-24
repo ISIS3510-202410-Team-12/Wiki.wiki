@@ -500,23 +500,13 @@ Given that this is my last semester of university, i don´t have a lot of course
 _Author: Juan Diego Castellanos Bonilla_
 
 
+### Functional scenario 3
+Context: Since this is my last semester at university and I don't have many courses, I find it very difficult to divide my work. As a result, I tend to procrastinate. A friend recommended this app that will notify me when my free time extends beyond my work time. Plus, it allows me to compare schedules so we can share more time together (the app notifies the user when free time is longer than work time).
 
-| Funcional scenario 3                         |                                                                                   |
-|--------------------------------------------|-----------------------------------------------------------------------------------|
-| Context                              | I am a university student committed to my academic performance, but I also want to maintain an active and balanced social life. I often find myself struggling to find time to study while organizing get-togethers with friends to relax.          |
-| Author                                     | Lucciano Eduardo Franco Márquez                                                      |
-| User Action                         | I access the app and look for a feature that allows me to integrate my class schedule and extracurricular activities with those of my closest friends. I want to make sure I can set aside time to study and also spend time with them. |
-| System Response                     |The app displays a combined view of my academic schedule and that of my friends, highlighting overlaps and times when we are both free. Additionally, it suggests optimal periods for studying and ideal times to schedule social activities.|
-| Execution Context                     | After reviewing the information provided by the application, I plan my studies at the suggested times and reserve spaces in my calendar for social gatherings with my friends. The app also allows me to easily send invitations via messages to coordinate meetups.|
+_Author: Lucciano Eduardo Franco Márquez_
 
-
-| Funcional scenario 4                         |                                                                                   |
-|--------------------------------------------|-----------------------------------------------------------------------------------|
-| Context                              | I am an advanced undergraduate student who is working on a major research project as part of my degree program. I need to effectively coordinate my work with that of my teammates and ensure I meet established deadlines.                           |
-| Author                                     | Lucciano Eduardo Franco Márquez                                                      |
-| User Action                         | I access the application and look for a feature that allows me to collaborate effectively with my research team. I want to be able to assign specific tasks, set deadlines, and keep track of project progress in a way that is transparent and accessible to all team members.                                      |
-| System Response                     |The application offers me a project management platform that includes online collaboration tools. I can create a dedicated space for my research team where we can share documents, discuss ideas, and set deadlines for different stages of the project.                      |
-| Execution Context                     | Using the application, I invite my teammates to join the collaborative space and assign specific tasks to each member. The app allows us to track project progress, schedule regular meetings, and communicate efficiently to resolve any issues that arise during the research process. Thanks to this tool, our team can work in a more collaborative and organized way, which helps us achieve our academic goals more effectively. 
+### Functional scenario 4
+Context: I am an advanced undergraduate student working on a major research project as part of my degree program. I need to effectively coordinate my work with that of my teammates and ensure I meet established deadlines. (The app show me the best shedule)
 
 
 ### Functional Scenario 5
