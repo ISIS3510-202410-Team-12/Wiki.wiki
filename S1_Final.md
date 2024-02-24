@@ -645,13 +645,14 @@ _Author: Juan Sebastian Urrea Lopez_
 
 ## Juan Sebastian Urrea Lopez
 
-* Design the interview structure of the restaurants problem interview.
+* Design the interview structure of the restaurants problem interview
 * Conduct the interview related to the restaurants problem
 * Prepare a summary of the interview related to the restaurants problem
 * Find 4 insights of the restaurants problem interview
 * Explanation and evidence of the brainstorming process
 * Develop Empathy map of Prospective User - Steven Solano
 * Create 2 Problems-Alternatives-Solutions (PAS)
+* Create 1 Persona
 * Deliver 2 business questions - Type 2 and Type 5
 * Provide and update VD Map
 * Create 2 Functional Scenarios
