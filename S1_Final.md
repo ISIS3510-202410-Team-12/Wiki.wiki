@@ -233,6 +233,12 @@ _Authors: Laura Daniela Arias Flórez & Juan Diego Castellanos Bonilla_
 
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/b764252f-cf57-495e-ae4e-096f99f41e2a)
 
+## Analytics Persona
+
+**_Javier Bravo: Product manager_**
+
+![Analytics Persona 2 0](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/956d4f4f-3324-48f0-ad03-b83bf2f892d9)
+
 # Describe the XY Empathy maps for your problem
 
 ## Empathy Map 1
