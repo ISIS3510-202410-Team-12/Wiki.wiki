@@ -9,6 +9,7 @@
 - [MS3 Deliverable](S1_MS3)
 - [MS4 Deliverable](S1_MS4)
 - [Sprint 1 Deliverable](S1_Final)
+- [Contributions](S1_Contributions)
 
 ## Sprint 2
 ## Sprint 3
