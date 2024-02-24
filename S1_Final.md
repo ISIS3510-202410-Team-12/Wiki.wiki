@@ -602,13 +602,13 @@ _Author: Juan Sebastian Urrea Lopez_
 
 ## Laura Daniela Arias Flórez
 
-* Design the interview structure of the Blank problem interview.
-* Conduct the interview related to the Blank problem
-* Prepare a summary of the interview related to the Blank problem
-* Find 4 insights of the recicle and reuse problem interview
+* Design the interview structure of the Scheduling problem interview.
+* Conduct the interview related to the Scheduling problem
+* Prepare a summary of the interview related to the Scheduling problem
+* Find 4 insights of the Scheduling problem interview
 * Explanation of the decision process based on what you have learned to select one idea (i.e., converge and divergence strategies)
 * Develop Empathy map of Prospective User - Alejandra Torres
-* Create una persona who´s want to find common spaces to lunch with friends.
+* Create una persona who wants to find common spaces to hang out with friends.
 * Create 2 Problems-Alternatives-Solutions (PAS)
 * Deliver 2 business questions - Type 2 and Type 3
 * Provide VD Map
@@ -616,7 +616,7 @@ _Author: Juan Sebastian Urrea Lopez_
 * Deliver the Value Proposal
 * Create 2 Functional Scenarios
 * Create 2 Quality Scenarios
-* Ethics video section on digital well-being and screen time
+* Ethics video section on social impact
 * Repository management (Wiki) and issue tracking
 
 ## Lucciano Eduardo Franco Marquez
