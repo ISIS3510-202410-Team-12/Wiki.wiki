@@ -516,6 +516,18 @@ A student project team, struggling to coordinate meeting times due to conflictin
 | System Response                            | The app sends out notifications to all organization members, prompting them to RSVP and provide input on the proposed event. It aggregates their responses and suggests optimal dates and times based on the availability of the majority. It also facilitates group discussions and decision-making within the app, allowing members to propose alternative dates or locations and vote on their preferences.                     |
 | Execution Context                          | I'm at the student union building, brainstorming ideas for our next social event with my fellow organization members. With the UniSchedule app, we can efficiently coordinate our schedules, gather feedback from everyone, and finalize the event details, ensuring a successful and inclusive experience for all members involved. |
 
+### Functional Scenario 9
+
+_Author: David Santiago Ortiz Almanza_
+
+Given a packed schedule of academics and extracurriculars, a university student needs to manage time effectively, so they can find balance between study periods and social activities (Using the app's schedule integration feature).
+
+### Functional Scenario 10
+
+_Author: David Santiago Ortiz Almanza_
+
+Given the difficulty of aligning individual availabilities within a study group, members need to coordinate their study sessions more efficiently, so they can identify mutual free times without back-and-forth communication (Utilizing the app's calendar syncing function).
+
 
 
 # QS quality scenarios (At least 12 quality scenarios for the group of 6)
