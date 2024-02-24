@@ -451,30 +451,21 @@ This question serves a dual purpose (Type 2 and 4).
 
 # FS funcional scenarios  (a. At least 12 functional scenarios for the group of 6)
 
+
 ### Funcional scenario 1
 
 _Author: Juan Diego Castellanos Bonilla_
 
-**context:** I´m a undergraduate student who´s starting to work for a company. For me is very important to study, to strive in college and having time free in my weekends to share with loveones. I usually waste a lot of time looking for someone free because of this.
-
-**User Action:** Open the app and look up for the loveones schedule. so I can spend my free time with them and having all my work done for that moment.
-
-**System Response:** The app recommends me friends whos I can see the schedule without searching so I dont waste time looking for the schedule or asking them.
-
-**Execution Context:** The user sends a request to obtain a list of friends with they schedule and a comparation with his schedule so he can know who´s free at that time. 
+Given that I found a job before entering my last semester. It is very important to study, to strive in college and having time free with my utilizing  the app will help me get my work done with out procrastinating and share time with my friends, facilitating seen the free time. ( the app recommends friends to see the schedule without searching) 
 
 
 ### Funcional scenario 2
 
+Given that this is my last semester of university, i don´t have a lot of courses. as a result I found it very difficult for me to divide my work. As a result I procrastinate. A friend recommended this app and with notify me when my free time passes my work time. Also let me compare schedules so we can share more time together ( the app notify the user when the free time is greater than the work time )
+
 _Author: Juan Diego Castellanos Bonilla_
 
-**context:** I´m in my last semester of university, i don´t have a lot of courses. However, it is dificult for me to keep dividing my free time and the time I need to spend on the courses. A friend recommended me this app and with it i can separate my schedule to work at the same time as he is in class and then share my free time and lunch with him. Also I can check my metrics to see how much time I spend working.
 
-**User Action:** I log into the app and look at my information. 
-
-**System Response:** If the username and password are correct show the account information, otherwise report that credentials are invalid and send him to log screen again.
-
-**Execution Context:** The user is sending a login request.
 
 | Funcional scenario 3                         |                                                                                   |
 |--------------------------------------------|-----------------------------------------------------------------------------------|
