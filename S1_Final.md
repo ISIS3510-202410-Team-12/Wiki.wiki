@@ -580,10 +580,10 @@ _Author: Juan Diego Castellanos Bonilla_
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/45ca2f46-0e41-456f-b5ee-9b5c37428c56)
 
 _Author: Juan Sebastian Urrea Lopez_
-![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/bcddbac7-c710-4fa0-a6e5-70db5de11db5)
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/2073ea14-5e34-4e4a-8b59-d8dc79fff379)
 
 _Author: Juan Sebastian Urrea Lopez_
-![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/43462eb0-1351-4b03-ba55-81d5dde8f8a2)
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/882dae73-ff71-41e2-9949-c51e4c998d5f)
 
 
 # Sprint 1 Contributions
