@@ -679,13 +679,14 @@ _Author: Juan Diego Castellanos Bonilla_
 * Prepare a summary of the interview related to the Blank problem
 * Find 4 insights of the Blank problem interview
 * Deliver 2 Journey Map
+* Create a list of 4 problems 
 * Explanation and evidence of the brainstorming process
 * Develop Empathy map of Prospective User - Daniel Villar
-* Deliver the solution for the problem you have selected 
 * Create 2 Problems-Alternatives-Solutions (PAS)
 * Deliver 2 business questions - Type 1 and Type 4
 * Provide VD Map
 * Provide a Context Canvas for selected problem 
+* Deliver the solution for the problem you have selected 
 * Update VD Map
 * Create 2 Functional Scenarios
 * Create 2 Quality Scenarios
