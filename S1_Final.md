@@ -570,18 +570,15 @@ _Author: Juan Esteban Cuellar Argotty_
 | System Reaction                            | The UniSchedule app is designed to handle low-memory warnings gracefully. Before being sent to the background, the app compresses and saves the current state, including which schedules and images were being viewed, to a local database. This ensures that when the user returns to the app, they can quickly pick up where they left off without the need to reload the entire schedule, thus providing a seamless user experience and efficient memory utilization. The app also monitors its own memory footprint and preemptively adjusts image resolutions and data usage to align with current system resources, ensuring stable performance even under heavy memory pressure. |
 
 _Author: Laura Daniela Arias Flórez_
-![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/8f6c7d77-5439-4666-b7a0-7e2f9faf73ec)
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/5f1bfbd5-4cea-4d03-8b92-91a92d5e5975)
 
 _Author: Laura Daniela Arias Flórez_
-![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/c23efccf-a77d-44e2-b3a6-c249c3598702)
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/a271e14f-3b2a-4d62-a790-91698f51ab17)
 
 _Author: Juan Diego Castellanos Bonilla_
-
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/f75ae755-6d2f-409d-90c9-41474bbb32c9)
 
-
 _Author: Juan Diego Castellanos Bonilla_
-
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/45ca2f46-0e41-456f-b5ee-9b5c37428c56)
 
 
