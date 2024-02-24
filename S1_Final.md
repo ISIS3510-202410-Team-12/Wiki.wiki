@@ -534,6 +534,17 @@ _Author: David Santiago Ortiz Almanza_
 
 Given the difficulty of aligning individual availabilities within a study group, members need to coordinate their study sessions more efficiently, so they can identify mutual free times without back-and-forth communication (Utilizing the app's calendar syncing function).
 
+### Functional Scenario 11
+
+_Author: Juan Sebastian Urrea Lopez_
+
+Given the need to organize regular team meetings efficiently, a student group leader needs to find and book available meeting rooms on campus quickly, so they can ensure a productive environment for discussions (Navigating to the 'Book Meeting Room' feature in the UniSchedule app).
+
+### Functional Scenario 12
+
+_Author: Juan Sebastian Urrea Lopez_
+
+Given the responsibility of coordinating events for a student organization, the president needs to facilitate collaboration among members and find suitable event times, so they can plan activities that accommodate everyone's schedules (Creating a new event and inviting members to provide availability in the UniSchedule app).
 
 
 # QS quality scenarios (At least 12 quality scenarios for the group of 6)
