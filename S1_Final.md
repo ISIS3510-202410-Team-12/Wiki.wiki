@@ -537,55 +537,24 @@ Given the difficulty of aligning individual availabilities within a study group,
 
 
 # QS quality scenarios (At least 12 quality scenarios for the group of 6)
-### Quality scenario 1 
 
 _Author: Juan Esteban Cuellar Argotty_
-
-![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/2e4dbce8-31c9-4aed-a53b-853dde8d3fc6)
-
-### Quality scenario 2
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/95bc7c10-2826-4fe8-803e-e054c236739f)
 
 _Author: Juan Esteban Cuellar Argotty_
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/ab6a6b7a-e7e2-4060-8b6c-5c910f6d2cf5)
 
-![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/1803276f-f2c6-4feb-9867-bbe9b77708d5)
+_Author: Lucciano Eduardo Franco Márquez_
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/61514df7-18e9-4109-b7d2-bc0cc87c5ccd)
 
+_Author: Lucciano Eduardo Franco Márquez_
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/73b77a78-9fd6-450b-a4ee-c187688a6d5b)
 
-| Quality scenario 3                         |                                                                                   |
-|--------------------------------------------|-----------------------------------------------------------------------------------|
-| Scenario Name                              | Efficient Data Management on Low Speed Connections                           |
-| Author                                     | Lucciano Eduardo Franco Márquez                                                      |
-| Quality Attributes                         | Performance, Eventual Connectivity                                      |
-| App Status and Context                     | The user is using the app in an area with low-speed or intermittent mobile data connection.                      |
-| Changes in the Context                     | While the user attempts to upload data to the application, they experience slow connection speed or intermittent disconnection periods. |
-| System Reaction                            | The application is designed to optimize performance under conditions of limited connectivity. It uses smart caching and progressive loading techniques to ensure a smooth experience even on slow connections. Additionally, it provides clear visual indicators to inform the user of connection status and offers options to reduce data usage, such as loading low-resolution images or prioritizing critical content. |
+_Author: David Santiago Ortiz Almanza_
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/570adea1-adb5-44b5-b48f-20beb415651d)
 
-
-| Quality scenario 4                         |                                                                                   |
-|--------------------------------------------|-----------------------------------------------------------------------------------|
-| Scenario Name                              | Accessibility for Users with Visual Impairments                           |
-| Author                                     | Lucciano Eduardo Franco Márquez                                                      |
-| Quality Attributes                         | Accessibility, Usability                                      |
-| App Status and Context                     | The user has low vision and needs to access the application to manage their agenda and find availability of friends.                      |
-| Changes in the Context                     | The user uses a screen reader or assistive technologies to interact with the application due to their visual impairment. |
-| System Reaction                            | The app is designed with accessibility principles in mind and supports assistive technologies such as screen readers. It uses descriptive labels for visual elements, provides keyboard shortcuts and voice navigation options, and offers a consistent and understandable user experience for those who are visually impaired. Additionally, the app offers the ability to customize accessibility settings based on individual user needs, ensuring an optimal experience for all users, regardless of their visual abilities. |
-
-| Quality scenario 5                         |                                                                                   |
-|--------------------------------------------|-----------------------------------------------------------------------------------|
-| Scenario Name                              | Resilient Data Sync in Unstable Connection Environments                           |
-| Author                                     | Juan Esteban Cuellar Argotty                                                      |
-| Quality Attributes                         | Eventual Connectivity, Resilience, Usability                                      |
-| App Status and Context                     | The user is currently syncing academic and social event schedules between the mobile app and the cloud-based server to ensure all devices have the latest information.                       |
-| Changes in the Context                     | As the user transitions between campus buildings, they pass through areas with spotty Wi-Fi coverage, causing intermittent internet connectivity which could disrupt the synchronization process. |
-| System Reaction                            | When the connection is unstable, the app automatically switches to an offline mode, saving the sync task state and securely caching any unsynced data. It notifies the user of the connectivity issue and reassures them that their data is intact and will sync once the connection is stable. The app periodically checks for connectivity and resumes syncing without user intervention, ensuring no data is lost and the latest information is always available across all user devices when they regain a stable connection. |
-
-| Quality scenario 6                         |                                                                                   |
-|--------------------------------------------|-----------------------------------------------------------------------------------|
-| Scenario Name                              | Efficient Memory Management Under High Load                                       |
-| Author                                     | Juan Esteban Cuellar Argotty                                                      |
-| Quality Attributes                         | Performance, Resilience, Resource Management                                      |
-| App Status and Context                     | The user is browsing through a dense schedule with high-resolution images of event flyers and maps, placing significant memory demands on the mobile app. |
-| Changes in the Context                     | The user receives a phone call, causing them to switch from the UniSchedule app to the phone application. Meanwhile, the Android OS begins to close background processes and apps to free up memory.                      |
-| System Reaction                            | The UniSchedule app is designed to handle low-memory warnings gracefully. Before being sent to the background, the app compresses and saves the current state, including which schedules and images were being viewed, to a local database. This ensures that when the user returns to the app, they can quickly pick up where they left off without the need to reload the entire schedule, thus providing a seamless user experience and efficient memory utilization. The app also monitors its own memory footprint and preemptively adjusts image resolutions and data usage to align with current system resources, ensuring stable performance even under heavy memory pressure. |
+_Author: David Santiago Ortiz Almanza_
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/5958383b-a2cf-409c-b6fa-185c0b7ad447)
 
 _Author: Laura Daniela Arias Flórez_
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/5f1bfbd5-4cea-4d03-8b92-91a92d5e5975)
@@ -599,10 +568,16 @@ _Author: Juan Diego Castellanos Bonilla_
 _Author: Juan Diego Castellanos Bonilla_
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/45ca2f46-0e41-456f-b5ee-9b5c37428c56)
 
+_Author: Juan Sebastian Urrea Lopez_
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/bcddbac7-c710-4fa0-a6e5-70db5de11db5)
+
+_Author: Juan Sebastian Urrea Lopez_
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/43462eb0-1351-4b03-ba55-81d5dde8f8a2)
+
 
 # Sprint 1 Contributions
 
-## Laura Daniela Arias Florez
+## Laura Daniela Arias Flórez
 
 * Design the interview structure of the Blank problem interview.
 * Conduct the interview related to the Blank problem
