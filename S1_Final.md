@@ -576,10 +576,13 @@ _Author: Laura Daniela Arias Flórez_
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/c23efccf-a77d-44e2-b3a6-c249c3598702)
 
 _Author: Juan Diego Castellanos Bonilla_
-![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/c7a1a387-5839-476a-aec3-31d83b272bc8)
+
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/f75ae755-6d2f-409d-90c9-41474bbb32c9)
+
 
 _Author: Juan Diego Castellanos Bonilla_
 
-![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/b18e9c5c-272e-4404-b5e1-3d6bc8d0f0fb)
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/45ca2f46-0e41-456f-b5ee-9b5c37428c56)
+
 
 
