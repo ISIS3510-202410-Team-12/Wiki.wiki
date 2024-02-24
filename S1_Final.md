@@ -677,12 +677,15 @@ _Author: Juan Diego Castellanos Bonilla_
 * Design the interview structure of the Blank problem interview.
 * Conduct the interview related to the Blank problem
 * Prepare a summary of the interview related to the Blank problem
-* Find 4 insights of the restaurants problem interview
+* Find 4 insights of the Blank problem interview
+* Deliver 2 Journey Map
 * Explanation and evidence of the brainstorming process
 * Develop Empathy map of Prospective User - Daniel Villar
+* Deliver the solution for the problem you have selected 
 * Create 2 Problems-Alternatives-Solutions (PAS)
 * Deliver 2 business questions - Type 1 and Type 4
 * Provide VD Map
+* Provide a Context Canvas for selected problem 
 * Update VD Map
 * Create 2 Functional Scenarios
 * Create 2 Quality Scenarios
