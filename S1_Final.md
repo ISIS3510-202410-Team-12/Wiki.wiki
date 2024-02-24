@@ -4,23 +4,24 @@
    * [Proposed Solution](#proposed-solution)
    * [Revenue Model](#revenue-model)
    * [Value Proposal](#value-proposal)
-- [Describe problem with XY(PAS) structure ](#describe-problem-with-xypas-structure)
+- [Problems-Alternative-Solutions (PAS)](#problems-alternative-solutions-pas)
 - [Context Canvas](#context-canvas)
-- [Describe the XZ persona for your problem](#describe-the-xz-persona-for-your-problem)
+- [Personas](#personas)
    * [Persona 1](#persona-1)
    * [Persona 2](#persona-2)
    * [Persona 3](#persona-3)
    * [Analytics Persona](#analytics-persona)
-- [Describe the XY Empathy maps for your problem](#describe-the-xy-empathy-maps-for-your-problem)
-- [Business questions](#business-questions)
+- [Empathy Maps](#empathy-maps)
+- [Business Questions](#business-questions)
    * [Type 1](#type-1)
    * [Type 2](#type-2)
    * [Type 3](#type-3)
    * [Type 4](#type-4)
    * [Type 5](#type-5)
 - [VD Map ](#vd-map)
-- [FS funcional scenarios](#fs-funcional-scenarios)
-- [QS quality scenarios](#qs-quality-scenarios)
+- [FS Funcional Scenarios](#fs-funcional-scenarios)
+- [QS Quality Scenarios](#qs-quality-scenarios)
+- [Ethics Video](#ethics-video)
 - [Sprint 1 Contributions](#sprint-1-contributions)
    * [Laura Daniela Arias Flórez](#laura-daniela-arias-flórez)
    * [Lucciano Eduardo Franco Marquez](#lucciano-eduardo-franco-marquez)
@@ -28,6 +29,8 @@
    * [Juan Sebastian Urrea Lopez](#juan-sebastian-urrea-lopez)
    * [Juan Esteban Cuellar Argotty](#juan-esteban-cuellar-argotty)
    * [David Santiago Ortiz Almanza](#david-santiago-ortiz-almanza)
+
+
 
 # Detailed Description
 
@@ -55,8 +58,7 @@ Further elaborating, we offer students an effective way of finding common time s
 * Boost Productivity: The app empowers you to make the most out of your time by prioritizing tasks, avoiding distractions, and optimizing your schedule for peak performance.
 * Improve Work-Life Balance: You can strike a better balance between work, personal life, and leisure activities, allowing you to enjoy more free time without sacrificing productivity
 
-# Describe problem with XY(PAS) structure 
-## Problems-Alternative-Solutions (PAS)
+# Problems-Alternative-Solutions (PAS)
 
 ## PAS 1
 
@@ -234,7 +236,7 @@ An app that, depending on their homework, has different times to rest and give s
 ![Context Canvas](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/d2d8fb3a-98d4-4716-8a4b-7d55d14307f6)
 
 
-# Describe the XZ persona for your problem
+# Personas
 
 ## Persona 1
 
@@ -267,7 +269,7 @@ _Authors: Laura Daniela Arias Flórez & Juan Diego Castellanos Bonilla_
 
 ![Analytics Persona 2 0](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/956d4f4f-3324-48f0-ad03-b83bf2f892d9)
 
-# Describe the XY Empathy maps for your problem
+# Empathy Maps
 
 ## Empathy Map 1
 
@@ -321,7 +323,7 @@ _Prospective User: Sara Villa_
 ![Empathy Map](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/05f27c28-6dbf-4fea-a9b5-7206232e0840)
 
 
-# Business questions
+# Business Questions
 
 ## Type 1
 
@@ -483,7 +485,7 @@ This question serves a dual purpose (Type 2 and 4).
 
 ![VD-map drawio](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/5248e39b-ce93-46d0-92fa-0105a2cba91c)
 
-# FS funcional scenarios
+# FS Funcional Scenarios
 
 
 ### Funcional scenario 1
@@ -559,7 +561,7 @@ _Author: Juan Sebastian Urrea Lopez_
 Given the responsibility of coordinating events for a student organization, the president needs to facilitate collaboration among members and find suitable event times, so they can plan activities that accommodate everyone's schedules (Creating a new event and inviting members to provide availability in the UniSchedule app).
 
 
-# QS quality scenarios
+# QS Quality Scenarios
 
 _Author: Juan Esteban Cuellar Argotty_
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/95bc7c10-2826-4fe8-803e-e054c236739f)
