@@ -523,7 +523,16 @@ A student project team, struggling to coordinate meeting times due to conflictin
 
 ### Functional Scenario 7
 
+_Author: Laura Daniela Arias Flórez_
+
+Given that I input my own schedule into the app, I want to easily change the presentation of the activities in it (colour, symbol, name, etc.), so I can feel more comfortable with it and better identify it’s elements. (Clicking on the screen)
+
 ### Functional Scenario 8
+
+_Author: Laura Daniela Arias Flórez_
+
+Given that I just updated my current schedule, I want the app to immediately apply the change in my friends’/colleagues’ shared schedules,  so they don’t have old information and we can still meet up without struggling. (Clicking on the screen)
+
 
 ### Functional Scenario 9
 
