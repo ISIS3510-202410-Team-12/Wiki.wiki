@@ -598,6 +598,11 @@ _Author: Juan Sebastian Urrea Lopez_
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/882dae73-ff71-41e2-9949-c51e4c998d5f)
 
 
+# Ethics Video
+
+https://youtu.be/GFOhom3cRNQ
+
+
 # Sprint 1 Contributions
 
 ## Laura Daniela Arias Flórez
