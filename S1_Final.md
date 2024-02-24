@@ -180,8 +180,8 @@ _Author: Lucciano Eduardo Franco Márquez_
 Many college students face difficulties balancing their academic commitments with their extracurricular responsibilities, resulting in inefficient time and stress management. This can lead to decreased academic performance and a feeling of overwhelm among students.
 
 **Alternatives:**
-1. **Plan flexible schedules with friends to meet responsibilities
-2. **Structure a plan that covers personal activities without leaving aside curricular activities
+1. Plan flexible schedules with friends to meet responsibilities
+2. Structure a plan that covers personal activities without leaving aside curricular activities
 
 **Solution:**
 An app could allow students to create to-do lists and set short- and long-term goals, helping them prioritize their activities and stay focused on their goals.
@@ -195,8 +195,8 @@ _Author: Lucciano Eduardo Franco Márquez_
 Students have problems keeping up with personal and family activities due to university commitments or simple physical fatigue.
 
 **Alternatives:**
-1. **Develop a weekly to-do to know and have the time measured so that you can rest or do pending items and fulfill your aspirations.
-2. **Have an app that examines your tasks and proposes a rest or concentration schedule to complete your week.
+1. Develop a weekly to-do to know and have the time measured so that you can rest or do pending items and fulfill your aspirations.
+2. Have an app that examines your tasks and proposes a rest or concentration schedule to complete your week.
 
 **Solution:**
 An app that, depending on their homework, has different times to rest and give students the opportunity to do everything they set out to do
