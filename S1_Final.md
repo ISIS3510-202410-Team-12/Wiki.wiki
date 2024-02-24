@@ -19,8 +19,8 @@
    * [Type 4](#type-4)
    * [Type 5](#type-5)
 - [VD Map ](#vd-map)
-- [FS funcional scenarios  (a. At least 12 functional scenarios for the group of 6)](#fs-funcional-scenarios-a-at-least-12-functional-scenarios-for-the-group-of-6)
-- [QS quality scenarios (At least 12 quality scenarios for the group of 6)](#qs-quality-scenarios-at-least-12-quality-scenarios-for-the-group-of-6)
+- [FS funcional scenarios](#fs-funcional-scenarios)
+- [QS quality scenarios](#qs-quality-scenarios)
 - [Sprint 1 Contributions](#sprint-1-contributions)
    * [Laura Daniela Arias Flórez](#laura-daniela-arias-flórez)
    * [Lucciano Eduardo Franco Marquez](#lucciano-eduardo-franco-marquez)
@@ -483,7 +483,7 @@ This question serves a dual purpose (Type 2 and 4).
 
 ![VD-map drawio](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/5248e39b-ce93-46d0-92fa-0105a2cba91c)
 
-# FS funcional scenarios  (a. At least 12 functional scenarios for the group of 6)
+# FS funcional scenarios
 
 
 ### Funcional scenario 1
@@ -550,7 +550,7 @@ _Author: Juan Sebastian Urrea Lopez_
 Given the responsibility of coordinating events for a student organization, the president needs to facilitate collaboration among members and find suitable event times, so they can plan activities that accommodate everyone's schedules (Creating a new event and inviting members to provide availability in the UniSchedule app).
 
 
-# QS quality scenarios (At least 12 quality scenarios for the group of 6)
+# QS quality scenarios
 
 _Author: Juan Esteban Cuellar Argotty_
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/95bc7c10-2826-4fe8-803e-e054c236739f)
