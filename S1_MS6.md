@@ -10,12 +10,12 @@
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/1d12c4c3-221c-4a8e-be0e-dcbb7fe42e53)
 
 ## Icons 
-* Font Awesome Icons
+### Font Awesome Icons
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/6165d5f1-5468-4aa2-8ea6-466cad7194e7)
 
 ## Images
 
-### Retro Cartoon Student Sticker Pack
+### * Retro Cartoon Student Sticker Pack
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/37f3e1c9-cdf4-4a35-818c-801ec7d2a5df)
 [Student pack stickers](https://www.flaticon.es/stickers-pack/student-7?word=student)
 
