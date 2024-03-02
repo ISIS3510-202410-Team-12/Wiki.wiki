@@ -22,10 +22,16 @@
 
 ## UI Prototype
 
+### Home
 <img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/c569673f-fcb3-4b7f-90f4-697d7123e0a9" width="30%">
+
+### Calendar
 <img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/18d50982-4bf0-4c40-969c-fb7ec8eff004" width="30%">
-<br>
+
+### Friends
 <img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/cb8c4370-6ce6-4d4a-9a4c-5603f4da10f6" width="30%">
+
+### Groups
 <img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/3d4f606f-5523-4e1d-98c4-11914fa62cf4" width="30%">
 
 ## Navigational Patterns
