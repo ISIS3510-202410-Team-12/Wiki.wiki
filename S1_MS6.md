@@ -5,24 +5,50 @@
 ## Colour Palette
 ![sadfasf](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/e18fd28e-d6f7-406e-8900-dca47373b7de)
 
+The selected colour palette is visually represented in the image linked. This palette likely includes a range of complementary and contrasting colours chosen to enhance the application's aesthetic appeal and user experience. The specific shades and their intended uses within the UI could be further detailed.
+
+### Rationale
+
+
 ## Fonts
+
 ### Poppins
+
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/1d12c4c3-221c-4a8e-be0e-dcbb7fe42e53)
+
+The Poppins font, showcased in the linked image, is chosen for its readability and modern aesthetic. Available through Google Fonts, Poppins is a geometric sans-serif typeface that supports a variety of weights and styles, making it versatile for both headings and body text across the application.
+
 [Poppins - Google Fonts](https://fonts.google.com/specimen/Poppins)
+
 ## Icons 
+
 ### Font Awesome Icons
+
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/6165d5f1-5468-4aa2-8ea6-466cad7194e7)
+
+Font Awesome Icons are utilized within the application for their comprehensive collection and scalable vector format, which ensures clarity at any size. The image linked exemplifies some of the icons that have been integrated into the UI design to enhance user navigation and interface intuitiveness.
+
 [Font Awesome](https://fontawesome.com/icons)
 
 ## Images
 
 ### Retro Cartoon Student Sticker Pack
+
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/37f3e1c9-cdf4-4a35-818c-801ec7d2a5df)
+
+The Retro Cartoon Student Sticker Pack, as illustrated in the linked image, adds a playful and engaging element to the application's visual design. These stickers can be used for various UI elements or in-app rewards, aiming to create a more interactive and enjoyable user experience.
+
 [Student pack stickers](https://www.flaticon.es/stickers-pack/student-7?word=student)
 
 ### Roundicons
+
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/9573e799-c9b8-4183-9a45-278ed7330531)
+
+The Roundicons collection, specifically the 'People | Circle flat' pack shown in the linked image, offers a wide range of circular, flat-design icons representing different people. These icons can be used throughout the application to add a friendly and inclusive touch to user profiles, avatars, or other interactive elements.
+
 [People | Circle flat](https://www.flaticon.es/packs/people-5?word=people)
+
+
 ## UI Prototype
 
 ### Home
