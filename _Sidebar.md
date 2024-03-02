@@ -12,5 +12,8 @@
 - [Contributions](S1_Contributions)
 
 ## Sprint 2
+
+- [MS6 Deliverable](S1_MS6)
+
 ## Sprint 3
 ## Sprint 4
