@@ -1,4 +1,18 @@
 # Value Proposition
+UniSchedule isn't just another scheduling app; it's a student-centric tool designed to optimize time management and productivity. With UniSchedule, people gain a reliable partner that understands the unique challenges of university life, providing a seamless and efficient way to organize your schedule.
+
+## Integrated Scheduling Experience
+UniSchedule simplifies your life by combining all academic and personal scheduling needs into one intuitive platform. 
+
+## Tailored for Students
+Designed with the university student in mind, UniSchedule understands the complexities of student schedules. From classes to extracurriculars and social events, everything is considered to ensure the app meets your specific needs.
+
+## Streamlined and User-Friendly
+Our sleek and straightforward interface allows for quick and easy scheduling, making it possible to manage your time effectively without any unnecessary complications.
+
+## Enhancing Student Productivity
+By minimizing the time and effort needed for scheduling, UniSchedule frees up more time for studying, relaxation, and socializing, thereby enhancing your overall university experience.
+
 
 # UI/UX Design
 
@@ -73,3 +87,15 @@ Displays a list of groups, which are either created by the user or ones they are
 <img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/3d4f606f-5523-4e1d-98c4-11914fa62cf4" width="40%">
 
 ## Navigational Patterns
+
+In the design, the following navigational patterns and UI elements are employed to enhance user experience:
+
+- **Bottom Navigation Menu**: This is a navigation bar located at the bottom of the screen. It provides users with easy access to the app's main sections, such as the home page, calendar page, friend list and groups list. This pattern is especially useful for mobile apps, where the bottom part of the screen is easily reachable with the user's thumbs.
+
+- **Hamburger Menu**: Represented by an icon consisting of three horizontal lines, the hamburger menu is used to hide the app's secondary navigation options. This menu is accessed from the top left corner of the app and expands to reveal additional options like settings, help, and other less frequently used functions.
+
+- **Infinite Scroll**: This feature is applied to the friends and groups lists within the app. It allows users to continuously scroll through a list of items without the interruption of pagination. As the user scrolls down, more friends or groups are loaded and displayed automatically. This creates a seamless experience for users who are browsing through large lists.
+
+- **Cards**: Each group and class in the app is presented in the form of a "card". These cards contain concise information representing the group or class, making it easier for users to browse and select from various options. The card-based design organizes information into digestible chunks and provides a clean, visually appealing layout for user interaction.
+
+These navigational patterns and UI elements are designed to create an intuitive and efficient user experience, making it easy for users to navigate the app and find the information they need.
