@@ -4,7 +4,7 @@
 
 ## Colour Palette
 ![sadfasf](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/e18fd28e-d6f7-406e-8900-dca47373b7de)
-![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/b487f27e-95c0-4418-b349-7b6e8ca93007)
+![sfa](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/2631d66c-e1c4-455a-9e1a-614983853402)
 
 ## Fonts
 
