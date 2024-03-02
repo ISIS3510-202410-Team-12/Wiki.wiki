@@ -9,16 +9,17 @@
 
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/1d12c4c3-221c-4a8e-be0e-dcbb7fe42e53)
 
-## Icons & Images
-### Icons
+## Icons 
 * Font Awesome Icons
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/6165d5f1-5468-4aa2-8ea6-466cad7194e7)
 
-### Images
-Retro Cartoon Student Sticker Pack
+## Images
+
+### Retro Cartoon Student Sticker Pack
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/37f3e1c9-cdf4-4a35-818c-801ec7d2a5df)
 [Student pack stickers](https://www.flaticon.es/stickers-pack/student-7?word=student)
-Roundicons
+
+### Roundicons
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/9573e799-c9b8-4183-9a45-278ed7330531)
 [People | Circle flat](https://www.flaticon.es/packs/people-5?word=people)
 ## UI Prototype
