@@ -1,17 +1,13 @@
 # Value Proposition
 UniSchedule isn't just another scheduling app; it's a student-centric tool designed to optimize time management and productivity. With UniSchedule, people gain a reliable partner that understands the unique challenges of university life, providing a seamless and efficient way to organize your schedule.
 
-## Integrated Scheduling Experience
-UniSchedule simplifies your life by combining all academic and personal scheduling needs into one intuitive platform. 
+* **Integrated Scheduling Experience**: UniSchedule simplifies your life by combining all academic and personal scheduling needs into one intuitive platform. 
 
-## Tailored for Students
-Designed with the university student in mind, UniSchedule understands the complexities of student schedules. From classes to extracurriculars and social events, everything is considered to ensure the app meets your specific needs.
+* **Tailored for Students**: Designed with the university student in mind, UniSchedule understands the complexities of student schedules. From classes to extracurriculars and social events, everything is considered to ensure the app meets your specific needs.
 
-## Streamlined and User-Friendly
-Our sleek and straightforward interface allows for quick and easy scheduling, making it possible to manage your time effectively without any unnecessary complications.
+* **Streamlined and User-Friendly**: Our sleek and straightforward interface allows for quick and easy scheduling, making it possible to manage your time effectively without any unnecessary complications.
 
-## Enhancing Student Productivity
-By minimizing the time and effort needed for scheduling, UniSchedule frees up more time for studying, relaxation, and socializing, thereby enhancing your overall university experience.
+* **Enhancing Student Productivity**: By minimizing the time and effort needed for scheduling, UniSchedule frees up more time for studying, relaxation, and socializing, thereby enhancing your overall university experience.
 
 
 # UI/UX Design
