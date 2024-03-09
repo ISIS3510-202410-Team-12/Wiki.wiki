@@ -202,13 +202,13 @@ Focuses on a list of friends within the application. It shows avatars and names 
 <br>
 
 #### Add a Friend
-<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/d60262ce-2a87-467e-83db-b023a6a1f27e" width="19%">
-<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/a3d3ea78-1131-480c-9864-139387bd5885" width="19%">
-<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/38ecc8ac-ad4d-4ce5-8cf3-b07fdabb8165" width="19%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/d60262ce-2a87-467e-83db-b023a6a1f27e" width="30%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/a3d3ea78-1131-480c-9864-139387bd5885" width="30%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/38ecc8ac-ad4d-4ce5-8cf3-b07fdabb8165" width="30%">
 
 #### Friend Chat
-<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/f3909c08-4d60-446b-83ca-9282df1218c1" width="19%">
-<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/2d36abc1-2934-4d9f-8b10-f3735e45faa8" width="19%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/f3909c08-4d60-446b-83ca-9282df1218c1" width="40%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/2d36abc1-2934-4d9f-8b10-f3735e45faa8" width="40%">
 
 
 ### Groups
@@ -224,10 +224,13 @@ Displays a list of groups, which are either created by the user or ones they are
 
 #### Group View
 
-<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/f2a05964-8451-4cf0-8ee6-ad67bd262d57" width="24%">
-<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/f627498c-1182-4fe7-91f9-daa4fa5b58dc" width="24%">
-<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/ab80d90a-efed-4253-b0ce-827502ee7c59" width="24%">
-<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/397af381-1228-4eb9-a850-ea46b096823f" width="24%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/f2a05964-8451-4cf0-8ee6-ad67bd262d57" width="40%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/f627498c-1182-4fe7-91f9-daa4fa5b58dc" width="40%">
+
+#### Group Chat
+
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/ab80d90a-efed-4253-b0ce-827502ee7c59" width="40%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/397af381-1228-4eb9-a850-ea46b096823f" width="40%">
 
 
 ### Rationale
