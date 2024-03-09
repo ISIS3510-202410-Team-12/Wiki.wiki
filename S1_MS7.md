@@ -1,16 +1,6 @@
 # Proposed Solution 
 
-<a 
-  href="https://www.figma.com/proto/MuginV7SKcpUFni1RM0ggT/UniSchedule?type=design&node-id=2-10&t=JfKH3lBgKmMpby4t-1&scaling=scale-down&page-id=0%3A1&mode=design" 
-  target="_blank"
-  style="
-    border-radius: 16px;
-    color: #F8F8F8;
-    background-color: #9FA5C0;
-    text-decoration: none;
-    padding: 20px 30px;
-  "
-> Check our prototype here!
+<a > Check our prototype here!
 </a>
 
 
