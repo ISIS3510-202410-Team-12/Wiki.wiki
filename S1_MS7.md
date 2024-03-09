@@ -1,6 +1,10 @@
 # Proposed Solution 
 
-<a > Check our prototype here!
+<a   
+  href="https://www.figma.com/proto/MuginV7SKcpUFni1RM0ggT/UniSchedule?type=design&node-id=2-10&t=JfKH3lBgKmMpby4t-1&scaling=scale-down&page-id=0%3A1&mode=design" 
+  target="_blank"
+
+> Check our prototype here!
 </a>
 
 
