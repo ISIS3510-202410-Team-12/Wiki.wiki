@@ -11,6 +11,8 @@ UniSchedule is a comprehensive mobile application designed primarily for univers
 
 ###  How do the smart features help me to generate value?
 
+The key features of the University schedule app (UniSchedule)  are designed to enhance its value proposition significantly. These features include compare schedule with friends or groups for free time, private chat, group chat, and calendar to see work that is needed to do. Together, they simplify the process of finding suitable spaces for students, ultimately saving them time and energy. Additionally, the app encourages work to be done on specific dates, introducing students to spaces with family, friends and coworkers, which aligns with their preferences. This not only boosts their overall well-being but also contributes to a more efficient and productive academic life.
+
 ### How do the CAS features help me to generate value?
 
 # Value proposal
