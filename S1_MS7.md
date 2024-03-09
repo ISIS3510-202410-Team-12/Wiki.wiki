@@ -9,11 +9,18 @@ UniSchedule is a comprehensive mobile application designed primarily for univers
 * **Chat between users**:To ensure a better comunication between the users. we incorporate a chat between friends. This allow  users to have private chats. 
 * **Customized Preferences**: 
 
-###  How do the smart features help me to generate value?
+###  How do the smart features help contribute to its value proposition?
 
 The key features of the University schedule app (UniSchedule)  are designed to enhance its value proposition significantly. These features include compare schedule with friends or groups for free time, private chat, group chat, and calendar to see work that is needed to do. Together, they simplify the process of finding suitable spaces for students, ultimately saving them time and energy. Additionally, the app encourages work to be done on specific dates, introducing students to spaces with family, friends and coworkers, which aligns with their preferences. This not only boosts their overall well-being but also contributes to a more efficient and productive academic life.
 
+###  How do the smart features help me to generate value?
+
+Our application's primary focus is centered around GPS scanning and the integration of location-based data, a feature that is enriched by the incorporation of user-generated  locations. This advanced capability serves to optimize the user experience, simplifying the process of identifying top spaces destinations within their immediate surroundings on free time. Through the utilization of GPS data and the inclusion of user locations and schedules, this particular feature significantly augments the application's utility. It equips users with an expeditious and dependable method for discovering and selecting the optimal place to encounter with friends in close proximity.
+
 ### How do the CAS features help me to generate value?
+
+The primary focus of our Context-Aware System is location-based convenience. Users can pinpoint their location on a map, and within that map, they will find the preferred spaces and free time they have previously match with a friend. With this CAS, users can easily identify the nearest meeting point in the university for a time free or work time.
+
 
 # Value proposal
 
@@ -32,6 +39,8 @@ UniSchedule isn't just another scheduling app; it's a student-centric tool desig
 
 
 * **Enhancing Student Productivity**: By minimizing the time and effort needed for scheduling, UniSchedule frees up more time for studying, relaxation, and socializing, thereby enhancing your overall university experience.
+
+
 
 
 # UI/UX Design
