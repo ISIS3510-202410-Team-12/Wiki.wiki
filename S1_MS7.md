@@ -52,7 +52,16 @@ The other revenue model we thought of implementing was that of data monetization
 
 ![sadfasf](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/e18fd28e-d6f7-406e-8900-dca47373b7de)
 
-### Rationale
+### Rationale for Color Palette
+
+The color palette chosen for UniSchedule was carefully selected to evoke specific emotions and associations that align with the app's purpose and target audience. Here's the rationale behind each color:
+
+- **#9FA5CO (Blue):** This shade of blue symbolizes trust, professionalism, and reliability. It conveys a sense of dependability and credibility, which is crucial for a scheduling app aimed at university students who value efficient and reliable tools to manage their time effectively.
+- **#F8F8F8 (White):** White represents cleanliness, simplicity, and clarity. It provides a clean and neutral background that enhances readability and visual contrast, ensuring that content and UI elements stand out clearly against the backdrop.
+- **#9DCC18 (Green):** Green is associated with growth, balance, and harmony. In the context of UniSchedule, this shade of green reflects the app's mission to help users grow academically and personally by achieving a balanced schedule and harmonious time management.
+- **#FFFFFF (White):** Another shade of white is used strategically to maintain consistency and cohesiveness throughout the app's design. It complements the primary colors and contributes to a minimalist and modern aesthetic.
+
+By incorporating these colors into the app's design, UniSchedule aims to create a visually engaging and harmonious user experience that fosters positivity, productivity, and a sense of well-being.
 
 ## Fonts
 
