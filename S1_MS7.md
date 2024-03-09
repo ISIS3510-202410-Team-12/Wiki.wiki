@@ -144,16 +144,47 @@ Moreover, the adoption of a Card-based design paradigm for presenting groups and
   <img width="400" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/0b20a01d-bd78-4d38-a486-5c162d515f16">
 </a>
 
+### Loading Screen
+
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/218173cc-68c0-4950-be99-573a65d2e725" width="24%">
+
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/7790c7b6-b28b-45be-b430-1fada41181cd" width="24%">
+
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/3f041231-e2cb-48ce-ac4b-9fd86ee5f4d1" width="24%">
+
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/ff1ef4fb-e0b8-4dc1-8b0c-a74e74a73e33" width="24%">
+
 ### Home
 
 The home screen of the app provides a personalized greeting and shortcuts to primary functions like "My Groups" and "My Events". An animated character is present, suggesting a user-friendly interface. This screen serves as a navigation hub to other parts of the app.
 
 <img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/c569673f-fcb3-4b7f-90f4-697d7123e0a9" width="40%">
 
+### Profile
+
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/727f2483-ad02-4bb5-a826-a85eb14e3948" width="40%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/803258b3-5d97-45c8-93b2-1700c8c30575" width="40%">
+
+### Theme Editor
+
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/16b39403-fecf-4af0-b1da-d3e7b71f3388" width="40%">
+
+
+### Notifications
+
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/12fe4cd6-5636-4f4b-907c-75213d03c8f0" width="40%">
+
 ### Calendar
 Displays a weekly agenda view of a calendar. Events are represented as color-coded blocks with labels indicating the type of event. The screen allows users to quickly view their scheduled commitments, each event block can be selected for more details.
 
 <img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/18d50982-4bf0-4c40-969c-fb7ec8eff004" width="40%">
+
+### Event Management
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/f978a094-634e-406e-b484-217da2673d65" width="30%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/7a5e1d15-e8aa-4e11-ac7f-9b3e4aa37263" width="30%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/530d6ad1-8b53-4452-98e2-2c43b282b4b2" width="30%">
+
+
 
 ### Friends
 Focuses on a list of friends within the application. It shows avatars and names for each friend, with an interface for searching and communicating with them, as indicated by chat icons next to each name.
