@@ -2,6 +2,33 @@
 
 UniSchedule is a comprehensive mobile application designed primarily for university students, aiming to simplify schedule coordination and meeting management. It integrates personal calendars, virtual conference platforms, and collaboration tools into a single, user-friendly platform, making it easier to find common availabilities and set up meetings. The app also prioritizes user privacy and data security with advanced privacy controls, ensuring users can manage their schedules and collaborate securely. Overall, UniSchedule provides a streamlined and secure solution for efficient time management and meeting coordination.
 
+key features:
+
+* ** Detailed free spaces between schedules:
+* ** Group creation:
+* ** Chat between users:
+* ** Customized Preferences: 
+
+# Value proposal
+
+UniSchedule isn't just another scheduling app; it's a student-centric tool designed to optimize time management and productivity. With UniSchedule, people gain a reliable partner that understands the unique challenges of university life, providing a seamless and efficient way to organize your schedule.
+
+* **Advanced Availability Matching**: Our core feature allows you to effortlessly find common available times across different groups, be it for study sessions, group projects, or social gatherings. UniSchedule takes the guesswork out of coordinating schedules, making it easier to plan meetings that fit everyone's timetable.
+
+
+* **Integrated Scheduling Experience**: UniSchedule simplifies your life by combining all academic and personal scheduling needs into one intuitive platform. 
+
+* **Tailored for Students**: Designed with the university student in mind, UniSchedule understands the complexities of student schedules. From classes to extracurriculars and social events, everything is considered to ensure the app meets your specific needs.
+
+* **Streamlined and User-Friendly**: Our sleek and straightforward interface allows for quick and easy scheduling, making it possible to manage your time effectively without any unnecessary complications.
+
+* **Privacy and Security**: We understand the importance of privacy in today's digital age. UniSchedule provides robust privacy settings, allowing you to control who sees your availability and personal details. 
+
+
+* **Enhancing Student Productivity**: By minimizing the time and effort needed for scheduling, UniSchedule frees up more time for studying, relaxation, and socializing, thereby enhancing your overall university experience.
+
+
+
 ## solution complement
 
 ###  How do the smart features help me to generate value?
