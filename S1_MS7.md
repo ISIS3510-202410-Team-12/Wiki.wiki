@@ -110,6 +110,8 @@ The Roundicons collection, specifically the 'People | Circle flat' pack shown in
 
 ### Rationale for Images and Illustrations
 
+The inclusion of the Roundicons collection, particularly the 'People | Circle flat' pack, and the Retro Cartoon Student Sticker Pack, plays a pivotal role in enriching the visual appeal and user experience of UniSchedule. These image assets are carefully selected to imbue the application with a sense of vibrancy, playfulness, and relatability, resonating with the target audience of university students. The Roundicons collection offers a diverse array of circular, flat-design icons depicting various people, activities, and objects, which are seamlessly integrated into the app's interface to enhance visual storytelling and convey information effectively. These icons serve as intuitive visual cues, aiding users in quickly identifying and interacting with different features and functionalities within the app. Similarly, the Retro Cartoon Student Sticker Pack injects a whimsical and nostalgic charm into the design language of UniSchedule, elevating the overall user experience by adding a touch of personality and fun. These stickers can be strategically deployed across UI elements and in-app rewards, fostering a sense of delight and engagement among users while navigating the application. By leveraging these visually appealing image assets, UniSchedule fosters a welcoming and immersive environment that fosters user retention and loyalty.
+
 ## Navigational Patterns
 
 In the design, the following navigational patterns and UI elements are employed to enhance user experience:
