@@ -126,7 +126,15 @@ In the design, the following navigational patterns and UI elements are employed 
 
 These navigational patterns and UI elements are designed to create an intuitive and efficient user experience, making it easy for users to navigate the app and find the information they need.
 
-### Rationale
+### Rationale for Navigation Patterns
+
+The selection of specific navigational patterns and UI elements within UniSchedule is rooted in the pursuit of creating a seamless and intuitive user experience tailored to the needs and preferences of university students. The incorporation of a Bottom Navigation Menu serves as a focal point for user interaction, providing quick and convenient access to essential sections of the app such as the home page, calendar, friend list, and groups list. By positioning the navigation bar at the bottom of the screen, UniSchedule maximizes accessibility, particularly on mobile devices, where users can effortlessly navigate through the app's core functionalities with minimal thumb movement.
+
+Additionally, the inclusion of a Hamburger Menu complements the primary navigation system by offering a hidden repository for secondary navigation options and less frequently accessed features. Located at the top left corner of the app, the hamburger menu presents users with a familiar interface paradigm, allowing them to access settings, help resources, and other auxiliary functions without cluttering the main screen. This design choice optimizes screen real estate and promotes a clean and uncluttered interface, enhancing overall usability and reducing cognitive load for users.
+
+The integration of Infinite Scroll functionality further enhances the user experience, particularly when browsing through extensive lists of friends or groups within the app. By eliminating the need for pagination and enabling continuous scrolling, UniSchedule ensures a seamless and uninterrupted browsing experience for users, enabling them to effortlessly explore and discover relevant content without cumbersome navigation controls. This intuitive design approach fosters engagement and encourages users to interact more freely with the app's social and collaborative features.
+
+Moreover, the adoption of a Card-based design paradigm for presenting groups and classes within the app offers several benefits in terms of information organization and visual hierarchy. Each card encapsulates concise information about a specific group or class, facilitating quick comprehension and decision-making for users. The use of cards also introduces consistency and visual coherence throughout the app, contributing to a cohesive and harmonious user experience. By leveraging these navigational patterns and UI elements, UniSchedule endeavors to deliver an intuitive and efficient platform that empowers users to effortlessly navigate, connect, and collaborate within the university community.
 
 ## UI Prototype
 
