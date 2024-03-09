@@ -2,7 +2,12 @@
 
 UniSchedule is a comprehensive mobile application designed primarily for university students, aiming to simplify schedule coordination and meeting management. It integrates personal calendars, virtual conference platforms, and collaboration tools into a single, user-friendly platform, making it easier to find common availabilities and set up meetings. The app also prioritizes user privacy and data security with advanced privacy controls, ensuring users can manage their schedules and collaborate securely. Overall, UniSchedule provides a streamlined and secure solution for efficient time management and meeting coordination.
 
-key features:
+###  How do the smart features help me to generate value?
+
+### How do the CAS features help me to generate value?
+
+
+**Key features:**
 
 * **Detailed free spaces between schedules**: Our app provides a easy view of the share schedules. highlighting the free spaces both users have. Making it easy to find common spaces with their friends.
 * **Group creation**: each user on our app features can have different groups (with friends or teams for work). organized on order based on last message send. Users can seach messages, view images and plan their homework accordinly. 
@@ -28,26 +33,32 @@ UniSchedule isn't just another scheduling app; it's a student-centric tool desig
 * **Enhancing Student Productivity**: By minimizing the time and effort needed for scheduling, UniSchedule frees up more time for studying, relaxation, and socializing, thereby enhancing your overall university experience.
 
 
-
-## solution complement
-
-###  How do the smart features help me to generate value?
-
-### How do the CAS features help me to generate value?
-
 # UI/UX Design
 
-## colour palette and its rationale
+## Colour palette
+
+### Rationale
 
 ## Fonts
 
-## icons
+### Rationale
 
-## images and illustrations
+## Icons
 
-## UI prototype
+### Rationale
 
-## navigational patterns
+## Images and Illustrations
 
-( importante ) You must design and show us these aspects in 2*X views (mockups). X is the number of members of your group
+### Rationale
+
+## UI Prototype
+
+### Rationale
+
+## Navigational Patterns
+
+### Rationale
+
+
+# Mockup
 
