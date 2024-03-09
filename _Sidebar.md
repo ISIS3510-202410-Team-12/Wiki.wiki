@@ -13,6 +13,7 @@
 ## Sprint 2
 
 - [MS6 Deliverable](S1_MS6)
+- [MS7 Deliverable](S1_MS7)
 - [Contributions](S2_Contributions)
 
 ## Sprint 3
