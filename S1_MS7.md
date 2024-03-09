@@ -50,14 +50,10 @@ UniSchedule isn't just another scheduling app; it's a student-centric tool desig
 
 ### Rationale
 
-## UI Prototype
-
-### Rationale
-
 ## Navigational Patterns
 
 ### Rationale
 
+## UI Prototype
 
-# Mockup
-
+### Rationale
