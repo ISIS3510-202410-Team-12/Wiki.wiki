@@ -168,17 +168,18 @@ The home screen of the app provides a personalized greeting and shortcuts to pri
 
 ### Profile
 
-<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/727f2483-ad02-4bb5-a826-a85eb14e3948" width="40%">
-<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/803258b3-5d97-45c8-93b2-1700c8c30575" width="40%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/fd8852f3-d233-4e51-b842-917888c14988" width="40%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/0dd6a9fc-3788-4d56-9c72-5831d81afc69" width="40%">
+
 
 ### Theme Editor
 
-<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/16b39403-fecf-4af0-b1da-d3e7b71f3388" width="40%">
-
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/b615c226-912e-44c1-94f3-b46d1ddfa261" width="40%">
 
 ### Notifications
 
-<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/12fe4cd6-5636-4f4b-907c-75213d03c8f0" width="40%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/87133dfa-8cee-4a29-a26e-a403e1491729" width="40%">
+
 
 ### Calendar
 Displays a weekly agenda view of a calendar. Events are represented as color-coded blocks with labels indicating the type of event. The screen allows users to quickly view their scheduled commitments, each event block can be selected for more details.
@@ -186,20 +187,42 @@ Displays a weekly agenda view of a calendar. Events are represented as color-cod
 <img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/18d50982-4bf0-4c40-969c-fb7ec8eff004" width="40%">
 
 ### Event Management
-<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/f978a094-634e-406e-b484-217da2673d65" width="30%">
-<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/7a5e1d15-e8aa-4e11-ac7f-9b3e4aa37263" width="30%">
-<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/530d6ad1-8b53-4452-98e2-2c43b282b4b2" width="30%">
 
+
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/899e4900-5743-40d8-a048-d6e8e8df5eaa" width="30%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/157332a2-28f3-40a8-9881-fb4657429bc5" width="30%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/9cf9856a-35f8-4885-a9ad-285c1e0d11b1" width="30%">
 
 
 ### Friends
 Focuses on a list of friends within the application. It shows avatars and names for each friend, with an interface for searching and communicating with them, as indicated by chat icons next to each name.
 
 <img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/cb8c4370-6ce6-4d4a-9a4c-5603f4da10f6" width="40%">
+<br>
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/d60262ce-2a87-467e-83db-b023a6a1f27e" width="19%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/a3d3ea78-1131-480c-9864-139387bd5885" width="19%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/38ecc8ac-ad4d-4ce5-8cf3-b07fdabb8165" width="19%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/f3909c08-4d60-446b-83ca-9282df1218c1" width="19%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/2d36abc1-2934-4d9f-8b10-f3735e45faa8" width="19%">
+
 
 ### Groups
 Displays a list of groups, which are either created by the user or ones they are part of. Each group has a visual identifier, the number of members, and options for additional actions, as indicated by vertical dots. This screen allows the user to manage their groups or join new ones.
 
 <img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/3d4f606f-5523-4e1d-98c4-11914fa62cf4" width="40%">
+
+#### Add Group
+
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/0f18ff2d-bc51-4e98-a3e8-2efe72d99dfe" width="30%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/e661b219-5164-444c-837a-2dccf0ebccdf" width="30%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/9f1ffc7b-1287-47ae-9e03-83cedbce216a" width="30%">
+
+#### Group View
+
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/f2a05964-8451-4cf0-8ee6-ad67bd262d57" width="24%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/f627498c-1182-4fe7-91f9-daa4fa5b58dc" width="24%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/ab80d90a-efed-4253-b0ce-827502ee7c59" width="24%">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/397af381-1228-4eb9-a850-ea46b096823f" width="24%">
+
 
 ### Rationale
