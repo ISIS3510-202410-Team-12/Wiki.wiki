@@ -56,7 +56,7 @@ The other revenue model we thought of implementing was that of data monetization
 
 The color palette chosen for UniSchedule was carefully selected to evoke specific emotions and associations that align with the app's purpose and target audience. Here's the rationale behind each color:
 
-- **#9FA5CO (Blue):** This shade of blue symbolizes trust, professionalism, and reliability. It conveys a sense of dependability and credibility, which is crucial for a scheduling app aimed at university students who value efficient and reliable tools to manage their time effectively.
+- **#9FA5C0 (Blue):** This shade of blue symbolizes trust, professionalism, and reliability. It conveys a sense of dependability and credibility, which is crucial for a scheduling app aimed at university students who value efficient and reliable tools to manage their time effectively.
 - **#F8F8F8 (White):** White represents cleanliness, simplicity, and clarity. It provides a clean and neutral background that enhances readability and visual contrast, ensuring that content and UI elements stand out clearly against the backdrop.
 - **#9DCC18 (Green):** Green is associated with growth, balance, and harmony. In the context of UniSchedule, this shade of green reflects the app's mission to help users grow academically and personally by achieving a balanced schedule and harmonious time management.
 - **#FFFFFF (White):** Another shade of white is used strategically to maintain consistency and cohesiveness throughout the app's design. It complements the primary colors and contributes to a minimalist and modern aesthetic.
@@ -160,3 +160,7 @@ Displays a list of groups, which are either created by the user or ones they are
 <img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/3d4f606f-5523-4e1d-98c4-11914fa62cf4" width="40%">
 
 ### Rationale
+
+### Try it yourself!
+
+<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FMuginV7SKcpUFni1RM0ggT%2FUniSchedule%3Ftype%3Ddesign%26node-id%3D0%253A1%26mode%3Ddesign%26t%3Depu60G4eRf6klTvx-1" allowfullscreen></iframe>
