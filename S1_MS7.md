@@ -1,5 +1,19 @@
 # Proposed Solution 
 
+<a 
+  href="https://www.figma.com/proto/MuginV7SKcpUFni1RM0ggT/UniSchedule?type=design&node-id=2-10&t=JfKH3lBgKmMpby4t-1&scaling=scale-down&page-id=0%3A1&mode=design" 
+  target="_blank"
+  style="
+    border-radius: 16px;
+    color: #F8F8F8;
+    background-color: #9FA5C0;
+    text-decoration: none;
+    padding: 20px 30px;
+  "
+> Check our prototype here!
+</a>
+
+
 UniSchedule is a comprehensive mobile application designed primarily for university students, aiming to simplify schedule coordination and meeting management. It integrates personal calendars, virtual conference platforms, and collaboration tools into a single, user-friendly platform, making it easier to find common availabilities and set up meetings. The app also prioritizes user privacy and data security with advanced privacy controls, ensuring users can manage their schedules and collaborate securely. Overall, UniSchedule provides a streamlined and secure solution for efficient time management and meeting coordination.
 
 **Key features:**
@@ -160,7 +174,3 @@ Displays a list of groups, which are either created by the user or ones they are
 <img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/3d4f606f-5523-4e1d-98c4-11914fa62cf4" width="40%">
 
 ### Rationale
-
-### Try it yourself!
-
-<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FMuginV7SKcpUFni1RM0ggT%2FUniSchedule%3Ftype%3Ddesign%26node-id%3D0%253A1%26mode%3Ddesign%26t%3Depu60G4eRf6klTvx-1" allowfullscreen></iframe>
