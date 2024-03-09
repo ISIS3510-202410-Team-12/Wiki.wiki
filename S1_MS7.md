@@ -83,7 +83,11 @@ Font Awesome Icons are utilized within the application for their comprehensive c
 
 [Font Awesome](https://fontawesome.com/icons)
 
-### Rationale
+### Rationale for Fonts
+
+The font selected for UniSchedule was chosen based on criteria such as readability, modern aesthetics, and versatility. Here's the rationale behind:
+
+**Poppins:** Poppins was chosen for its clean and modern aesthetic, making it suitable for both headings and body text across the application. Its geometric sans-serif design ensures readability across different screen sizes and resolutions, while its variety of weights and styles provide flexibility and visual hierarchy.
 
 ## Images and Illustrations
 
