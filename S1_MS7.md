@@ -197,11 +197,16 @@ Displays a weekly agenda view of a calendar. Events are represented as color-cod
 ### Friends
 Focuses on a list of friends within the application. It shows avatars and names for each friend, with an interface for searching and communicating with them, as indicated by chat icons next to each name.
 
+#### Main View
 <img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/cb8c4370-6ce6-4d4a-9a4c-5603f4da10f6" width="40%">
 <br>
+
+#### Add a Friend
 <img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/d60262ce-2a87-467e-83db-b023a6a1f27e" width="19%">
 <img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/a3d3ea78-1131-480c-9864-139387bd5885" width="19%">
 <img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/38ecc8ac-ad4d-4ce5-8cf3-b07fdabb8165" width="19%">
+
+#### Friend Chat
 <img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/f3909c08-4d60-446b-83ca-9282df1218c1" width="19%">
 <img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/2d36abc1-2934-4d9f-8b10-f3735e45faa8" width="19%">
 
