@@ -4,7 +4,7 @@ UniSchedule is a comprehensive mobile application designed primarily for univers
 
 key features:
 
-* **Detailed free spaces between schedules**:
+* **Detailed free spaces between schedules**: Our app provides a easy view of the share schedules. highlighting the free spaces both users have. Making it easy to find common spaces with their friends.
 * **Group creation**:
 * **Chat between users**:
 * **Customized Preferences**: 
