@@ -1,9 +1,5 @@
 # Proposed Solution 
 
-<a href="https://www.figma.com/proto/MuginV7SKcpUFni1RM0ggT/UniSchedule?type=design&node-id=2-10&t=NmG6sSZ8iZmaNGt4-1&scaling=scale-down&page-id=0%3A1&mode=design" target="_blank">
-  <img width="400" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/0b20a01d-bd78-4d38-a486-5c162d515f16">
-</a>
-
 UniSchedule is a comprehensive mobile application designed primarily for university students, aiming to simplify schedule coordination and meeting management. It integrates personal calendars, virtual conference platforms, and collaboration tools into a single, user-friendly platform, making it easier to find common availabilities and set up meetings. The app also prioritizes user privacy and data security with advanced privacy controls, ensuring users can manage their schedules and collaborate securely. Overall, UniSchedule provides a streamlined and secure solution for efficient time management and meeting coordination.
 
 **Key features:**
@@ -141,6 +137,12 @@ The integration of Infinite Scroll functionality further enhances the user exper
 Moreover, the adoption of a Card-based design paradigm for presenting groups and classes within the app offers several benefits in terms of information organization and visual hierarchy. Each card encapsulates concise information about a specific group or class, facilitating quick comprehension and decision-making for users. The use of cards also introduces consistency and visual coherence throughout the app, contributing to a cohesive and harmonious user experience. By leveraging these navigational patterns and UI elements, UniSchedule endeavors to deliver an intuitive and efficient platform that empowers users to effortlessly navigate, connect, and collaborate within the university community.
 
 ## UI Prototype
+
+> Click on the image to try the prototype yourself!
+
+<a href="https://www.figma.com/proto/MuginV7SKcpUFni1RM0ggT/UniSchedule?type=design&node-id=2-10&t=NmG6sSZ8iZmaNGt4-1&scaling=scale-down&page-id=0%3A1&mode=design" target="_blank" style="display:flex; justify-content:center; align-items:center">
+  <img width="400" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/0b20a01d-bd78-4d38-a486-5c162d515f16">
+</a>
 
 ### Home
 
