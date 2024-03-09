@@ -2,17 +2,16 @@
 
 UniSchedule is a comprehensive mobile application designed primarily for university students, aiming to simplify schedule coordination and meeting management. It integrates personal calendars, virtual conference platforms, and collaboration tools into a single, user-friendly platform, making it easier to find common availabilities and set up meetings. The app also prioritizes user privacy and data security with advanced privacy controls, ensuring users can manage their schedules and collaborate securely. Overall, UniSchedule provides a streamlined and secure solution for efficient time management and meeting coordination.
 
-###  How do the smart features help me to generate value?
-
-### How do the CAS features help me to generate value?
-
-
 **Key features:**
 
 * **Detailed free spaces between schedules**: Our app provides a easy view of the share schedules. highlighting the free spaces both users have. Making it easy to find common spaces with their friends.
 * **Group creation**: each user on our app features can have different groups (with friends or teams for work). organized on order based on last message send. Users can seach messages, view images and plan their homework accordinly. 
 * **Chat between users**:To ensure a better comunication between the users. we incorporate a chat between friends. This allow  users to have private chats. 
 * **Customized Preferences**: 
+
+###  How do the smart features help me to generate value?
+
+### How do the CAS features help me to generate value?
 
 # Value proposal
 
