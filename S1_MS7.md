@@ -140,7 +140,7 @@ Moreover, the adoption of a Card-based design paradigm for presenting groups and
 
 > Click on the image to try the prototype yourself!
 
-<a href="https://www.figma.com/proto/MuginV7SKcpUFni1RM0ggT/UniSchedule?type=design&node-id=2-10&t=NmG6sSZ8iZmaNGt4-1&scaling=scale-down&page-id=0%3A1&mode=design" target="_blank" style="display:flex; justify-content:center; align-items:center">
+<a href="https://www.figma.com/proto/MuginV7SKcpUFni1RM0ggT/UniSchedule?type=design&node-id=2-10&t=NmG6sSZ8iZmaNGt4-1&scaling=scale-down&page-id=0%3A1&mode=design" target="_blank">
   <img width="400" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/0b20a01d-bd78-4d38-a486-5c162d515f16">
 </a>
 
