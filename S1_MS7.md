@@ -6,16 +6,12 @@ UniSchedule is a comprehensive mobile application designed primarily for univers
 
 * **Detailed free spaces between schedules**: Our app provides a easy view of the share schedules. highlighting the free spaces both users have. Making it easy to find common spaces with their friends.
 * **Group creation**: each user on our app features can have different groups (with friends or teams for work). organized on order based on last message send. Users can seach messages, view images and plan their homework accordinly. 
-* **Chat between users**:To ensure a better comunication between the users. we incorporate a chat between friends. This allow  users to have private chats. 
-* **Customized Preferences**: 
-
-###  How do the smart features help contribute to its value proposition?
-
-The key features of the University schedule app (UniSchedule)  are designed to enhance its value proposition significantly. These features include compare schedule with friends or groups for free time, private chat, group chat, and calendar to see work that is needed to do. Together, they simplify the process of finding suitable spaces for students, ultimately saving them time and energy. Additionally, the app encourages work to be done on specific dates, introducing students to spaces with family, friends and coworkers, which aligns with their preferences. This not only boosts their overall well-being but also contributes to a more efficient and productive academic life.
+* **Chat between users**:To ensure a better comunication between the users, we incorporate a chat between friends. This allow  users to have private chats. 
+* **Customized Preferences**: Our app can be costumized in several aspects to the user's liking, giving each one a more personnalized experience.
 
 ###  How do the smart features help me to generate value?
 
-Our application's primary focus is centered around GPS scanning and the integration of location-based data, a feature that is enriched by the incorporation of user-generated  locations. This advanced capability serves to optimize the user experience, simplifying the process of identifying top spaces destinations within their immediate surroundings on free time. Through the utilization of GPS data and the inclusion of user locations and schedules, this particular feature significantly augments the application's utility. It equips users with an expeditious and dependable method for discovering and selecting the optimal place to encounter with friends in close proximity.
+The key features of the University schedule app (UniSchedule)  are designed to enhance its value proposition significantly. These features include compare schedule with friends or groups for free time, private chat, group chat, and calendar to see work that is needed to do. Together, they simplify the process of finding suitable spaces for students, ultimately saving them time and energy. Additionally, the app encourages work to be done on specific dates, introducing students to spaces with family, friends and coworkers, which aligns with their preferences. This not only boosts their overall well-being but also contributes to a more efficient and productive academic life.
 
 ### How do the CAS features help me to generate value?
 
