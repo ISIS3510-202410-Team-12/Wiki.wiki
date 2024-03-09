@@ -1,5 +1,7 @@
 # Proposed Solution 
 
+<img width="400" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/0b20a01d-bd78-4d38-a486-5c162d515f16">
+
 UniSchedule is a comprehensive mobile application designed primarily for university students, aiming to simplify schedule coordination and meeting management. It integrates personal calendars, virtual conference platforms, and collaboration tools into a single, user-friendly platform, making it easier to find common availabilities and set up meetings. The app also prioritizes user privacy and data security with advanced privacy controls, ensuring users can manage their schedules and collaborate securely. Overall, UniSchedule provides a streamlined and secure solution for efficient time management and meeting coordination.
 
 **Key features:**
