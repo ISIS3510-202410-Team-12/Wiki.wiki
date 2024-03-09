@@ -144,7 +144,7 @@ Moreover, the adoption of a Card-based design paradigm for presenting groups and
   <img width="400" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/0b20a01d-bd78-4d38-a486-5c162d515f16">
 </a>
 
-You can also watch the video of the prototype operation:
+### Prototype video 
 
 https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/2c44bfc5-9d1c-4c5a-852e-b9d35a1e5e7e
 
