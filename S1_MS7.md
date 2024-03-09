@@ -40,8 +40,11 @@ UniSchedule isn't just another scheduling app; it's a student-centric tool desig
 
 * **Enhancing Student Productivity**: By minimizing the time and effort needed for scheduling, UniSchedule frees up more time for studying, relaxation, and socializing, thereby enhancing your overall university experience.
 
+## Revenue Model
 
+We could define the first fraction of our proposed revenue model as in-app advertising that follows a “freemium” methodology. What we mean by this is that we intend to have banner ads—not necessarily related to our operation—in some specific views. However, if any user wants to remove them completely, they can pay a one-time fee to access an ad-free version of the platform—hence the “freemium” part. We opt for banner ads specifically because they are not as invasive as others and don’t quite affect the app’s normal course of use.
 
+The other revenue model we thought of implementing was that of data monetization. Since we collect data on students’ schedules and possible whereabouts with friends and colleagues, we could provide this information to entities s that believe could make good use of knowing when, where, and with what purpose could students be meeting in order to offer specific services or plan strategies to improve their own business or create a new one. By “taking advantage” of this need we could further monetize our idea.
 
 # UI/UX Design
 
