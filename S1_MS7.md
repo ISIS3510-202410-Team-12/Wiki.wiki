@@ -229,4 +229,4 @@ Displays a list of groups, which are either created by the user or ones they are
 <img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/397af381-1228-4eb9-a850-ea46b096823f" width="40%">
 
 
-### Rationale
+
