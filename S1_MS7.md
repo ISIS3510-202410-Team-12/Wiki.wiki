@@ -73,7 +73,10 @@ The Poppins font, showcased in the linked image, is chosen for its readability a
 
 [Poppins - Google Fonts](https://fonts.google.com/specimen/Poppins)
 
-### Rationale
+### Rationale for Fonts
+
+In crafting the visual identity of UniSchedule, font selection played a pivotal role in conveying the app's essence and enhancing user experience. The chosen typeface, Poppins, embodies the perfect balance of modernity and readability, contributing to a seamless interaction between users and the interface. With its geometric sans-serif design, Poppins exudes a contemporary vibe while maintaining a timeless appeal, aligning perfectly with the forward-thinking nature of the app. Moreover, its extensive range of weights and styles empowers designers to establish clear visual hierarchies, ensuring effortless navigation and content consumption for users across various devices and screen sizes. UniSchedule's adoption of Poppins isn't merely a design choice but a strategic decision to elevate legibility, aesthetics, and overall usability, ultimately enhancing the app's value proposition and user satisfaction.
+
 
 ## Icons
 
@@ -83,11 +86,9 @@ Font Awesome Icons are utilized within the application for their comprehensive c
 
 [Font Awesome](https://fontawesome.com/icons)
 
-### Rationale for Fonts
+### Rationale for Icons
 
-The font selected for UniSchedule was chosen based on criteria such as readability, modern aesthetics, and versatility. Here's the rationale behind:
-
-**Poppins:** Poppins was chosen for its clean and modern aesthetic, making it suitable for both headings and body text across the application. Its geometric sans-serif design ensures readability across different screen sizes and resolutions, while its variety of weights and styles provide flexibility and visual hierarchy.
+In the design ecosystem of UniSchedule, the incorporation of Font Awesome Icons serves as a cornerstone for enhancing user interaction and interface intuitiveness. These icons offer a rich and diverse collection that aligns seamlessly with the app's aesthetic and functional requirements. By leveraging scalable vector formats, Font Awesome Icons ensure exceptional clarity and crispness, regardless of the device or screen resolution, thus optimizing the user experience across various platforms. Moreover, the extensive library of icons caters to a wide array of functionalities within the app, ranging from navigation elements to action prompts, facilitating swift comprehension and interaction for users. The strategic integration of Font Awesome Icons underscores UniSchedule's commitment to delivering a visually cohesive and user-friendly interface, ultimately contributing to enhanced usability, engagement, and overall satisfaction among its users.
 
 ## Images and Illustrations
 
@@ -107,7 +108,7 @@ The Roundicons collection, specifically the 'People | Circle flat' pack shown in
 
 [People | Circle flat](https://www.flaticon.es/packs/people-5?word=people)
 
-### Rationale
+### Rationale for Images and Illustrations
 
 ## Navigational Patterns
 
