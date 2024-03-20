@@ -75,6 +75,10 @@ This question serves a dual purpose (Type 2 and 4).
 
 # Analytics pipeline (AP)
 ## Design of the analytic pipeline
+
+![Analytics Pipeline - Final](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/64d172a1-76c8-4ce7-85b3-6948ccfea569)
+
+
 ## Description of the analytic pipeline
 
 **1. Data source:**
