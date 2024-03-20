@@ -77,7 +77,28 @@ This question serves a dual purpose (Type 2 and 4).
 ## Design of the analytic pipeline
 ## Description of the analytic pipeline
 
-**1. Data source: 
+**1. Data source:**
+The main data will be coming from:  
+Analytics data (user behavior data) as we want to know is the user preferences. 
+Transactional data, data from sales or what adds produce the most value for the app. 
+3rd party data (data your company doesn’t collect directly but uses) this is mainly to compare our app with other apps so we can improve the app.  
+
+
+**2. Data Ingestion:**
+
+We will implement mechanisms to capture data efficiently and securely. This could include integrations with the application’s database, as well as capturing events through API’s (such as course offerings) or event registration services. 
+
+**3. Data processing:**
+To process data we need to think in a  ELT we have the data source, then the Extract (clean data) focus on the database (schema creation, Mapping, Automatization) into the data warehouse and then to the transformation. 
+
+**4. Data storage:**
+The processed data will be stored in a suitable database for efficient access and query. This could be a relational database like PostgreSQL or a NoSQL database like cloud Firestone, depending on our data structure and query needs that we haven’t defined yet. 
+
+**5. Data Consumption:**
+analytics across the business for all users through purpose-built analytics tools that support analysis methodologies such as SQL, batch analytics, reporting dashboards. In this case we are going to use an analytics batch.
+
+**6. Data Governance and security:**
+We will implement measures to ensure data security and privacy. This could include user authentication, encryption of data at rest and in transit, and compliance with data protection regulations such as GDPR (EU General Data protection Regulation) or other local regulations. 
 
 # Architectural design (AD)
 # Rationale for the architectural design choices 
