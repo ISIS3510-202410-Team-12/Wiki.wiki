@@ -113,3 +113,23 @@ We will implement measures to ensure data security and privacy. This could inclu
 # Architectural design (AD)
 # Rationale for the architectural design choices 
 # List of implemented features (IF)
+
+# Sprint 2 Contributions
+
+## Laura Daniela Arias Flórez
+
+## Lucciano Eduardo Franco Marquez
+
+## Juan Diego Castellanos Bonilla
+
+## Juan Sebastian Urrea Lopez
+
+* Design mock-ups in Figma for features related to groups.
+* Enhance rationale explanation behind design system decisions.
+* Configure GitHub Projects' column status, labels, priorities, task sizes, etc.
+* Added branch protection rules and GitFlow templates and actions to all repositories.
+* Develop the AvailableSpaces service in the Backend (Express.js + Collision Algorithm + Docker Deployment).
+
+## Juan Esteban Cuellar Argotty
+
+## David Santiago Ortiz Almanza
