@@ -10,7 +10,10 @@ _Author: Juan Esteban Cuellar Argotty_
 What is the mean User Satisfaction Score regarding the ease of use and the availability of spaces provided by the app's space booking feature?
 
 **Justification:**
+This question aims to directly enhance the user experience by identifying any difficulties users may encounter while navigating the app, particularly when booking spaces for meetings. Understanding these challenges allows for immediate improvements in the app's interface and functionality, ensuring a smoother booking process. The feedback can be used to refine the app's design, making daily interactions more intuitive and satisfying for users.
 
+**Note:**
+Within the Sprint 1 feedback we were asked to revise the structure of the first and last Type 2 BQs to present only a single question instead of two. Hence, here we have picked the first part of that question to implement.
 
 ### BQ 2.3
 
@@ -73,13 +76,16 @@ This question serves a dual purpose (Type 2 and 4).
 1. Firstly, it aims to improve the user experience by understanding users' preferences regarding meeting times and locations. By identifying the most convenient and popular times and places for meetings, the app can offer tailored recommendations and optimize its scheduling features to better meet users' needs, ultimately enhancing user satisfaction and engagement. 
 2. Secondly, this question explores the potential for monetization by leveraging the collected data on users' meeting preferences. By analyzing this data, the app can provide valuable insights to Los Andes University, such as peak times for space utilization and preferred meeting locations. This information can be utilized by the university to optimize resource allocation, improve campus facilities, and enhance the overall campus experience for students. Through partnerships with the university, the app can monetize this data by offering valuable analytics services or by facilitating targeted advertising opportunities to relevant stakeholders within the university community.
 
-# Analytics pipeline (AP)
-## Design of the analytic pipeline
-
+# Analytics Pipeline (AP)
+## Design of the Analytic Pipeline
+_Essential Diagram_
 ![Analytics Pipeline - Final](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/64d172a1-76c8-4ce7-85b3-6948ccfea569)
 
+_Detailed Diagram - Specific components_
+![Specified Analytics Pipeline](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/72948114/f8a65ffe-b76f-4e56-837b-b01c72c83e30)
 
-## Description of the analytic pipeline
+
+## Description of the Analytic Pipeline
 
 **1. Data source:**
 The main data will be coming from:  
