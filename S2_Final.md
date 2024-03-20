@@ -77,6 +77,7 @@ This question serves a dual purpose (Type 2 and 4).
 ## Design of the analytic pipeline
 ## Description of the analytic pipeline
 
+** 1. Data source: 
 
 # Architectural design (AD)
 # Rationale for the architectural design choices 
