@@ -114,7 +114,13 @@ We will implement measures to ensure data security and privacy. This could inclu
 
 ## Context Diagram
 
+![UniSchedule - Context](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/5aaaee44-ba85-4d98-adab-ee7d5f278cd7)
+
+
 ## Backend Components Diagram
+
+![UniSchedule - Components](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/03d6879f-bdd0-414f-9fd0-6c9b9bbd9e02)
+
 
 ## Domain-Driven Design Diagram
 
