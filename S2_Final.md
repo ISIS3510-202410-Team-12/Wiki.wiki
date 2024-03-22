@@ -112,54 +112,9 @@ We will implement measures to ensure data security and privacy. This could inclu
 
 # Architectural design (AD)
 
-## Deployment Diagram
+## Context Diagram
 
-![UniSchedule - Despliegue](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/da126104-26b5-4345-b3ac-7e1eb82a5e3e)
-
-The diagram depicted represents a deployment diagram for UniSchedule, crafted to exhibit the distribution and communication of software artifacts across the physical infrastructure. In this case, the diagram demonstrates a distributed system utilizing cloud services, specifically the Google Cloud Platform (GCP), to host application servers and database systems. This arrangement not only defines the environment in which the UniSchedule application will operate but also reflects a series of deliberate design decisions and architectural patterns selected to optimize performance, scalability, availability, security, and maintainability of the application.
-
-### Description of the diagram
-
-* **Device Layer:**
-
-   * The application is intended to run on an Android device, which indicates a decision to use the Android platform's features and the Android SDK for development.
-   * A separate cache memory is used to improve performance by storing frequently accessed data locally also for eventual connectivity.
-
-* **Application Layer:**
-
-   * The UniSchedule application is the front-end that users interact with
-
-* **Server and Backend Systems:**
-
-   * The architecture includes application servers hosted on Google Cloud Platform (GCP), indicating a choice for cloud services for scalability and reliability.
-
-   * Cloud Load Balancing is in place, it's an strategy to manage traffic effectively and ensure availability.
-
-   * The Backend is separated from the Application Server, following a microservices architecture pattern for modularity and maintainability.
-
-* **External APIs:**
-
-   * Integration with various external APIs like Auth0 for authentication, Calendar APIs, Location APIs, and a university-specific Courses API implies an extensible and modular system that can interface with various services to provide comprehensive functionality.
-
-* **Database Systems:**
-
-   * Multiple databases for users, locations, groups, events, telemetry, and chat highlight a decision to segregate data logically for better management, security, and performance.
-
-   * The presence of separate application servers for different database systems on GCP shows a distributed system approach which enhance scalability and fault tolerance.
-
-* **Services:**
-
-   * Services such as Data Preparation, Data Target Storage, and Analytics & BI (Business Intelligence) suggest the use of data warehousing and data analytics patterns to process, store, and analyze data, which can provide insights and support data-driven decisions.
-
-
-### Architectural Tactics
-
-* **Performance**: Use of caching and load balancing.
-* **Scalability**: Cloud hosting and distributed database systems.
-* **Availability**: Load balancing and cloud infrastructure.
-* **Security**: Auth0 for authentication.
-* **Modifiability**: Microservices architecture with separate backend systems.
-* **Interoperability**: Use of external APIs for extended functionality.
+## Backend Components Diagram
 
 ## Domain-Driven Design Diagram
 
@@ -196,7 +151,7 @@ This diagram focuses on modeling software to match a complex domain or business.
 Each layer has its distinct role, ensuring a separation of concerns that facilitates a maintainable, scalable, and adaptable system. This layered architecture promotes a clean separation between the software's business logic and its technical aspects, allowing for flexibility and ease of development and maintenance.
 
 
-## Diagram 3
+## Class Diagram
 
 ![negociosegunurri drawio](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/f4bd2751-5c80-45bc-9435-7d39b5ec4e26)
 
@@ -253,9 +208,60 @@ Each provider is connected to multiple widgets, ensuring a dynamic and reactive 
 This architecture ensures that the UniSchedule app remains adaptable, with each component focused on a specific responsibility, leading to cleaner code, easier debugging, and enhanced user experience.
 
 
+
+## Deployment Diagram
+
+![UniSchedule - Despliegue](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/da126104-26b5-4345-b3ac-7e1eb82a5e3e)
+
+The diagram depicted represents a deployment diagram for UniSchedule, crafted to exhibit the distribution and communication of software artifacts across the physical infrastructure. In this case, the diagram demonstrates a distributed system utilizing cloud services, specifically the Google Cloud Platform (GCP), to host application servers and database systems. This arrangement not only defines the environment in which the UniSchedule application will operate but also reflects a series of deliberate design decisions and architectural patterns selected to optimize performance, scalability, availability, security, and maintainability of the application.
+
+### Description of the diagram
+
+* **Device Layer:**
+
+   * The application is intended to run on an Android device, which indicates a decision to use the Android platform's features and the Android SDK for development.
+   * A separate cache memory is used to improve performance by storing frequently accessed data locally also for eventual connectivity.
+
+* **Application Layer:**
+
+   * The UniSchedule application is the front-end that users interact with
+
+* **Server and Backend Systems:**
+
+   * The architecture includes application servers hosted on Google Cloud Platform (GCP), indicating a choice for cloud services for scalability and reliability.
+
+   * Cloud Load Balancing is in place, it's an strategy to manage traffic effectively and ensure availability.
+
+   * The Backend is separated from the Application Server, following a microservices architecture pattern for modularity and maintainability.
+
+* **External APIs:**
+
+   * Integration with various external APIs like Auth0 for authentication, Calendar APIs, Location APIs, and a university-specific Courses API implies an extensible and modular system that can interface with various services to provide comprehensive functionality.
+
+* **Database Systems:**
+
+   * Multiple databases for users, locations, groups, events, telemetry, and chat highlight a decision to segregate data logically for better management, security, and performance.
+
+   * The presence of separate application servers for different database systems on GCP shows a distributed system approach which enhance scalability and fault tolerance.
+
+* **Services:**
+
+   * Services such as Data Preparation, Data Target Storage, and Analytics & BI (Business Intelligence) suggest the use of data warehousing and data analytics patterns to process, store, and analyze data, which can provide insights and support data-driven decisions.
+
+
+### Architectural Tactics
+
+* **Performance**: Use of caching and load balancing.
+* **Scalability**: Cloud hosting and distributed database systems.
+* **Availability**: Load balancing and cloud infrastructure.
+* **Security**: Auth0 for authentication.
+* **Modifiability**: Microservices architecture with separate backend systems.
+* **Interoperability**: Use of external APIs for extended functionality.
+
+
 # Implemented architectural and design patterns in mobile applications
 
-## Network Service Singleton
+## Network Service Singleton - Flutter
 
 _Author: Juan Sebastian Urrea Lopez_
 
@@ -267,9 +273,9 @@ _Author: Juan Sebastian Urrea Lopez_
 
 # Sprint 2 Contributions
 
-## Laura Daniela Arias Flórez
+Our teammate _Lucciano Franco_ decided to withdraw from the course on Thursday 21 of March at night.
 
-## Lucciano Eduardo Franco Marquez
+## Laura Daniela Arias Flórez
 
 ## Juan Diego Castellanos Bonilla
 
