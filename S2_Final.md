@@ -255,6 +255,8 @@ This architecture ensures that the UniSchedule app remains adaptable, with each 
 
 # List of implemented features (IF)
 
+# GitHub Project Management Tools
+
 # Sprint 2 Contributions
 
 ## Laura Daniela Arias Flórez
