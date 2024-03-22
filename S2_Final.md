@@ -275,6 +275,9 @@ _Author: Juan Sebastian Urrea Lopez_
 
 # Ethics Video
 
+
+[Ethics Video Sprint 2](https://youtu.be/LF7fIXLJ-M4)
+
 # GitHub Project Management Tools
 
 # Sprint 2 Contributions
