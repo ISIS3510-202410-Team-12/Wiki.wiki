@@ -253,6 +253,12 @@ Each provider is connected to multiple widgets, ensuring a dynamic and reactive 
 This architecture ensures that the UniSchedule app remains adaptable, with each component focused on a specific responsibility, leading to cleaner code, easier debugging, and enhanced user experience.
 
 
+# Implemented architectural and design patterns in mobile applications
+
+## Network Service Singleton
+
+_Author: Juan Sebastian Urrea Lopez_
+
 # List of implemented features (IF)
 
 # Ethics Video
