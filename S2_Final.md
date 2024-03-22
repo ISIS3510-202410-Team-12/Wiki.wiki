@@ -161,8 +161,96 @@ The diagram depicted represents a deployment diagram for UniSchedule, crafted to
 * **Modifiability**: Microservices architecture with separate backend systems.
 * **Interoperability**: Use of external APIs for extended functionality.
 
+## Domain-Driven Design Diagram
+
+![dominiosegunsnow drawio (2)](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/ac2dcd58-64f7-41b7-a9c1-e2833417ae0f)
 
 
+
+This diagram focuses on modeling software to match a complex domain or business. The structure of the software is aligned with the domain it aims to serve, emphasizing a deep connection between the software's design and its underlying business model. The approach is typically divided into four main layers, each with a specific responsibility and role within the software architecture. These layers ensure that the domain logic remains isolated from other concerns such as the user interface, external integrations, and data persistence.
+
+### 1. Presentation Layer
+
+- **Purpose**: The Presentation Layer is responsible for interacting with the user. It captures user inputs and displays information back to the user.
+- **Components**: This layer includes components like pages, widgets, and the mechanisms for the communication between them. It's where the user interface (UI) resides.
+- **Responsibilities**: Its main responsibilities include input validation, user session management, and UI logic, ensuring a seamless user experience that accurately represents the underlying domain models.
+
+### 2. Application Layer
+
+- **Purpose**: The Application Layer serves as a conduit between the Presentation Layer and the Domain Layer. It orchestrates the flow of data to and from the domain, and directs the application's tasks based on user inputs.
+- **Components**: This layer consists of application services, which encapsulate the business use cases of the application. It might also include event handlers and application-level validation.
+- **Responsibilities**: It handles the application's workflow, enforces application-wide rules, and coordinates domain objects to perform specific tasks. This layer does not contain business logic itself but controls the application logic.
+
+### 3. Domain Layer
+
+- **Purpose**: The Domain Layer is the heart of the DDD approach, where the core business logic and domain knowledge are encapsulated.
+- **Components**: This layer comprises domain entities, value objects, domain events, aggregates, and domain services. These elements model the business concepts, rules, and logic.
+- **Responsibilities**: The Domain Layer is tasked with representing concepts of the business, information about the business situation, and business rules. State that reflects the business situation is controlled and used here, even though the technical details of storing it are delegated to the Infrastructure Layer.
+
+### 4. Infrastructure Layer
+
+- **Purpose**: The Infrastructure Layer supports the other layers by providing technical capabilities such as persistence mechanisms, implementations of the repository interfaces defined in the Domain Layer, and other utilities such as message sending or receiving.
+- **Components**: This layer includes repositories, data access objects (DAOs), and other services that are required to connect the application to its external dependencies like databases, file systems, and third-party services.
+- **Responsibilities**: Its primary responsibility is to communicate with external resources and perform data storage and retrieval operations. It translates domain models to and from the data models used by databases, ensuring that the domain model remains persistent agnostic.
+
+Each layer has its distinct role, ensuring a separation of concerns that facilitates a maintainable, scalable, and adaptable system. This layered architecture promotes a clean separation between the software's business logic and its technical aspects, allowing for flexibility and ease of development and maintenance.
+
+
+## Diagram 3
+
+![negociosegunurri drawio](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/f4bd2751-5c80-45bc-9435-7d39b5ec4e26)
+
+The diagram leverages a combination of design patterns to create a robust, scalable, and maintainable architecture. Below is a detailed explanation of the architecture, focusing on the Singleton, Facade, and Observer patterns adapted with Riverpod for state management.
+
+### Singleton Pattern: ScheduleManagementFacade
+
+- **Purpose**: The Singleton pattern is utilized in the `ScheduleManagementFacade` class to ensure there is only a single instance of this class throughout the application's lifecycle. This approach is critical for centralizing and managing access to various scheduling-related services and functionalities.
+
+- **Implementation**: `ScheduleManagementFacade` is designed as a Singleton to provide a unified access point to the application's core functionalities, such as event scheduling, task management, and notifications. By maintaining a single instance, the application ensures consistent and synchronized operations across different parts of the system.
+
+### Observer Pattern Adapted with Riverpod (Providers)
+
+- **Purpose**: Adapting the Observer pattern with Riverpod allows the application to efficiently manage state and facilitate communication between the UI components (widgets) and the application's state. Providers in Riverpod act as observable subjects, notifying subscribed widgets of state changes, which leads to reactive UI updates.
+
+- **Implementation**:
+  - **ScheduleProvider**: Manages the state related to users' schedules and calendar events. Widgets subscribing to this provider will re-render to reflect updates in the schedule.
+  - **TaskProvider**: Handles the tasks' state, including adding, removing, and listing tasks. Widgets connected to this provider update as the task list changes.
+  - **NotificationProvider**: Manages notification state, enabling widgets to display the latest notifications as they are added or removed.
+  - **ProductivityProvider**: Analyzes and provides insights on productivity patterns. Widgets listening to this provider present productivity analytics and recommendations.
+  - **SocialFeaturesProvider**: Facilitates social interactions within the app, like viewing friends' schedules and planning group events. Widgets utilizing this provider update based on social features' state changes.
+
+### Facade Pattern: ScheduleManagementFacade
+
+- **Purpose**: The Facade pattern is employed through the `ScheduleManagementFacade` to offer a simplified and cohesive interface to complex subsystems within the application, such as scheduling events, managing tasks, and handling notifications. This pattern enhances usability and maintainability by encapsulating the complexities of interactions with various subsystems.
+
+- **Implementation**: The `ScheduleManagementFacade` provides high-level methods that internally use the Riverpod providers to perform operations. This setup simplifies the interaction with the application's functionalities for the client components, ensuring that complex sequences of actions can be executed with simple method calls.
+
+### Detailed Widget-Provider Connections
+
+Each provider is connected to multiple widgets, ensuring a dynamic and reactive user interface:
+
+- **ScheduleProvider**:
+  - Connected to `ScheduleWidget` for displaying user schedules.
+  - Connected to `EventDetailsWidget` for showing and editing specific event details.
+
+- **TaskProvider**:
+  - Connected to `TaskListWidget` for listing user tasks.
+  - Connected to `TaskDetailWidget` for viewing and managing details of individual tasks.
+
+- **NotificationProvider**:
+  - Connected to `NotificationWidget` for showing current notifications.
+  - Connected to `NotificationSettingsWidget` for adjusting notification preferences.
+
+- **ProductivityProvider**:
+  - Connected to `ProductivityWidget` for displaying productivity insights.
+  - Connected to `GoalSettingWidget` for setting and tracking productivity goals.
+
+- **SocialFeaturesProvider**:
+  - Connected to `SocialWidget` for managing and viewing social interactions.
+  - Connected to `FriendListWidget` for listing friends and their schedules.
+  - Connected to `EventPlanningWidget` for coordinating group events.
+
+This architecture ensures that the UniSchedule app remains adaptable, with each component focused on a specific responsibility, leading to cleaner code, easier debugging, and enhanced user experience.
 
 
 # List of implemented features (IF)
