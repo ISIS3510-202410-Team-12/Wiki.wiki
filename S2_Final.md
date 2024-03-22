@@ -54,18 +54,6 @@ This question is classified as Type 4 because it focuses on understanding user e
 
 ### Type 5
 
-#### BQ 5.1
-
-_Author: Juan Diego Castellanos Bonilla_
-
-**Question:**
-Among the features introduced in the latest version of UniSchedule, which have become the most popular with our users, and how are these features correlating with the frequency and severity of app crashes or bugs?
-
-**Justification:**
-1. This question relates to app telemetry by addressing crashes or bugs, which are key aspects of app performance and stability monitoring. Identifying features that cause the majority of crashes is crucial for maintaining the technical quality of the app.
-
-2. The question also aligns with Type 2 as it considers the popularity of the new features among users and seeks to understand how technical issues related to these features might be impacting the user experience.
-
 #### BQ 5.2
 
 _Author: Juan Sebastian Urrea Lopez_
