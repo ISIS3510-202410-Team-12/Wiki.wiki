@@ -281,18 +281,55 @@ _Author: Juan Sebastian Urrea Lopez_
 
 Our teammate _Lucciano Franco_ decided to withdraw from the course on Thursday 21 of March at night.
 
-## Laura Daniela Arias Flórez
+- ## Laura Daniela Arias Flórez
+  - Design and Creation of UI
+    - Add Friend
+    - Add Friend Confirmation
+    - Add Friend Finished
+  - Proposed Solution
+  - Implementation of Business Question 3.4
+  - Design of Analytics Pipeline
+  - GUI Implementation: Home Kotlin
+  - Feature Implementation: Biometrical Authentication + Meeting Place Recommendation + User Feedback (Kotlin)
+- ## Juan Diego Castellanos Bonilla
+  - Design and Creation of UI
+    - Friend Chat
+    - Group Chat
+  - Revenue Model
+  - Implementation of Business Question 2.3
+  - Design of Analytics Pipeline
+  - GUI Implementation: Calendar Kotlin
+  - Feature Implementation: Event Notification (Kotlin) + Meeting Place Recommendation + User Feedback (Kotlin)
+- ## Juan Sebastián Urrea López
+  - Design and Creation of UI
+    - Home-Group
+    - Calendar Group
+  - Configuration of Gitflow
+  - Implementation of Business Question 5.2
+  - Architectural Design: Context Diagram and Backend Components
+  - GUI Implementation: Add Event Flutter
+  - Feature Implementation: Meeting Place Recommendation + User Feedback (Flutter)
+- ## Juan Esteban Cuellar Argotty
+  - Definition of UI/UX: Color Palette, Fonts, Icons and Images
+  - Design and Creation of UI
+    - Calendar
+    - Hamburger Menu
+    - Profile
+    - Friends
+  - Implementation of Business Question 2.1
+  - Architectural Design: Domain Driven and Class Diagram
+  - GUI Implementation: Calendar Flutter
+  - Feature Implementation: Biometrical Authentication + Event Notification + User Feedback (Flutter)
+- ## David Santiago Ortiz Almanza
+  - Definition of Value Proposition
+  - Design and Creation of UI
+    - Loading Screen Animation
+    - Home
+    - Notifications
+    - Add/Edit Class
+    - Groups
+  - Implementation of Business Question 4.1
+  - Architectural Design: Deployment Diagram
+  - GUI Implementation: Home Flutter
+  - Feature Implementation: Biometrical Authentication + Event Notification + User Feedback (Flutter)
 
-## Juan Diego Castellanos Bonilla
-
-## Juan Sebastian Urrea Lopez
-
-* Design mock-ups in Figma for features related to groups.
-* Enhance rationale explanation behind design system decisions.
-* Configure GitHub Projects' column status, labels, priorities, task sizes, etc.
-* Added branch protection rules and GitFlow templates and actions to all repositories.
-* Develop the AvailableSpaces service in the Backend (Express.js + Collision Algorithm + Docker Deployment).
-
-## Juan Esteban Cuellar Argotty
-
-## David Santiago Ortiz Almanza
