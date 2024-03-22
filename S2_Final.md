@@ -19,7 +19,7 @@ Within the Sprint 1 feedback we were asked to revise the structure of the first 
 
 #### BQ 2.3
 
-_Author: Laura Daniela Arias Flórez_
+_Author: Juan Diego Castellanos Bonilla_
 
 **Question:**
 How does the integration of social features within UniSchedule, like schedule sharing and group event planning, influence user retention and daily active usage?
@@ -31,7 +31,7 @@ This question is aimed at understanding how social features within the app enhan
 
 #### BQ 3.4
 
-_Author: David Santiago Ortiz Almanza_
+_Author: Laura Daniela Arias Flórez_
 
 **Question:**
 Which schedule customization features in UniSchedule are underutilized or not utilized by the users in the last semester?
