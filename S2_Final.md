@@ -427,13 +427,6 @@ The diagram depicted represents a deployment diagram for UniSchedule, crafted to
 * **Modifiability**: Microservices architecture with separate backend systems.
 * **Interoperability**: Use of external APIs for extended functionality.
 
-
-# Implemented architectural and design patterns in mobile applications
-
-## Network Service Singleton - Flutter
-
-_Author: Juan Sebastian Urrea Lopez_
-
 # List of implemented features (IF)
 
 > You can find the implementation of the App with [Kotlin](https://github.com/ISIS3510-202410-Team-13/Kotlin) and [Flutter](https://github.com/ISIS3510-202410-Team-13/Flutter) in their respective repositories. 
