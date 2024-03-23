@@ -46,9 +46,8 @@ This question is categorized under Type 3 because it directly focuses on assessi
 
 **[Analytics Pipeline Implementation:](https://lookerstudio.google.com/reporting/d9c878b6-38cf-4186-ac6f-20c4ac3192ce/page/57wtD)**
 
-> Keep in mind that we designed some Dashboards in Spanish on purpose because some of our potential Stakeholders might not speak English
 
-<img width="1202" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/99855a48-bb79-47f1-bc6f-3dac11edcfbb">
+[bq4.1.pdf](https://github.com/ISIS3510-202410-Team-13/Wiki/files/14730265/bq4.1.pdf)
 
 
 ## BQ 4.1 (Type 4)
