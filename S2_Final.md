@@ -294,14 +294,13 @@ _Author: Juan Sebastian Urrea Lopez_
 |   5   |      Functionality that allows users authentication.      |          Biometrical Authentication          |
 |   6   |         Functionality that uses external services.        |         Meeting place recommendation         |
 
+> You might find text in Spanish in the following demos. Worry not! We fixed it in [Kotlin](https://github.com/ISIS3510-202410-Team-13/Kotlin/pull/13) and [Flutter](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/40) for the App release.
 
 ## Functionality 1: Biometrical Authentication
 
 This functionality utilizes at least one sensor in the phone, such as fingerprint or facial recognition technology, to authenticate users. Biometric authentication offers a secure and convenient way for users to access the application without the need for traditional password-based authentication.
 
 **Related:** [Flutter#22](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/22)
-
-> You might find text in Spanish in the following demos. Worry not! We fixed it in [Kotlin](https://github.com/ISIS3510-202410-Team-13/Kotlin/pull/13) and [Flutter](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/40) for the App release.
 
 https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/1682bc3b-ebc0-437f-9034-4a16484f0ee6
 
@@ -334,6 +333,8 @@ https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/7e9d607a-3311-47
 
 
 # Table of Implemented Views
+
+> You might find text in Spanish in the following demos. Worry not! We fixed it in [Kotlin](https://github.com/ISIS3510-202410-Team-13/Kotlin/pull/13) and [Flutter](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/40) for the App release.
 
 | Auth | Home | Calendar | Add-Event |
 |:------:|:------:|:------:|:------:|
