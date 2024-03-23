@@ -100,13 +100,12 @@ _Detailed Diagram - Specific components_
 
 **1. Data source:**
 The main data will be coming from:  
-Analytics data (user behavior data) as we want to know is the user preferences. 
-Transactional data, data from sales or what adds produce the most value for the app. 
-3rd party data (data your company doesn’t collect directly but uses) this is mainly to compare our app with other apps so we can improve the app.  
+- Analytics data (user behavior data) as we want to know is the user preferences. 
+- Transactional data, data from sales or what adds produce the most value for the app. 
+- 3rd party data (data your company doesn’t collect directly but uses) this is mainly to compare our app with other apps so we can improve the app.  
 
 
 **2. Data Ingestion:**
-
 We will implement mechanisms to capture data efficiently and securely. This could include integrations with the application’s database, as well as capturing events through API’s (such as course offerings) or event registration services. 
 
 **3. Data processing:**
