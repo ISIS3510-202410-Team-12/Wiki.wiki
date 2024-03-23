@@ -1,6 +1,6 @@
 # Business Questions (BQs)
 
-For each BQ, we developed a Dashboard with LookerStudio. These reports contain relevant visualizations that allow StakeHolders to answer the BQ of their interest. Details regarding the implementation of the analytics engine, as well as relevant links to access these reports, are available at the [Analytics Pipeline](https://github.com/ISIS3510-202410-Team-13/Analytics) repo.
+For each BQ, we developed a Dashboard with LookerStudio. These reports contain relevant visualizations that allow StakeHolders to answer the BQ of their interest. Details regarding the implementation of the analytics engine, as well as relevant links to access these reports, are available at the [Analytics Pipeline](https://github.com/ISIS3510-202410-Team-13/Analytics) repository.
 
 ## BQ 2.1 (Type 2)
 
