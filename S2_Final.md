@@ -381,12 +381,6 @@ Reviews are integral to our code review process, enabling team members to provid
 
 https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/c148debc-47fb-4405-8adb-84c134af7c0e
 
-
-
-## Milestones:
-
-We utilize milestones to mark significant points of progress within each sprint for every repository. Each milestone corresponds to a specific sprint duration, enabling us to effectively track and manage our progress towards achieving sprint goals and deliverables. By aligning milestones with sprint timelines, we ensure clear visibility into the project's advancement and enable team members to monitor their progress against predefined objectives. This milestone-based approach facilitates coordination and collaboration among team members, enhances accountability, and provides a structured framework for sprint planning and execution.
-
 ## Issues:
 
 We created issues from planning sessions about the sprint workload and on-the-fly to register bugs and proposed improvements. We have defined the following general issue labels for classification:
@@ -403,11 +397,14 @@ At the end of each sprint, we archive issues from previous sprints to keep our b
 <img width="1728" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/0d5560db-1efa-49db-bbd5-c666263c414b">
 
 
-<img width="1728" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/7bf4129c-a07c-43b2-a8c8-04f66748b415">
-
 ## Issue Templates:
 
 We have implemented issue templates to standardize the process of creating new issues, whether they are bug reports or feature requests. These templates guide users to provide essential details and follow a consistent format, facilitating clear communication and efficient issue triage. Every repository has 2 default templates: Bug Report and Feature Request. More templates are created based on need.
+
+## Milestones:
+
+We utilize milestones to mark significant points of progress within each sprint for every repository. Each milestone corresponds to a specific sprint duration, enabling us to effectively track and manage our progress towards achieving sprint goals and deliverables. By aligning milestones with sprint timelines, we ensure clear visibility into the project's advancement and enable team members to monitor their progress against predefined objectives. This milestone-based approach facilitates coordination and collaboration among team members, enhances accountability, and provides a structured framework for sprint planning and execution.
+
 
 ## Project Boards:
 
