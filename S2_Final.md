@@ -318,16 +318,16 @@ https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/108ae367-b448-4c
 
 ## Functionality 3: Meeting Place Recommendation
 
-This functionality leverages smart algorithms and external data sources to recommend suitable meeting places based on various factors such as user preferences, availability, location, and amenities. Users receive personalized recommendations that optimize convenience and accessibility for their meetings.
+This functionality utilizes the AvailableSpaces service provided by our backend to recommend suitable meeting places based on user preferences and availability. The AvailableSpaces service retrieves information about available spaces within specified time frames and days of the week at the campus of Universidad de los Andes. By integrating our mobile frontend with this external data source, our application can leverage smart algorithms to generate personalized recommendations that optimize convenience and accessibility for user meetings.
 
-**Related:** [Flutter#34](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/34) - [Flutter#26](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/26)
+
+**Related:** [Flutter#34](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/34) - [Flutter#26](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/26) - [Backend#2](https://github.com/ISIS3510-202410-Team-13/Backend/pull/2)
 
 https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/b256b583-d4bf-4137-b5c1-8fc6e7f828d4
 
-
 ## Functionality 4: User Feedback
 
-This functionality allows users to provide feedback on various aspects of the application, such as usability, features, and overall satisfaction. User feedback is essential for continuous improvement, helping the development team identify areas for enhancement and prioritize future updates to enhance the user experience.
+This functionality allows users to provide feedback on a crucial aspect of the application: the available spaces recommendation system. User feedback is essential for continuous improvement, helping the development team identify areas for enhancement and prioritize future updates to enhance the user experience.
 
 **Related:** [Flutter#36](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/36)
 
