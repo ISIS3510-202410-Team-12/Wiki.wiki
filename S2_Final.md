@@ -283,6 +283,8 @@ _Author: Juan Sebastian Urrea Lopez_
 
 # List of implemented features (IF)
 
+You can find the implementation of the App with [Kotlin](https://github.com/ISIS3510-202410-Team-13/Kotlin) and [Flutter](https://github.com/ISIS3510-202410-Team-13/Flutter) in their respective repositories. 
+
 > We grouped features into more general functionalities that implemented 1 or more features at the same time
 
 | **#** |                 **Type of Functionality**                 |               **Functionality**              |
