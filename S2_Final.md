@@ -352,19 +352,23 @@ In our project, we utilize various GitHub project management tools to streamline
 
 ## GitFlow Branching Strategy:
 
-We adhere to the GitFlow branching strategy, which involves maintaining two main branches: main for final releases and develop for ongoing development. This approach allows us to integrate changes incrementally via pull requests (PRs) and ensures a structured workflow for feature development, bug fixes, and release management.
+We adhere to the GitFlow branching strategy, which involves maintaining two main branches: main for final releases and develop for ongoing development. This approach allows us to integrate changes incrementally via pull requests (PRs) and ensures a structured workflow for feature development, bug fixes, and release management. We also allow hot-fix branches to merge changes directly into main when required.
 
 ## Branch Protection Rules:
 
-We have configured branch protection rules for both the main and develop branches to enforce best practices and prevent direct changes. These rules require that all modifications to these branches must be made through PRs with approved reviews, promoting collaboration and ensuring code quality.
+We have configured branch protection rules for both the main and develop branches to enforce best practices and prevent direct changes. These rules require that all modifications to these branches must be made through PRs with approved reviews, promoting collaboration and ensuring code quality. For the repositories Kotlin and Flutter, we require 1 review from another team member for `develop` and 2 for `main`; for the repositories Wiki, Backend and Analytics, we require 2 reviews from other team members for `develop` and 4 for `main`.
 
 ## Squash and Merge:
 
-Our repositories are configured to use the "squash and merge" option when merging PRs. This feature condenses multiple commits into a single, comprehensive commit, enhancing code readability and maintainability while preserving the project's commit history.
+Our repositories are configured to use the "squash and merge" option when merging PRs. This feature condenses multiple commits into a single, comprehensive commit, enhancing code readability and maintainability while preserving the project's commit history. Every PR merged must follow this convention.
+
+## Milestones
+
+We utilize milestones to mark significant points of progress within each sprint for every repository. Each milestone corresponds to a specific sprint duration, enabling us to effectively track and manage our progress towards achieving sprint goals and deliverables. By aligning milestones with sprint timelines, we ensure clear visibility into the project's advancement and enable team members to monitor their progress against predefined objectives. This milestone-based approach facilitates coordination and collaboration among team members, enhances accountability, and provides a structured framework for sprint planning and execution.
 
 ## Issue Templates:
 
-We have implemented issue templates to standardize the process of creating new issues, whether they are bug reports or feature requests. These templates guide users to provide essential details and follow a consistent format, facilitating clear communication and efficient issue triage.
+We have implemented issue templates to standardize the process of creating new issues, whether they are bug reports or feature requests. These templates guide users to provide essential details and follow a consistent format, facilitating clear communication and efficient issue triage. Every repository has 2 default templates: Bug Report and Feature Request. More templates are created based on need.
 
 ## Project Boards:
 
@@ -372,7 +376,33 @@ Our project boards are structured to reflect the stages of our development proce
 
 ## Automated Workflow Rules:
 
-We have established automated workflow rules to streamline task management and status updates. For example, when a PR is created, the associated issue is automatically moved to the "In Review" column. Similarly, when feedback is requested on a PR, the issue transitions back to the "In Progress" column until the changes are addressed.
+In our project, we have implemented several automated workflow rules to enhance task management efficiency and facilitate seamless status updates. These automated workflows help streamline the progression of tasks through different stages of development, ensuring clear visibility and accountability. Below are the default workflows we have configured:
+
+1. Item Added to Project:
+When a new item, such as an issue or feature request, is added to the project, it is automatically assigned to the appropriate project board and column based on predefined criteria. This ensures that tasks are immediately visible and actionable within the project management system.
+
+2. Item Reopened:
+If an item, such as an issue or pull request, is reopened after being closed, it is automatically reactivated and moved to the relevant column in the project board. This allows for easy tracking of reopened tasks and ensures that they are promptly addressed.
+
+3. Item Closed:
+When an item, such as an issue or pull request, is closed after completion or resolution, it is automatically archived or moved to a designated "Closed" column in the project board. This helps maintain a clean and organized project board by removing completed tasks from the active workflow.
+
+4. Code Changes Requested:
+When feedback or changes are requested on a pull request, the associated issue is automatically transitioned back to the "In Progress" column in the project board. This indicates that additional work is required before the pull request can be merged, facilitating efficient collaboration and follow-up.
+
+5. Code Review Approved:
+Upon approval of a pull request during the code review process, the associated issue is automatically moved to the "In Review" column in the project board. This signifies that the code changes have been reviewed and approved, and the task is ready for final validation and merging.
+
+6. Pull Request Merged:
+When a pull request is successfully merged into the main branch, the associated issue is automatically closed or moved to the "Done" column in the project board. This reflects the completion of the task and ensures that it is properly archived or marked as completed within the project management system.
+
+7. Auto-Archive Items:
+Items that have been closed or completed are automatically archived or moved to a designated "Archived" column in the project board after a specified period of inactivity. This helps declutter the project board and keeps it focused on active tasks and priorities.
+
+8. Auto-Add to Project:
+When a new item, such as an issue or pull request, is created, it is automatically added to the relevant project board and column based on predefined criteria. This ensures that all tasks are consistently tracked and managed within the project management system from inception to completion.
+
+By implementing these automated workflow rules, we optimize our project management process, promote collaboration among team members, and maintain transparency and accountability throughout the development lifecycle.
 
 # Sprint 2 Contributions
 
