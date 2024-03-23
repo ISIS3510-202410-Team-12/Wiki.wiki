@@ -301,6 +301,8 @@ This functionality utilizes at least one sensor in the phone, such as fingerprin
 
 **Related:** [Flutter#22](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/22)
 
+> You might find text in Spanish in the following demos. Worry not! We fixed it in [Kotlin](https://github.com/ISIS3510-202410-Team-13/Kotlin/pull/13) and [Flutter](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/40) for the App release.
+
 https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/1682bc3b-ebc0-437f-9034-4a16484f0ee6
 
 
