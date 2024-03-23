@@ -64,10 +64,7 @@ This question is classified as Type 4 because it focuses on understanding user e
 **[Analytics Pipeline Implementation:](https://lookerstudio.google.com/reporting/fb3c5144-378b-4239-a3df-c5327648dbe9/page/eovtD)**
 
 
-> Keep in mind that we designed some Dashboards in Spanish on purpose because some of our potential Stakeholders might not speak English
-
-
-<img width="1202" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/321d9b98-ab47-4fb9-a557-ba89869be687">
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/abea4da5-9165-4d47-8be5-f2f2d325b505)
 
 
 ## BQ 5.2 (Type 5)
