@@ -283,7 +283,7 @@ _Author: Juan Sebastian Urrea Lopez_
 
 # List of implemented features (IF)
 
-> We developed 4 main functionalities that implemented several features
+> We grouped features into more general functionalities that implemented 1 or more features at the same time
 
 | **#** |                 **Type of Functionality**                 |               **Functionality**              |
 |:-----:|:---------------------------------------------------------:|:--------------------------------------------:|
