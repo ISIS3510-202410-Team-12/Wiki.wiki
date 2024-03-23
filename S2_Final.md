@@ -194,11 +194,101 @@ The Analytics Engine consumes data from the UniSchedule Backend to generate visu
 
 ![UniSchedule - Components](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/03d6879f-bdd0-414f-9fd0-6c9b9bbd9e02)
 
+The Backend Components Diagram illustrates the internal microservices that constitute the backend architecture of UniSchedule. Each microservice is responsible for specific features and interacts with external services and databases to fulfill its functionalities effectively.
+
+### AvailableSpaces Service
+
+- **Purpose**: Fetches data from the external Uniandes Courses API and saves it in the Locations Database to calculate available spaces on campus.
+- **Interactions**:
+  - Reads data from Uniandes Courses API.
+  - Writes data to Locations Database.
+- **Functionality**: Determines available spaces on campus based on course schedules.
+
+### ImportBindings Service
+
+- **Purpose**: Implements an adapter pattern to fetch data from different external services for native calendar apps and email platforms.
+- **Interactions**:
+  - Fetches data from various external services for native calendar apps and email platforms.
+- **Functionality**: Integrates data from external platforms into UniSchedule backend.
+
+### Sharing Service
+
+- **Purpose**: Sends data to messaging apps to enable schedule sharing services.
+- **Interactions**:
+  - Sends data to messaging apps.
+- **Functionality**: Facilitates sharing schedules with other users via messaging apps.
+
+### User Authentication Service
+
+- **Purpose**: Handles user authentication processes.
+- **Interactions**:
+  - Reads and writes data to Users Database.
+- **Functionality**: Manages user authentication and authorization.
+
+### Profile Service
+
+- **Purpose**: Reads and writes data to Users Database to manage user profiles.
+- **Interactions**:
+  - Reads and writes data to Users Database.
+- **Functionality**: Manages user profiles and preferences.
+
+### Friends Service
+
+- **Purpose**: Reads and writes data to Users Database to handle features related to user friendships.
+- **Interactions**:
+  - Reads and writes data to Users Database.
+- **Functionality**: Manages user friendships and connections.
+
+### Groups Service
+
+- **Purpose**: Reads and writes data to Groups Database to handle features related to groups such as creation, adding/removal of members, etc.
+- **Interactions**:
+  - Reads and writes data to Groups Database.
+- **Functionality**: Manages groups and group-related features.
+
+### Events Service
+
+- **Purpose**: Reads and writes data from Events Database and handles features related to event creation.
+- **Interactions**:
+  - Reads and writes data from Events Database.
+  - Invokes ImportBindings and Sharing Services for integration with other platforms.
+- **Functionality**: Manages events and event-related features.
+
+### Crash Reports Service, Bug Reports Service, and Tally Metrics Service
+
+- **Purpose**: Read and write to Telemetry Database to handle features related to improving user experience, bug detection, app monitoring, etc.
+- **Interactions**:
+  - Reads and writes data to Telemetry Database.
+- **Functionality**: Manages telemetry data and analytics for app performance and user experience improvement.
+
+### Chat Service
+
+- **Purpose**: Reads and writes to Chat Database and handles chat-related features between users or in groups.
+- **Interactions**:
+  - Reads and writes data to Chat Database.
+- **Functionality**: Manages chat-related features and interactions.
+
+### Notifications Broadcaster
+
+- **Purpose**: Sends server-based push notifications to users when they receive new messages.
+- **Interactions**:
+  - Utilizes Chat Service to determine new message notifications.
+- **Functionality**: Sends notifications to users for new chat messages.
+
+### Mobile Frontend General Architecture
+
+The mobile frontend architecture of UniSchedule consists of four layers: Presentation, Application, Domain, and Infrastructure. Each layer provides different services and interacts with the backend in a sequential manner to fulfill user requests and provide a seamless user experience.
+
+- **Presentation Layer**: Responsible for interacting with the user interface, capturing user inputs, and displaying information back to the user.
+- **Application Layer**: Serves as a conduit between the Presentation Layer and the Domain Layer, orchestrating data flow and directing application tasks based on user inputs.
+- **Domain Layer**: Represents the core business logic and domain knowledge of UniSchedule, encapsulating business concepts, rules, and logic.
+- **Infrastructure Layer**: Supports the other layers by providing technical capabilities such as persistence mechanisms, communication with external services, and other utilities.
+
+The backend and frontend are mediated by an API gateway to enhance security and scalability, ensuring efficient communication and interaction between the two layers.
 
 ## Domain-Driven Design Diagram
 
 ![dominiosegunsnow drawio (2)](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/ac2dcd58-64f7-41b7-a9c1-e2833417ae0f)
-
 
 
 This diagram focuses on modeling software to match a complex domain or business. The structure of the software is aligned with the domain it aims to serve, emphasizing a deep connection between the software's design and its underlying business model. The approach is typically divided into four main layers, each with a specific responsibility and role within the software architecture. These layers ensure that the domain logic remains isolated from other concerns such as the user interface, external integrations, and data persistence.
