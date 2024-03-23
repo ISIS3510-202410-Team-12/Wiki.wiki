@@ -372,7 +372,48 @@ We have implemented issue templates to standardize the process of creating new i
 
 ## Project Boards:
 
-Our project boards are structured to reflect the stages of our development process, including Backlog, Ready, In Progress, In Review, and Done columns. This Kanban-style board provides a visual representation of tasks, their current status, and upcoming priorities, enabling team members to track progress and allocate resources effectively.
+Our project boards are meticulously configured to optimize task management and progress tracking throughout our development lifecycle. Our project boards serve as a comprehensive tool for visualizing the development pipeline, organizing tasks effectively, and facilitating seamless collaboration among team members. With this structured approach, we ensure transparency, efficiency, and accountability in our project management processes. 
+
+### Board Fields
+
+Within the board, we have distinct fields representing several attributes of each planned task:
+
+#### Status: Represents the current stage of each task within the development process.
+
+- 📋 Backlog: Tasks in this column are meticulously planned and ready for execution.
+- 📌 Ready: This column houses tasks that are prepared and awaiting commencement.
+- 🏗️ In Progress: Tasks actively underway reside here, indicating active development efforts.
+- 👀 In Review: Tasks that have been completed and are undergoing peer review are situated in this column.
+- 🙌 Done: Tasks that have been successfully completed are archived in this column.
+
+#### Priority: Indicates the importance or urgency level of each task.
+
+- 🚨 High: Critical issues that require immediate attention and prompt delivery.
+- 🤯 Medium: Important issues that need to be addressed promptly.
+- ⛱️ Low: Relevant issues that can be postponed without significant impact.
+- 🙌 Nice to have: Issues that are desirable but not crucial for immediate delivery.
+
+#### Size: Reflects the estimated effort or complexity of each task.
+
+- 🐣 Small: Issues that can be resolved within a few hours.
+- 🐥 Medium: Issues that require attention and can typically be resolved within a day.
+- 🐓 Large: Issues that demand more extensive effort and may take longer than a day to resolve.
+
+#### Estimate:
+
+Numerical values between 1 and 10 representing the estimated effort or complexity of each task.
+
+#### Iteration:
+
+Each iteration is aligned with the course syllabus and has defined start and end dates.
+
+#### Start Date:
+
+The designated start date for each task or iteration, ensuring clarity on when work should commence.
+
+#### End Date:
+
+The specified end date for each task or iteration, providing a deadline for completion to guide project scheduling and planning.
 
 ## Automated Workflow Rules:
 
