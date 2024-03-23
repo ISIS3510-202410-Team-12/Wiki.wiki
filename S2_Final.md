@@ -283,9 +283,11 @@ _Author: Juan Sebastian Urrea Lopez_
 
 # List of implemented features (IF)
 
-You can find the implementation of the App with [Kotlin](https://github.com/ISIS3510-202410-Team-13/Kotlin) and [Flutter](https://github.com/ISIS3510-202410-Team-13/Flutter) in their respective repositories. 
+> You can find the implementation of the App with [Kotlin](https://github.com/ISIS3510-202410-Team-13/Kotlin) and [Flutter](https://github.com/ISIS3510-202410-Team-13/Flutter) in their respective repositories. 
 
-> We grouped features into more general functionalities that implemented 1 or more features at the same time
+> We grouped features into more general functionalities that implemented 1 or more features at the same time.
+
+> You might find text in Spanish in the following demos. Worry not! We fixed it in [Kotlin](https://github.com/ISIS3510-202410-Team-13/Kotlin/pull/13) and [Flutter](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/40) for the App release.
 
 | **#** |                 **Type of Functionality**                 |               **Functionality**              |
 |:-----:|:---------------------------------------------------------:|:--------------------------------------------:|
@@ -295,8 +297,6 @@ You can find the implementation of the App with [Kotlin](https://github.com/ISIS
 |   4   |      Functionality that is considered smart features.     |         Meeting place recommendation         |
 |   5   |      Functionality that allows users authentication.      |          Biometrical Authentication          |
 |   6   |         Functionality that uses external services.        |         Meeting place recommendation         |
-
-> You might find text in Spanish in the following demos. Worry not! We fixed it in [Kotlin](https://github.com/ISIS3510-202410-Team-13/Kotlin/pull/13) and [Flutter](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/40) for the App release.
 
 ## Functionality 1: Biometrical Authentication
 
@@ -347,6 +347,32 @@ https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/7e9d607a-3311-47
 [Ethics Video Sprint 2](https://youtu.be/LF7fIXLJ-M4)
 
 # GitHub Project Management Tools
+
+In our project, we utilize various GitHub project management tools to streamline collaboration, track progress, and ensure efficient development practices to deliver high-quality results in a timely manner. These tools are essential for maintaining an organized workflow and facilitating effective communication within our team. Below are the key GitHub project management tools we have implemented:
+
+## GitFlow Branching Strategy:
+
+We adhere to the GitFlow branching strategy, which involves maintaining two main branches: main for final releases and develop for ongoing development. This approach allows us to integrate changes incrementally via pull requests (PRs) and ensures a structured workflow for feature development, bug fixes, and release management.
+
+## Branch Protection Rules:
+
+We have configured branch protection rules for both the main and develop branches to enforce best practices and prevent direct changes. These rules require that all modifications to these branches must be made through PRs with approved reviews, promoting collaboration and ensuring code quality.
+
+## Squash and Merge:
+
+Our repositories are configured to use the "squash and merge" option when merging PRs. This feature condenses multiple commits into a single, comprehensive commit, enhancing code readability and maintainability while preserving the project's commit history.
+
+## Issue Templates:
+
+We have implemented issue templates to standardize the process of creating new issues, whether they are bug reports or feature requests. These templates guide users to provide essential details and follow a consistent format, facilitating clear communication and efficient issue triage.
+
+## Project Boards:
+
+Our project boards are structured to reflect the stages of our development process, including Backlog, Ready, In Progress, In Review, and Done columns. This Kanban-style board provides a visual representation of tasks, their current status, and upcoming priorities, enabling team members to track progress and allocate resources effectively.
+
+## Automated Workflow Rules:
+
+We have established automated workflow rules to streamline task management and status updates. For example, when a PR is created, the associated issue is automatically moved to the "In Review" column. Similarly, when feedback is requested on a PR, the issue transitions back to the "In Progress" column until the changes are addressed.
 
 # Sprint 2 Contributions
 
