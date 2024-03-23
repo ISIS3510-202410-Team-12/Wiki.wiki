@@ -362,6 +362,27 @@ We have configured branch protection rules for both the main and develop branche
 
 Our repositories are configured to use the "squash and merge" option when merging PRs. This feature condenses multiple commits into a single, comprehensive commit, enhancing code readability and maintainability while preserving the project's commit history. Every PR merged must follow this convention.
 
+## Pull Requests
+
+Pull Requests (PRs) are used extensively in our workflow to propose and review changes to the codebase. When a team member completes a task or implements a feature, they create a PR to merge their changes into the main codebase. PRs serve as a mechanism for peer review, allowing other team members to assess the proposed changes, provide feedback, and ensure code quality and consistency. Before merging, PRs must undergo thorough review and approval by at least one other team member. This collaborative process helps maintain code integrity, prevent errors, and foster knowledge sharing among team members. Additionally, PRs are linked to specific issues or tasks, providing traceability and context for the changes being made.
+
+### Conversations
+
+Conversations play a crucial role in our development process, facilitating discussions about implemented features, providing feedback, and ensuring clarity and understanding among team members. We encourage open communication and collaboration through various channels, including WhatsApp, GitHub discussions, and team meetings through Zoom. When features are implemented, team members engage in discussions to share insights, address potential issues, and brainstorm improvements. Feedback is actively solicited and welcomed, fostering a culture of continuous improvement and refinement. To enhance communication, we provide detailed descriptions of changes in pull requests, outlining the rationale behind each modification and highlighting key considerations. Whenever possible, we supplement these descriptions with demos, screenshots, or videos to provide visual context and aid comprehension. By encouraging discussions and providing comprehensive documentation, we ensure that all team members are informed and aligned, leading to more effective collaboration and higher-quality outcomes.
+
+
+https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/3951b25d-2534-4870-9356-be5d26d1d881
+
+
+### Reviews
+
+Reviews are integral to our code review process, enabling team members to provide feedback, approve changes, and ensure code quality. We leverage GitHub's review tools extensively to conduct thorough and constructive code reviews. When reviewing pull requests, team members can comment on specific lines of code, pointing out potential issues, providing clarifications, or suggesting improvements. We encourage reviewers to request changes or seek clarification if something appears off, fostering a collaborative environment where concerns are addressed promptly and comprehensively. Once changes are made, reviewers can approve the pull request, indicating their confidence in the proposed modifications. Additionally, reviewers may suggest alternative approaches or offer guidance to help refine the code further. By actively engaging in reviews and leveraging GitHub's review tools, we uphold high standards of code quality and promote continuous learning and improvement within our team.
+
+
+https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/c148debc-47fb-4405-8adb-84c134af7c0e
+
+
+
 ## Milestones
 
 We utilize milestones to mark significant points of progress within each sprint for every repository. Each milestone corresponds to a specific sprint duration, enabling us to effectively track and manage our progress towards achieving sprint goals and deliverables. By aligning milestones with sprint timelines, we ensure clear visibility into the project's advancement and enable team members to monitor their progress against predefined objectives. This milestone-based approach facilitates coordination and collaboration among team members, enhances accountability, and provides a structured framework for sprint planning and execution.
