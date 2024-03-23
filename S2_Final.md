@@ -370,6 +370,17 @@ We utilize milestones to mark significant points of progress within each sprint 
 
 We have implemented issue templates to standardize the process of creating new issues, whether they are bug reports or feature requests. These templates guide users to provide essential details and follow a consistent format, facilitating clear communication and efficient issue triage. Every repository has 2 default templates: Bug Report and Feature Request. More templates are created based on need.
 
+Additionally, we have defined the following general issue labels for classification:
+
+- `bug`: Something isn't working
+- `documentation`: Improvements or additions to documentation
+- `feature`: Development of new features
+- `GUI`: Graphical User Interface
+- `tech-debt`: Reduce technical debt of the project
+- `complementary-activities`: Non code for organizational, procedural, or administrative tasks
+
+We created issues from planning sessions about the sprint workload and on-the-fly to register bugs and proposed improvements.
+
 ## Project Boards:
 
 Our project boards are meticulously configured to optimize task management and progress tracking throughout our development lifecycle. Our project boards serve as a comprehensive tool for visualizing the development pipeline, organizing tasks effectively, and facilitating seamless collaboration among team members. With this structured approach, we ensure transparency, efficiency, and accountability in our project management processes. 
