@@ -46,10 +46,12 @@ This question is categorized under Type 3 because it directly focuses on assessi
 
 **[Analytics Pipeline Implementation:](https://lookerstudio.google.com/reporting/d9c878b6-38cf-4186-ac6f-20c4ac3192ce/page/57wtD)**
 
+> Keep in mind that we designed some Dashboards in Spanish on purpose because some of our potential Stakeholders might not speak English
+
 <img width="1202" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/99855a48-bb79-47f1-bc6f-3dac11edcfbb">
 
 
-## BQ 4.2 (Type 4)
+## BQ 4.1 (Type 4)
 
 _Developed by: David Ortiz_
 
@@ -60,6 +62,10 @@ What is the average weekly usage time per user within UniSchedule, and which spe
 This question is classified as Type 4 because it focuses on understanding user engagement metrics within the app, such as average usage time and most visited sections, with the aim of leveraging this data for monetization purposes. By identifying the sections of the app where users are most active, the business can optimize advertisement placements to ensure maximum visibility and engagement, thereby enhancing the value proposition for potential advertisers.
 
 **[Analytics Pipeline Implementation:](https://lookerstudio.google.com/reporting/fb3c5144-378b-4239-a3df-c5327648dbe9/page/eovtD)**
+
+
+> Keep in mind that we designed some Dashboards in Spanish on purpose because some of our potential Stakeholders might not speak English
+
 
 <img width="1202" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/321d9b98-ab47-4fb9-a557-ba89869be687">
 
