@@ -283,6 +283,8 @@ _Author: Juan Sebastian Urrea Lopez_
 
 # List of implemented features (IF)
 
+> We developed 4 main functionalities that implemented several features
+
 | **#** |                 **Type of Functionality**                 |               **Functionality**              |
 |:-----:|:---------------------------------------------------------:|:--------------------------------------------:|
 |   1   | Functionality that uses at least one sensor in the phone. |          Biometrical Authentication          |
@@ -293,7 +295,7 @@ _Author: Juan Sebastian Urrea Lopez_
 |   6   |         Functionality that uses external services.        |         Meeting place recommendation         |
 
 
-## Feature 1: Biometrical Authentication
+## Functionality 1: Biometrical Authentication
 
 This functionality utilizes at least one sensor in the phone, such as fingerprint or facial recognition technology, to authenticate users. Biometric authentication offers a secure and convenient way for users to access the application without the need for traditional password-based authentication.
 
@@ -302,7 +304,7 @@ This functionality utilizes at least one sensor in the phone, such as fingerprin
 https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/1682bc3b-ebc0-437f-9034-4a16484f0ee6
 
 
-## Feature 2: Event Notification
+## Functionality 2: Event Notification
 
 This functionality provides users with notifications about upcoming events or important updates within the application. Users receive timely alerts and reminders, ensuring they stay informed about their schedules and any relevant changes or additions.
 
@@ -311,7 +313,7 @@ This functionality provides users with notifications about upcoming events or im
 https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/108ae367-b448-4c01-8d5d-cc52cb8fa1cb
 
 
-## Feature 3: Meeting Place Recommendation
+## Functionality 3: Meeting Place Recommendation
 
 This functionality leverages smart algorithms and external data sources to recommend suitable meeting places based on various factors such as user preferences, availability, location, and amenities. Users receive personalized recommendations that optimize convenience and accessibility for their meetings.
 
@@ -320,7 +322,7 @@ This functionality leverages smart algorithms and external data sources to recom
 https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/b256b583-d4bf-4137-b5c1-8fc6e7f828d4
 
 
-## Feature 4: User Feedback
+## Functionality 4: User Feedback
 
 This functionality allows users to provide feedback on various aspects of the application, such as usability, features, and overall satisfaction. User feedback is essential for continuous improvement, helping the development team identify areas for enhancement and prioritize future updates to enhance the user experience.
 
