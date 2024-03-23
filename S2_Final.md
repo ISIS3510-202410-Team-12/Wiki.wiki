@@ -331,12 +331,9 @@ https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/7e9d607a-3311-47
 
 # Table of Implemented Views
 
-| **View**  |                 **Demo**                                  |
-|:---------:|:---------------------------------------------------------:|
-| Auth      | ![Auth](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/b28a4171-a03e-4188-a7e4-a75b6e9541aa) |
-| Home      | ![Home](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/0f5e8c4e-5267-46cc-8599-568876086ac4) |
-| Calendar  | ![Calendar](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/698fa3b8-a98f-40ce-a4cb-09a93e806a4c)|
-| Add-Event | ![Add-Event](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/cf465ef9-51d1-4924-8b0f-b0a3153cd1ff) |
+| Auth | Home | Calendar | Add-Event |
+|:------:|:------:|:------:|:------:|
+| ![Auth](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/b28a4171-a03e-4188-a7e4-a75b6e9541aa) | ![Home](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/0f5e8c4e-5267-46cc-8599-568876086ac4) | ![Calendar](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/698fa3b8-a98f-40ce-a4cb-09a93e806a4c) | ![Add-Event](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/cf465ef9-51d1-4924-8b0f-b0a3153cd1ff) |
 
 # Ethics Video
 
