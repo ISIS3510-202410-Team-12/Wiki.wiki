@@ -362,7 +362,7 @@ We have configured branch protection rules for both the main and develop branche
 
 Our repositories are configured to use the "squash and merge" option when merging PRs. This feature condenses multiple commits into a single, comprehensive commit, enhancing code readability and maintainability while preserving the project's commit history. Every PR merged must follow this convention.
 
-## Pull Requests
+## Pull Requests:
 
 Pull Requests (PRs) are used extensively in our workflow to propose and review changes to the codebase. When a team member completes a task or implements a feature, they create a PR to merge their changes into the main codebase. PRs serve as a mechanism for peer review, allowing other team members to assess the proposed changes, provide feedback, and ensure code quality and consistency. Before merging, PRs must undergo thorough review and approval by at least one other team member. This collaborative process helps maintain code integrity, prevent errors, and foster knowledge sharing among team members. Additionally, PRs are linked to specific issues or tasks, providing traceability and context for the changes being made.
 
@@ -383,15 +383,13 @@ https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/c148debc-47fb-44
 
 
 
-## Milestones
+## Milestones:
 
 We utilize milestones to mark significant points of progress within each sprint for every repository. Each milestone corresponds to a specific sprint duration, enabling us to effectively track and manage our progress towards achieving sprint goals and deliverables. By aligning milestones with sprint timelines, we ensure clear visibility into the project's advancement and enable team members to monitor their progress against predefined objectives. This milestone-based approach facilitates coordination and collaboration among team members, enhances accountability, and provides a structured framework for sprint planning and execution.
 
-## Issue Templates:
+## Issues:
 
-We have implemented issue templates to standardize the process of creating new issues, whether they are bug reports or feature requests. These templates guide users to provide essential details and follow a consistent format, facilitating clear communication and efficient issue triage. Every repository has 2 default templates: Bug Report and Feature Request. More templates are created based on need.
-
-Additionally, we have defined the following general issue labels for classification:
+We created issues from planning sessions about the sprint workload and on-the-fly to register bugs and proposed improvements. We have defined the following general issue labels for classification:
 
 - `bug`: Something isn't working
 - `documentation`: Improvements or additions to documentation
@@ -400,7 +398,16 @@ Additionally, we have defined the following general issue labels for classificat
 - `tech-debt`: Reduce technical debt of the project
 - `complementary-activities`: Non code for organizational, procedural, or administrative tasks
 
-We created issues from planning sessions about the sprint workload and on-the-fly to register bugs and proposed improvements.
+At the end of each sprint, we archive issues from previous sprints to keep our backlog board clean for future developments. Items from Sprint 1 can be found at the "Archived Items" section in GitHub Projects.
+
+<img width="1728" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/0d5560db-1efa-49db-bbd5-c666263c414b">
+
+
+<img width="1728" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/7bf4129c-a07c-43b2-a8c8-04f66748b415">
+
+## Issue Templates:
+
+We have implemented issue templates to standardize the process of creating new issues, whether they are bug reports or feature requests. These templates guide users to provide essential details and follow a consistent format, facilitating clear communication and efficient issue triage. Every repository has 2 default templates: Bug Report and Feature Request. More templates are created based on need.
 
 ## Project Boards:
 
