@@ -1,5 +1,7 @@
 # Business Questions (BQs)
 
+For each BQ, we developed a Dashboard with LookerStudio. These reports contain relevant visualizations that allow StakeHolders to answer the BQ of their interest. Details regarding the implementation of the analytics engine, as well as relevant links to access these reports, are available at the [Analytics Pipeline](https://github.com/ISIS3510-202410-Team-13/Analytics) repo.
+
 ## BQ 2.1 (Type 2)
 
 _Developed by: Juan Cuellar_
@@ -13,6 +15,10 @@ This question aims to directly enhance the user experience by identifying any di
 **Note:**
 Within the Sprint 1 feedback we were asked to revise the structure of the first and last Type 2 BQs to present only a single question instead of two. Hence, here we have picked the first part of that question to implement.
 
+**[Analytics Pipeline Implementation:](https://lookerstudio.google.com/reporting/1af52a7c-94e9-4970-ad3f-76ac91c16c24/page/w0vtD)**
+
+<img width="1202" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/e739440a-7280-4eea-ae68-f3a0d9d0ed08">
+
 ## BQ 2.3 (Type 2)
 
 _Developed by: Juan Castellanos_
@@ -23,6 +29,11 @@ How does the integration of social features within UniSchedule, like schedule sh
 **Justification:**
 This question is aimed at understanding how social features within the app enhance the daily user experience by facilitating easier coordination and engagement among students. It directly relates to improving user interaction with the app, making it more valuable and user-friendly, which is central to enhancing direct user experience.
 
+**[Analytics Pipeline Implementation:](https://lookerstudio.google.com/reporting/9281694c-2631-46f5-8aab-0b23cb568ee9/page/ZLwtD)**
+
+<img width="1201" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/5868c123-8d15-4612-afd3-9f6590a93d26">
+
+
 ## BQ 3.4 (Type 3)
 
 _Developed by: Laura Arias_
@@ -32,6 +43,10 @@ Which schedule customization features in UniSchedule are underutilized or not ut
 
 **Justificaction:**
 This question is categorized under Type 3 because it directly focuses on assessing the utility and relevance of specific features within the app. By identifying which schedule customization features are less used or ignored by the users, the business can gain valuable insights into which features might need improvements, redesign, or even removal
+
+**[Analytics Pipeline Implementation:](https://lookerstudio.google.com/reporting/d9c878b6-38cf-4186-ac6f-20c4ac3192ce/page/57wtD)**
+
+<img width="1202" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/99855a48-bb79-47f1-bc6f-3dac11edcfbb">
 
 
 ## BQ 4.2 (Type 4)
@@ -44,6 +59,11 @@ What is the average weekly usage time per user within UniSchedule, and which spe
 **Justificaction:**
 This question is classified as Type 4 because it focuses on understanding user engagement metrics within the app, such as average usage time and most visited sections, with the aim of leveraging this data for monetization purposes. By identifying the sections of the app where users are most active, the business can optimize advertisement placements to ensure maximum visibility and engagement, thereby enhancing the value proposition for potential advertisers.
 
+**[Analytics Pipeline Implementation:](https://lookerstudio.google.com/reporting/fb3c5144-378b-4239-a3df-c5327648dbe9/page/eovtD)**
+
+<img width="1202" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/321d9b98-ab47-4fb9-a557-ba89869be687">
+
+
 ## BQ 5.2 (Type 5)
 
 _Developed by: Juan Urrea_
@@ -55,6 +75,11 @@ What are the preferred times and locations for users to hold their meetings?
 This question serves a dual purpose (Type 2 and 4).
 1. Firstly, it aims to improve the user experience by understanding users' preferences regarding meeting times and locations. By identifying the most convenient and popular times and places for meetings, the app can offer tailored recommendations and optimize its scheduling features to better meet users' needs, ultimately enhancing user satisfaction and engagement. 
 2. Secondly, this question explores the potential for monetization by leveraging the collected data on users' meeting preferences. By analyzing this data, the app can provide valuable insights to Los Andes University, such as peak times for space utilization and preferred meeting locations. This information can be utilized by the university to optimize resource allocation, improve campus facilities, and enhance the overall campus experience for students. Through partnerships with the university, the app can monetize this data by offering valuable analytics services or by facilitating targeted advertising opportunities to relevant stakeholders within the university community.
+
+**[Analytics Pipeline Implementation:](https://lookerstudio.google.com/reporting/cfd155a3-f15c-40dc-8a40-ac8b716ae167/page/WPxtD)**
+
+<img width="1204" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/a6f903b7-c208-4bf9-aa29-1fff8328c606">
+
 
 # Analytics Pipeline (AP)
 ## Design of the Analytic Pipeline
