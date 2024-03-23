@@ -415,6 +415,41 @@ The designated start date for each task or iteration, ensuring clarity on when w
 
 The specified end date for each task or iteration, providing a deadline for completion to guide project scheduling and planning.
 
+### Board Views
+
+Board views are different perspectives or filters applied to the project board to visualize tasks and issues based on specific criteria or contexts. Each board view serves a unique purpose, allowing team members to focus on different aspects of the project, track progress, and make informed decisions. These views provide flexibility and customization options to adapt the project board to the needs of various stakeholders and project phases.
+
+#### Current iteration:
+
+This view displays all tasks and issues assigned to the current iteration, providing a focused perspective on the work planned for the ongoing sprint. It helps team members stay aligned with the sprint goals and track progress towards completing the planned deliverables within the specified timeframe.
+
+<img width="1728" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/e9b8fbd8-b503-4d70-a1d6-60647044e1e4">
+
+#### Team capacity:
+
+This view shows the capacity of the team in terms of available resources and workload distribution. It allows team leads or project managers to visualize how the team's capacity aligns with the tasks assigned to them, helping to identify potential bottlenecks or overloads and enabling better resource allocation and planning.
+
+<img width="1728" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/c47ddd55-10a7-417a-aafb-f47ff7b69c48">
+
+
+#### Roadmap:
+
+The Roadmap view provides a high-level overview of the project timeline and milestones. It outlines key deliverables, deadlines, and major milestones, helping stakeholders understand the project's progress and anticipated timeline for future releases or iterations. This view aids in long-term planning and strategic decision-making.
+
+<img width="1728" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/c5ff8c3d-0ba8-4e69-bff9-c42ba5306b13">
+
+#### My items:
+
+This view filters and displays tasks and issues assigned to the logged-in user. It provides a personalized perspective, allowing individuals to focus on their own responsibilities and track the status of tasks assigned to them. This view enhances individual productivity and accountability by highlighting tasks relevant to each team member.
+
+<img width="1728" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/56ee3152-ea5d-44d5-8048-39fb1960cb99">
+
+#### Backlog:
+
+The Backlog view contains all tasks and issues that have been identified but are not yet scheduled for implementation. It serves as a repository for ideas, feature requests, and other potential work items, allowing the team to prioritize and plan future iterations or releases based on business needs and stakeholder feedback.
+
+<img width="1728" alt="image" src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/41978c5b-5c1f-48c0-a9f1-be249bf036f8">
+
 ## Automated Workflow Rules:
 
 In our project, we have implemented several automated workflow rules to enhance task management efficiency and facilitate seamless status updates. These automated workflows help streamline the progression of tasks through different stages of development, ensuring clear visibility and accountability. Below are the default workflows we have configured:
