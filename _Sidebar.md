@@ -17,4 +17,7 @@
 - [Sprint 2 Deliverable](S2_Final)
 
 ## Sprint 3
+
+- [Sprint 3 Deliverable](S3_Final)
+
 ## Sprint 4
