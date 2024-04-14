@@ -54,6 +54,18 @@ Previously, we tackled BQ 2.1, 2.3, 3.4, 4.1 and 5.2 (see [Sprint 2](https://git
 
 # Local Storage Strategies
 
+We use Local Storage to support many functionalities in our app, specially those related to Eventual Connectivity. In the following table, you can find the information that we are storing in Local Storage:
+
+| **What?**        | **Why?** | **Where?**                |
+|------------------|----------|---------------------------|
+| User Credentials |          | **Local:**<br>**Remote:** |
+| Personal Events  |          | **Local:**<br>**Remote:** |
+| Group Events     |          | **Local:**<br>**Remote:** |
+| My Profile       |          | **Local:**<br>**Remote:** |
+| My Friends       |          | **Local:**<br>**Remote:** |
+| My Groups        |          | **Local:**<br>**Remote:** |
+| My Notifications |          | **Local:**<br>**Remote:** |
+
 # Multi-Threading Strategies
 
 # Caching Strategies
