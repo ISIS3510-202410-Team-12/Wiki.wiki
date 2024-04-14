@@ -1,5 +1,42 @@
 # List of Implemented Features
 
+> You might find text in Spanish in the following demos. Worry not! We fixed it for the Sprint Release.
+
+- ## Biometrical Authentication
+
+This functionality utilizes at least one sensor in the phone, such as fingerprint or facial recognition technology, to authenticate users. Biometric authentication offers a secure and convenient way for users to access the application without the need for traditional password-based authentication.
+
+**Related:** [Flutter#22](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/22) - [Kotlin#10](https://github.com/ISIS3510-202410-Team-13/Kotlin/pull/10)
+
+https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/1682bc3b-ebc0-437f-9034-4a16484f0ee6
+
+
+- ## Event Notification
+
+This functionality provides users with notifications about upcoming events or important updates within the application. Users receive timely alerts and reminders, ensuring they stay informed about their schedules and any relevant changes or additions.
+
+**Related:** [Flutter#32](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/32) - [Flutter#29](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/29) - [Kotlin#14](https://github.com/ISIS3510-202410-Team-13/Kotlin/pull/14)
+
+https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/108ae367-b448-4c01-8d5d-cc52cb8fa1cb
+
+
+- ## Meeting Place Recommendation
+
+This functionality utilizes the AvailableSpaces service provided by our backend to recommend suitable meeting places based on user preferences and availability. The AvailableSpaces service retrieves information about available spaces within specified time frames and days of the week at the campus of Universidad de los Andes. By integrating our mobile frontend with this external data source, our application can leverage smart algorithms to generate personalized recommendations that optimize convenience and accessibility for user meetings. The service implementation and detailed documentation is available at the [Backend Services](https://github.com/ISIS3510-202410-Team-13/Backend) repository.
+
+
+**Related:** [Flutter#34](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/34) - [Flutter#26](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/26) - [Backend#2](https://github.com/ISIS3510-202410-Team-13/Backend/pull/2)
+
+https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/b256b583-d4bf-4137-b5c1-8fc6e7f828d4
+
+- ## User Feedback
+
+This functionality allows users to provide feedback on a crucial aspect of the application: the available spaces recommendation system. User feedback is essential for continuous improvement, helping the development team identify areas for enhancement and prioritize future updates to enhance the user experience.
+
+**Related:** [Flutter#36](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/36)
+
+https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/7e9d607a-3311-474b-855a-cd9de51a81e1
+
 # Business Questions
 
 # Eventual Connectivity Strategies
