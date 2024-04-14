@@ -39,6 +39,17 @@ https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/7e9d607a-3311-47
 
 # Business Questions
 
+Previously, we tackled BQ 2.1, 2.3, 3.4, 4.1 and 5.2 (see [Sprint 2](https://github.com/ISIS3510-202410-Team-13/Wiki/wiki/S2_Final)). In this Sprint, we are implementing the following:
+
+- ## BQ 2.2:
+
+  _Developed by: Juan Sebastian Urrea Lopez_
+
+
+  **Question:** How effectively does the app's automatic suggestion feature for available spaces on campus enhance users' ability to find suitable locations for their events?
+
+  **Justification:** This question focuses specifically on evaluating the effectiveness of one key feature of the app: the automatic suggestion of available spaces on campus for events. By honing in on this aspect, we can assess users' experiences with finding and selecting suitable locations for their activities. Insights from this question can inform refinements to the suggestion algorithm and user interface, ensuring that users can easily discover and book appropriate spaces for their events, ultimately enhancing their overall experience with the app.
+
 # Eventual Connectivity Strategies
 
 # Local Storage Strategies
