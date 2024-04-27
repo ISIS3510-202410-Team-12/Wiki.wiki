@@ -252,17 +252,17 @@ _Developed by: Juan Sebastian Urrea Lopez_
 
   - **ID:** 5
   
-  - **Event description:** The application displays the user's connectivity status. If the user is online, an icon indicating connectivity is shown. If the user is offline, a different icon signals no connectivity.
+  - **Event description:** The user is interacting with the UniSchedule application, and suddenly the internet goes down.
 
-  - **System response:** An icon representing the user's current connectivity status (online or offline) is displayed in the app's AppBar.
+  - **System response:** When the user's device is connected to the internet, a WiFi icon is displayed in the AppBar. If the device loses internet connectivity, a WiFi-off icon is shown instead to indicate the disconnected status.
 
   - **Possible Anti-patterns:** #3 Non-informative message, #8 Unclear behavior
 
-  - **Caching and retrieving strategy:** Generic Fallback.
+  - **Caching and retrieving strategy:** Not applicable
 
-  - **Storage type:** Hive.
+  - **Storage type:** Not applicable
 
-  - **Stored data type:** <string, Event>
+  - **Stored data type:** Not applicable
 
 # Local Storage Strategies
 
