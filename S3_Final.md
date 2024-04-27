@@ -289,6 +289,8 @@ https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/75e75f9c-0459-4a
 
 ## Implemented Multi-Threading Strategy
 
+Our multi-threading strategy involves using an asynchronous thread for each API call at the application's start (one for Friends, another for Groups, and another for Events). This approach is adopted because retrieving this information is slow, and we aim to avoid blocking the main thread (GUI). Additionally, by initiating these calls at the application's launch, we ensure that the information is ready when the user needs to access these views.
+
 **Related:** [Flutter#80](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/80) 
 
 ## Implemented Caching Strategies
