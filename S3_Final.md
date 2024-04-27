@@ -268,6 +268,8 @@ We use Local Storage to support many functionalities in our app, specially those
 
 # Ethics Video
 
+https://youtu.be/LqS2TXsGTA8
+
 # Sprint 3 Contributions
 - ## Laura Daniela Arias Flórez
 - ## Juan Diego Castellanos Bonilla
