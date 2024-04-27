@@ -270,13 +270,13 @@ We use Local Storage to support many functionalities in our app, specially those
 
 | **What?**        | **Why?** | **Where?** (flutter)      |**Where?** (kotlin)        |
 |------------------|----------|---------------------------|---------------------------|
-| User Credentials |          | **Local:**preferences**Remote:** | **Local:**<br>**Remote:** |
-| Personal Events  |          | **Local:**SQLite database TABLE PERSONAL_EVENT**Remote:Firebase** | **Local:**<br>**Remote:** |
-| Group Events     |          | **Local:**SQLite database TABLE GROUP_EVENT**Remote:Firebase** | **Local:**<br>**Remote:** |
-| My Profile       |          | **Local:**Preferences>**Remote:** | **Local:**<br>**Remote:** |
-| My Friends       |          | **Local:**SQLite database TABLE FRIENDS**Remote:Firebase** | **Local:**<br>**Remote:** |
-| My Groups        |          | **Local:**SQLite database TABLE GROUPS**Remote: Firebase** | **Local:**<br>**Remote:** |
-| My Notifications |          | **Local:**<br> **Remote:Firebase** | **Local:**<br>**Remote:** |
+| User Credentials |          | **Local:** preferences <br> **Remote:** | **Local:**<br>**Remote:** |
+| Personal Events  |          | **Local:** SQLite database TABLE PERSONAL_EVENT <br> **Remote:Firebase** | **Local:**<br>**Remote:** |
+| Group Events     |          | **Local:** SQLite database TABLE GROUP_EVENT <br> **Remote:Firebase** | **Local:**<br>**Remote:** |
+| My Profile       |          | **Local:** Preferences <br> **Remote:** | **Local:**<br>**Remote:** |
+| My Friends       |          | **Local:** SQLite database TABLE FRIENDS <br> **Remote:Firebase** | **Local:**<br>**Remote:** |
+| My Groups        |          | **Local:** SQLite database TABLE GROUPS <br> **Remote: Firebase** | **Local:**<br>**Remote:** |
+| My Notifications |          | **Local:**<br> **Remote:** | **Local:**<br>**Remote:** |
 
 # Multi-Threading Strategies
 
