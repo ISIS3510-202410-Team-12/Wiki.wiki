@@ -404,13 +404,13 @@ https://youtu.be/LqS2TXsGTA8
 - ### Juan Diego Castellanos Bonilla
 
   #### Local Storage
-  - **local storage implementation:** Developed managed local storage for events, friends, and groups (PR #40, #45, #39).
+  - **Local storage implementation:** Developed managed local storage for events, friends, and groups (PR #40, #45, #39).
 
-  #### eventual connectivity
-  - **eventual connectivity implementation:** Developed the states and code to see eventual connectivity for the app (PR #41).
+  #### Eventual connectivity
+  - **Eventual connectivity implementation:** Developed the states and code to see eventual connectivity for the app (PR #41).
 
-  #### view of friends 
-  - **friend view implementation:** Developed friend view with searchBar (PR #43).
+  #### View of friends 
+  - **Friend view implementation:** Developed friend view with searchBar (PR #43).
 
-  #### eventual connectivity offline
-  - **eventual connectivity offline implementation:** Developed managed local storage for groups, friends (PR #44, #45, #39).
+  #### Eventual connectivity offline
+  - **Eventual connectivity offline implementation:** Developed managed local storage for groups, friends (PR #44, #45, #39).
