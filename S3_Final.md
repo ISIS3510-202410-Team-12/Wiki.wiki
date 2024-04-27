@@ -52,9 +52,11 @@ Previously, we tackled BQ 2.1, 2.3, 3.4, 4.1 and 5.2 (see [Sprint 2](https://git
 
 # Eventual Connectivity Strategies
 
-- ## Event Notification
+- ## User Authentication
 
   _Designed by: Juan Sebastian Urrea Lopez_
+
+  - **ID:** 1
   
   - **Event description:**
 
@@ -69,6 +71,14 @@ Previously, we tackled BQ 2.1, 2.3, 3.4, 4.1 and 5.2 (see [Sprint 2](https://git
   - **Stored data type:**
 
   - **Diagram:**
+
+- ## Friends, Groups and Events
+
+- ## Available Spaces Query
+
+- ## Create New Event
+
+- ## Connectivity Status
 
 # Local Storage Strategies
 
