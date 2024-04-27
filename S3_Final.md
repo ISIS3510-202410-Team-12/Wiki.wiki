@@ -41,49 +41,42 @@ https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/7e9d607a-3311-47
 
 - ### Connectivity status
 
+**Related:** [Flutter#121](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/121) 
+
 https://github.com/ISIS3510-202410-Team-13/Flutter/assets/78111224/da1154ba-67cb-4a2f-8059-30b0fd8b2bdf
 
-**Related:** [Flutter#121](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/121) 
+
 
 - ### Functional Search Bars 
 
+**Related:** [Flutter#82](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/82) 
+
 https://github.com/ISIS3510-202410-Team-13/Flutter/assets/78111224/f2b92da5-f3dd-4340-b58c-4f48d7a90b56
 
-**Related:** [Flutter#82](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/82) 
+
 
 - ### User sign-up and sign-in w/ credentials
 
-https://github.com/ISIS3510-202410-Team-13/Flutter/assets/68788933/1ee984ec-7786-436b-8ce0-8110c065df05
+**Related:** [Flutter#103](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/103) 
 
-#### Verifications for Sign-Up
 
 https://github.com/ISIS3510-202410-Team-13/Flutter/assets/68788933/23a68ba6-7425-416d-83cd-893fde82db9a
 
-#### Verifications for Log-In
 
 https://github.com/ISIS3510-202410-Team-13/Flutter/assets/68788933/2e1fae5b-775d-4e99-9cab-6fa1694082e5
 
-#### Credentials persisted between sessions and Biometric Sign-In
 
-https://github.com/ISIS3510-202410-Team-13/Flutter/assets/68788933/0ed66f5d-2c45-4f40-9db6-c2c128a66003
 
-#### Offline behavior
-
-https://github.com/ISIS3510-202410-Team-13/Flutter/assets/68788933/cf1639a7-1ac4-4018-9e46-19b09ee460e1
-
-#### User Sign-Out Flow
-
-https://github.com/ISIS3510-202410-Team-13/Flutter/assets/68788933/5e90785f-b6a4-4d55-8798-cff31da3072a
-
-**Related:** [Flutter#103](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/103) 
 
 - ### Create/renderize personal events
+
+**Related:** [Flutter#97](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/97) -  [Flutter#106](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/106) 
 
 https://github.com/ISIS3510-202410-Team-13/Flutter/assets/68788933/08345b2b-740d-47c7-857e-af99244f2fe1
 
 https://github.com/ISIS3510-202410-Team-13/Flutter/assets/78111224/5c9c736f-f905-42ea-a707-3d7d3f8c7a41
 
-**Related:** [Flutter#97](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/97) -  [Flutter#106](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/106) 
+
 
 # Business Questions
 
