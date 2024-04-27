@@ -58,19 +58,24 @@ Previously, we tackled BQ 2.1, 2.3, 3.4, 4.1 and 5.2 (see [Sprint 2](https://git
 
   - **ID:** 1
   
-  - **Event description:**
+  - **Event description:** The user is filling the signup or login forms. Their credentials are sent, but the petition fails because connectivity is lost.
 
-  - **System response:**
+  - **System response:** Cancel the authentication process and inform the user that they need internet connection to login or signup with clear error messages.
 
-  - **Possible antipatterns:**
+  - **Possible Anti-patterns:** #3 Non-Informative Message, #7 Unavailable functionality after connection recovery.
 
-  - **Caching and retrieving strategy:**
+  - **Caching and retrieving strategy:** Network Only.
 
-  - **Storage type:**
+  - **Storage type:** Cache Manager.
 
-  - **Stored data type:**
+  - **Stored data type:** Single value for the email typed in the form. The password should never be saved.
+
+  - **Additional notes:** If the user has already logged in before, we do not request credentials again. Instead, we use biometric authentication to allow them to use the app. For this reason, internet connection is not required for this case.
 
   - **Diagram:**
+
+![Untitled_2024-04-27_01-28-18](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/85a4b164-aed5-4d0b-9fbb-ce9f10a485ec)
+
 
 - ## Friends, Groups and Events
 
