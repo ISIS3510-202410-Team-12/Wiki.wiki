@@ -302,11 +302,10 @@ We use Local Storage to support many functionalities in our app, specially those
 
 **Related:** [Flutter#88](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/88) - [Flutter#104](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/104) - [Flutter#105](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/105)
 
-https://github.com/ISIS3510-202410-Team-13/Flutter/assets/78111224/b028f3e7-27fb-42d0-8bf3-1dfbcdb96bf4
 
-https://github.com/ISIS3510-202410-Team-13/Flutter/assets/69651671/2343382c-072b-4c3f-8ce9-cd834bae3c9d
+https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/75e75f9c-0459-4a17-8734-f21a04931617
 
-https://github.com/ISIS3510-202410-Team-13/Flutter/assets/69651671/d8aaf0d9-b7d7-47a1-949d-3bc2b91f6e42
+
 
 ## Implemented Multi-Threading Strategy
 
