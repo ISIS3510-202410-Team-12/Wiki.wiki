@@ -293,6 +293,8 @@ https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/75e75f9c-0459-4a
 
 ## Implemented Caching Strategies
 
+The caching strategy we implemented involves storing user images (displayed in both the Friends and Groups views) in a cache at reduced quality for two main purposes: 1. To enhance application performance: Since user images are cloud-based, they needed to be rendered continuously, but caching them accelerates this process significantly. 2. To provide eventual connectivity support, allowing users to access the Friends and Groups views even when there is no internet connection.
+
 **Related:** [Flutter#90](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/90) 
 
 https://github.com/ISIS3510-202410-Team-13/Flutter/assets/69651671/6cf5a051-091d-4665-8859-de29b0672e4b
