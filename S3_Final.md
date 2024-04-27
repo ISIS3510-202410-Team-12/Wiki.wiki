@@ -266,6 +266,22 @@ _Developed by: Juan Diego Castellanos Bonilla_
 
 ## Implemented Eventual Connectivity Strategies
 
+
+Our eventual connectivity strategy includes several key components to ensure a seamless user experience, even in offline scenarios:
+
+* Event creation can be performed without an internet connection. Once connectivity is restored, any events created offline are automatically synchronized.
+
+* In the absence of an internet connection, local storage data for Groups, Friends, and Events is displayed, allowing users to have an online-like experience.
+
+* An icon within the app indicates whether the mode is online or offline. Additionally, a modal appears when connectivity changes, informing the user of the status change.
+
+* For user registration and initial login, if there is no internet connection, a clear message is displayed to the user indicating that an internet connection is required to proceed. After the initial login, internet is not necessary for authentication and users can log in using their fingerprint.
+
+* The feature that recommends places for meetings disables and alters the appearance of the corresponding button when no internet is detected, clearly communicating that a connection is required to use this feature.
+
+* If there is no internet connection and local storage does not contain any Groups, Friends, or Events data, the user is informed that the information could not be loaded and that an internet connection is required.
+
+
 ## Implemented Local Storage Strategies
 
 In our application, implementing local storage strategies is crucial for enhancing offline functionality and providing a seamless user experience, even in the absence of an internet connection. Here’s a detailed breakdown of our local storage implementation:
