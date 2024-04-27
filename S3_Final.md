@@ -339,8 +339,45 @@ https://github.com/ISIS3510-202410-Team-13/Flutter/assets/69651671/6cf5a051-091d
 https://youtu.be/LqS2TXsGTA8
 
 # Sprint 3 Contributions
-- ## Laura Daniela Arias Flórez
-- ## Juan Diego Castellanos Bonilla
-- ## Juan Sebastián Urrea López
-- ## Juan Esteban Cuellar Argotty
-- ## David Santiago Ortiz Almanza
+
+## Flutter Team
+
+
+### Juan Esteban Cuellar Argotty
+
+#### User Interface Development and Usability Improvements
+- **Interface components improvements:** Created and styled the slide-out menu, implemented friend views, managed empty states for groups and events, and added a connectivity status icon. Also refined the search bar functionality and the floating action button (PR #84, #55, #111, #121, #120, #61).
+
+#### Event and Calendar Features
+- **Personal and calendar event management:** Added event handling with functionality for creating personal events and dynamic data rendering in existing views (PR #106, #86, #78).
+
+#### Optimization and Bug Fixes
+- **Bug fixes and enhancements:** Solved persistent filtering issues in friend and group navigation (PR #96).
+
+### Juan Sebastián Urrea López
+
+#### Authentication and Security
+- **Authentication implementation and improvement:** Enhanced the authentication process and field validation. Also added error handling in request building for available spaces and in authentication (PR #103, #124, #126, #123).
+
+#### Optimizations and Bug Corrections
+- **General corrections and performance improvements:** Fixed errors in scheduled notifications, group profile rendering issues, and event value calculations in the calendar view (PR #125, #109, #108).
+
+#### Refactoring and Documentation
+- **Architecture refinement and documentation:** Refactored the calendar view into multiple widgets and documented the architectural changes (PR #95, #99).
+
+### David Santiago Ortiz Almanza
+
+#### Multithreading Features and Local Storage
+- **Multithreading and local storage implementation:** Developed multithreading functionality for API calls for friends and groups and managed local storage for events, friends, and groups (PR #80, #88, #105).
+
+#### User Interface and User Experience
+- **Group and event interface development:** Implemented the initial groups page and managed network image cache strategies for profile icons (PR #51, #90).
+
+#### Error Corrections and Usability Enhancements
+- **Functionality and display error correction:** Fixed an error that failed to display text when there were more elements and disabled meeting place recommendations without an internet connection. Also implemented a calendar page and corrected errors allowing events to start and end on different days without proper rendering (PR #112, #114, #107, #122).
+
+
+
+## Kotlin Team
+- ### Laura Daniela Arias Flórez
+- ### Juan Diego Castellanos Bonilla
