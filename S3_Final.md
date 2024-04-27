@@ -300,9 +300,23 @@ We use Local Storage to support many functionalities in our app, specially those
 | My Groups        |          | **Local:** SQLite database TABLE GROUPS <br> **Remote: Firebase** | **Local:**<br>**Remote:** |
 | My Notifications |          | **Local:**<br> **Remote:** | **Local:**<br>**Remote:** |
 
+**Related:** [Flutter#88](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/88) - [Flutter#104](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/104) - [Flutter#105](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/105)
+
+https://github.com/ISIS3510-202410-Team-13/Flutter/assets/78111224/b028f3e7-27fb-42d0-8bf3-1dfbcdb96bf4
+
+https://github.com/ISIS3510-202410-Team-13/Flutter/assets/69651671/2343382c-072b-4c3f-8ce9-cd834bae3c9d
+
+https://github.com/ISIS3510-202410-Team-13/Flutter/assets/69651671/d8aaf0d9-b7d7-47a1-949d-3bc2b91f6e42
+
 ## Implemented Multi-Threading Strategy
 
+**Related:** [Flutter#80](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/80) 
+
 ## Implemented Caching Strategies
+
+**Related:** [Flutter#90](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/90) 
+
+https://github.com/ISIS3510-202410-Team-13/Flutter/assets/69651671/6cf5a051-091d-4665-8859-de29b0672e4b
 
 # Ethics Video
 
