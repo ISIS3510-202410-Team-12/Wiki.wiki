@@ -74,7 +74,7 @@ Previously, we tackled BQ 2.1, 2.3, 3.4, 4.1 and 5.2 (see [Sprint 2](https://git
 
   - **Diagram:**
 
-![Untitled_2024-04-27_01-29-29](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/0424dc2a-9298-4461-b788-820c2f63829b)
+    ![Untitled_2024-04-27_01-29-29](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/0424dc2a-9298-4461-b788-820c2f63829b)
 
 - ## Friends, Groups and Events
 
