@@ -281,6 +281,13 @@ _Developed by: Juan Diego Castellanos Bonilla_
 
 **Justification:** This question compares UniSchedule's features against those of competitors, focusing on user engagement and preferences. The analysis is aimed at identifying gaps in the app's feature set or opportunities for innovation, directly informing the development or refinement of features to better meet user needs.
 
+### BQ 4.2
+_Developed by: Laura Daniela Arias Flórez_
+
+**Question:** What is the average weekly usage time per user within UniSchedule, and which specific section of the app engages users the longest for placing advertisements?
+
+**Justification:** This question is classified as Type 4 because it focuses on understanding user engagement metrics within the app, such as average usage time and most visited sections, with the aim of leveraging this data for monetization purposes. By identifying the sections of the app where users are most active, the business can optimize advertisement placements to ensure maximum visibility and engagement, thereby enhancing the value proposition for potential advertisers.
+
 ## Implemented Eventual Connectivity Strategies
 
 
