@@ -41,14 +41,42 @@ https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/7e9d607a-3311-47
 
 Previously, we tackled BQ 2.1, 2.3, 3.4, 4.1 and 5.2 (see [Sprint 2](https://github.com/ISIS3510-202410-Team-13/Wiki/wiki/S2_Final)). In this Sprint, we are implementing the following:
 
-- ## BQ 2.2:
+## Type 1
 
-  _Developed by: Juan Sebastian Urrea Lopez_
+### BQ 1.1
+
+_Developed by: Juan Esteban Cuellar Argotty_
+
+**Question:** What are the most common devices and operating systems experiencing crashes within the UniSchedule app, and are there specific features associated with these crashes?
+
+**Justification:** This question is categorized under App's Telemetry because it directly addresses app stability issues (crashes) and seeks to correlate them with specific types of devices and operating systems, which is essential for identifying and rectifying compatibility or performance-related problems.
+
+### BQ 1.2
+
+_Developed by: David Santiago Ortiz Almanza_
+
+**Question:** What are the most reported bugs within UniSchedule's latest version, and how do these impact app functionalities?
+
+**Justification:** This question is categorized under App's Telemetry because it directly addresses app stability issues (crashes) and seeks to correlate them with specific types of devices and operating systems, which is essential for identifying and rectifying compatibility or performance-related problems.
+
+## Type 2
+
+### BQ 2.2
+
+_Developed by: Juan Sebastian Urrea Lopez_
 
 
   **Question:** How effectively does the app's automatic suggestion feature for available spaces on campus enhance users' ability to find suitable locations for their events?
 
   **Justification:** This question focuses specifically on evaluating the effectiveness of one key feature of the app: the automatic suggestion of available spaces on campus for events. By honing in on this aspect, we can assess users' experiences with finding and selecting suitable locations for their activities. Insights from this question can inform refinements to the suggestion algorithm and user interface, ensuring that users can easily discover and book appropriate spaces for their events, ultimately enhancing their overall experience with the app.
+
+## Type 3
+
+### BQ 3.3
+
+**Question:** Which functionalities within competitor apps are most utilized by our target demographic, and how do these compare with the current feature set of UniSchedule?
+
+**Justification:** This question compares UniSchedule's features against those of competitors, focusing on user engagement and preferences. The analysis is aimed at identifying gaps in the app's feature set or opportunities for innovation, directly informing the development or refinement of features to better meet user needs.
 
 # Eventual Connectivity Strategies
 
