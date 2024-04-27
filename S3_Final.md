@@ -199,6 +199,7 @@ _Developed by: Juan Sebastian Urrea Lopez_
   - **Additional notes:** If the user open the app with connection, the data will be synchronize. Nevertheless if the user open the app with no connection the Groups shown will be the last saved. For this reason, internet connection does not affect to show the groups the user is in, if the user has no acces to cache the image will not be show.
 
   - **Diagram:**
+
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/d42e74d2-a0ab-49bb-a997-0584cd294c15)
 
 
@@ -221,6 +222,7 @@ _Developed by: Juan Sebastian Urrea Lopez_
  - **Additional notes:** If the user open the app with connection, the data will be synchronize. Nevertheless if the user open the app with no connection the Groups shown will be the last saved. For this reason, internet connection does not affect to show the groups the user is in, if the user has no acces to cache the image will not be show.
 
   - **Diagram:**
+
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/0348aff1-7de7-404e-9b3f-5bc08296d0e2)
 
 
