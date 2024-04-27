@@ -47,67 +47,67 @@
 
   - **Additional notes:** If the user has already logged in before, we do not request credentials again. Instead, we use biometric authentication to allow them to use the app. For this reason, internet connection is not required for this case.
 
-
-## Scenario 2: Friends/Groups/Events Offline Access
+## Scenario 2: Friends Offline Access
 
 _Designed by: Juan Diego Castellanos Bonilla_
 
-- ### Friends
+  - **ID:** 2
 
-- **ID:** 1
+  - **Event description:** The user  is going to see his friends. It sends a petition to load the friends, but as the conection is lost the friends won´t load.
 
-  - **Event description:** The user  enters to the friends view and want to see the friends he have in the application.
-
-  - **System response:** search the friend and inform the user about the friend, if it is not found show the user that they need internet connection to search for new friends.
+  - **System response:** load the friends that where saved on the local storage.  
 
   - **Possible Anti-patterns:** #3 Non-Informative Message. #5 Non-existent Result Notification.
 
-  - **Caching and retrieving strategy:** save friends when app is launch and retrieving from the local Data, when connection is recovered, sync with online data.
+  - **Caching and retrieving strategy:** Network falling back to cache
 
   - **Storage type:** local Data Manager.
 
   - **Stored data type:** Single value for the Name of the friend.
 
 
+## Scenario 3: Groups Offline Access
 
-- ### Groups
+_Designed by: Juan Diego Castellanos Bonilla_
 
-  - **ID:** 1
+  - **ID:** 3
 
-  - **Event description:** The user  wants to see the Groups he is in, the members and events.
+  - **Event description:** The user  is going to see his groups. It sends a petition to load the groups, but as the conection is lost the groups won´t load.
 
-  - **System response:** show the groups he is in, with their respective colors, the members of each group and the the events in the group.
+  - **System response:** load the groups that where saved on the local storage.
 
   - **Possible Anti-patterns:** #3 Non-Informative Message. #5 Non-existent Result Notification.
 
-  - **Caching and retrieving strategy:** save groups when app is launch and retrieving from the local Data, when connection is recovered, sync with online data.
+  - **Caching and retrieving strategy:** Network falling back to cache
 
   - **Storage type:** local Data Manager and cache (for images).
 
   - **Stored data type:** Single value for the color of the group. Single or multiple events of the group (depends on case). Single url of group picture. Single icon. Multiple members of the group
 
 
-- ### Events
+## Scenario 4: Events Offline Access
 
-  - **ID:** 1
+_Designed by: Juan Diego Castellanos Bonilla_
 
-  - **Event description:** The user  wants to see the events he is in so he can go to them.
+  - **ID:** 4
 
-  - **System response:** show the event he´s in, with the respective information.
+  - **Event description:** The user is going to see his events. It sends a petition to load the events he have, but there is not answer from server as the connection is lost.  
+
+  - **System response:** Load the event from the cache and inform the user the reason why the event may not be up to date, but as soon as the connection is back it synchronize the data.
 
   - **Possible Anti-patterns:** #3 Non-Informative Message. #5 Non-existent Result Notification.
 
   - **Caching and retrieving strategy:** save events information when app is launch and retrieving from the local Data, when connection is recovered, sync with online data to check if the information was changed.
 
-  - **Storage type:** local Data Manager and Network.
+  - **Storage type:** Cache then network
 
   - **Stored data type:**  Single value for the color of the event. Single value for the description of the event. Single value for the start date of the event. Single value for the end date of the event. Multiple values for labels. Single value for the name of the event. Single value for the time of reminder of the event.
 
-## Scenario 3: Available Spaces Query
-## Scenario 4: Offline Events Creation
+## Scenario 5: Available Spaces Query
+## Scenario 6: Offline Events Creation
   _Designed by: David Santiago Ortiz Almanza_
 
-  - **ID:** 4
+  - **ID:** 6
   
   - **Event description:** The user creates an important event that must remember in its calendar however its in a place without internet connection.
 
@@ -122,10 +122,10 @@ _Designed by: Juan Diego Castellanos Bonilla_
   - **Stored data type:** Key Value Pair (<string, Event>)
 
 
-## Scenario 5: Internet Connection Down
+## Scenario 7: Internet Connection Down
  _Designed by: Juan Esteban Cuellar Argotty_
 
-  - **ID:** 5
+  - **ID:** 7
   
   - **Event description:** The user is interacting with the UniSchedule application, and suddenly the internet goes down.
 
