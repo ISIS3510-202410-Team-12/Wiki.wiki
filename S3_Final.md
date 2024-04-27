@@ -81,7 +81,6 @@ This functionality enables users to create personal events that can be visualize
 
 **Related:** [Flutter#97](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/97) -  [Flutter#106](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/106) 
 
-https://github.com/ISIS3510-202410-Team-13/Flutter/assets/68788933/08345b2b-740d-47c7-857e-af99244f2fe1
 
 https://github.com/ISIS3510-202410-Team-13/Flutter/assets/78111224/5c9c736f-f905-42ea-a707-3d7d3f8c7a41
 
