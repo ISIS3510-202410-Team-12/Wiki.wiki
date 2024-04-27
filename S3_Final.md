@@ -391,14 +391,14 @@ https://youtu.be/LqS2TXsGTA8
   ####  Bug Fixes
   - **Bug fixes:** Solved persistent filtering issues in friend and group  (PR# 37).
 
-  #### view of group 
-  - **group view implementation:** Developed group view (PR # 37).
+  #### Group sview
+  - **Group screen implementation:** Developed Group screen (PR # 37).
 
-  #### eventual connectivity offline
-  - **eventual connectivity offline implementation:** Developed managed local storage for events (PR #46).
+  #### Eventual Connectivity
+  - **Eventual connectivity implementation:** Developed local storage management for Events (PR #46).
 
-  #### view of add event 
-  - **add event view implementation:** Developed add event view (PR # 46).
+  #### Add Event view
+  - **Add Event SCREEN implementation:** Developed Add Event screen (PR # 50).
 
 - ### Juan Diego Castellanos Bonilla
 
