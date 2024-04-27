@@ -78,6 +78,56 @@ Previously, we tackled BQ 2.1, 2.3, 3.4, 4.1 and 5.2 (see [Sprint 2](https://git
 
 - ## Friends, Groups and Events
 
+  _Designed by: Juan Diego Castellanos Bonilla
+
+- ### Friends
+
+- **ID:** 1
+
+  - **Event description:** The user  enters to the friends view and want to see the friends he have in the application.
+
+  - **System response:** search the friend and inform the user about the friend, if it is not found show the user that they need internet connection to search for new friends.
+
+  - **Possible Anti-patterns:** #3 Non-Informative Message. #5 Non-existent Result Notification.
+
+  - **Caching and retrieving strategy:** save friends when app is launch and retrieving from the local Data, when connection is recovered, sync with online data.
+
+  - **Storage type:** local Data Manager.
+
+  - **Stored data type:** Single value for the Name of the friend.
+
+- ### Groups
+
+  - **ID:** 1
+
+  - **Event description:** The user  wants to see the Groups he is in, the members and events.
+
+  - **System response:** show the groups he is in, with their respective colors, the members of each group and the the events in the group.
+
+  - **Possible Anti-patterns:** #3 Non-Informative Message. #5 Non-existent Result Notification.
+
+  - **Caching and retrieving strategy:** save groups when app is launch and retrieving from the local Data, when connection is recovered, sync with online data.
+
+  - **Storage type:** local Data Manager and cache (for images).
+
+  - **Stored data type:** Single value for the color of the group. Single or multiple events of the group (depends on case). Single url of group picture. Single icon. Multiple members of the group
+
+- ### Events
+
+  - **ID:** 1
+
+  - **Event description:** The user  wants to see the events he is in so he can go to them.
+
+  - **System response:** show the event he´s in, with the respective information.
+
+  - **Possible Anti-patterns:** #3 Non-Informative Message. #5 Non-existent Result Notification.
+
+  - **Caching and retrieving strategy:** save events information when app is launch and retrieving from the local Data, when connection is recovered, sync with online data to check if the information was changed.
+
+  - **Storage type:** local Data Manager and Network.
+
+  - **Stored data type:**  Single value for the color of the event. Single value for the description of the event. Single value for the start date of the event. Single value for the end date of the event. Multiple values for labels. Single value for the name of the event. Single value for the time of reminder of the event.
+
 - ## Available Spaces Query
 
 - ## Create New Event
