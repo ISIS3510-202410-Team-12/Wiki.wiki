@@ -47,9 +47,6 @@
 
   - **Additional notes:** If the user has already logged in before, we do not request credentials again. Instead, we use biometric authentication to allow them to use the app. For this reason, internet connection is not required for this case.
 
-  - **Diagram:**
-
-    ![Untitled_2024-04-27_01-29-29](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/0424dc2a-9298-4461-b788-820c2f63829b)
 
 ## Scenario 2: Friends/Groups/Events Offline Access
 
@@ -71,11 +68,6 @@ _Designed by: Juan Diego Castellanos Bonilla_
 
   - **Stored data type:** Single value for the Name of the friend.
 
-  - **Additional notes:** If the user open the app with connection, the data will be synchronize. Instead, if the user open the app with no connection the friends show will be the last saved. For this reason, internet connection does not affect to show the friends the user has, if the user has no acces to cache the image will not be show.
-
-  - **Diagram:**
-
-	![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/7ebbeb23-7e0a-4fb8-a795-8b441b215f80)	
 
 
 - ### Groups
@@ -94,12 +86,6 @@ _Designed by: Juan Diego Castellanos Bonilla_
 
   - **Stored data type:** Single value for the color of the group. Single or multiple events of the group (depends on case). Single url of group picture. Single icon. Multiple members of the group
 
-  - **Additional notes:** If the user open the app with connection, the data will be synchronize. Nevertheless if the user open the app with no connection the Groups shown will be the last saved. For this reason, internet connection does not affect to show the groups the user is in, if the user has no acces to cache the image will not be show.
-
-  - **Diagram:**
-
-	![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/d42e74d2-a0ab-49bb-a997-0584cd294c15)
-
 
 - ### Events
 
@@ -116,12 +102,6 @@ _Designed by: Juan Diego Castellanos Bonilla_
   - **Storage type:** local Data Manager and Network.
 
   - **Stored data type:**  Single value for the color of the event. Single value for the description of the event. Single value for the start date of the event. Single value for the end date of the event. Multiple values for labels. Single value for the name of the event. Single value for the time of reminder of the event.
-
- - **Additional notes:** If the user open the app with connection, the data will be synchronize. Nevertheless if the user open the app with no connection the Groups shown will be the last saved. For this reason, internet connection does not affect to show the groups the user is in, if the user has no acces to cache the image will not be show.
-
-  - **Diagram:**
-
-![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/53950946/0348aff1-7de7-404e-9b3f-5bc08296d0e2)
 
 ## Scenario 3: Available Spaces Query
 ## Scenario 4: Offline Events Creation
