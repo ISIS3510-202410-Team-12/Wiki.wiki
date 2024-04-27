@@ -380,4 +380,29 @@ https://youtu.be/LqS2TXsGTA8
 
 ## Kotlin Team
 - ### Laura Daniela Arias Flórez
+
+  ####  Bug Fixes
+  - **Bug fixes:** Solved persistent filtering issues in friend and group  (PR# 37).
+
+  #### view of group 
+  - **group view implementation:** Developed group view (PR # 37).
+
+  #### eventual connectivity offline
+  - **eventual connectivity offline implementation:** Developed managed local storage for events (PR #46).
+
+  #### view of add event 
+  - **add event view implementation:** Developed add event view (PR # 46).
+
 - ### Juan Diego Castellanos Bonilla
+
+  #### Local Storage
+  - **local storage implementation:** Developed managed local storage for events, friends, and groups (PR #40, #45, #39).
+
+  #### eventual connectivity
+  - **eventual connectivity implementation:** Developed the states and code to see eventual connectivity for the app (PR #41).
+
+  #### view of friends 
+  - **friend view implementation:** Developed friend view with searchBar (PR #43).
+
+  #### eventual connectivity offline
+  - **eventual connectivity offline implementation:** Developed managed local storage for groups, friends (PR #44, #45, #39).
