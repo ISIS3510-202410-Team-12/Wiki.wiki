@@ -248,6 +248,22 @@ _Developed by: Juan Sebastian Urrea Lopez_
 
 - ## Connectivity Status
 
+ _Designed by: Juan Esteban Cuellar Argotty_
+
+  - **ID:** 5
+  
+  - **Event description:** The application displays the user's connectivity status. If the user is online, an icon indicating connectivity is shown. If the user is offline, a different icon signals no connectivity.
+
+  - **System response:** An icon representing the user's current connectivity status (online or offline) is displayed in the app's AppBar.
+
+  - **Possible Anti-patterns:** #3 Non-informative message, #8 Unclear behavior
+
+  - **Caching and retrieving strategy:** Generic Fallback.
+
+  - **Storage type:** Hive.
+
+  - **Stored data type:** <string, Event>
+
 # Local Storage Strategies
 
 We use Local Storage to support many functionalities in our app, specially those related to Eventual Connectivity. In the following table, you can find the information that we are storing in Local Storage:
