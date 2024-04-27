@@ -18,6 +18,7 @@
      - [BQ 1.2](#bq-12)
      - [BQ 2.2](#bq-22)
      - [BQ 3.3](#bq-33)
+     - [BQ 4.2](#bq-42)
    - [Implemented Eventual Connectivity Strategies](#implemented-eventual-connectivity-strategies)
    - [Implemented Local Storage Strategies](#implemented-local-storage-strategies)
    - [Implemented Multi-Threading Strategy](#implemented-multi-threading-strategy)
