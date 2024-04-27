@@ -104,6 +104,23 @@ _Designed by: Juan Diego Castellanos Bonilla_
   - **Stored data type:**  Single value for the color of the event. Single value for the description of the event. Single value for the start date of the event. Single value for the end date of the event. Multiple values for labels. Single value for the name of the event. Single value for the time of reminder of the event.
 
 ## Scenario 5: Available Spaces Query
+  _Designed by: Laura Daniela Arias Flórez_
+
+  - **ID:** 5
+  
+  - **Event description:** The user is creating a new event and knows thy can request available spaces suggestions, however, they lose internet connection.
+
+  - **System response:** The space suggestion button is disabled, and the user is informed through the app’s screen that internet is needed do make use of that space suggestion feature.
+
+  - **Possible Anti-patterns:** #3 Non-informative message, #8 Unclear behavior
+
+  - **Caching and retrieving strategy:** N/A
+
+  - **Storage type:** N/A
+
+  - **Stored data type:** N/A
+
+
 ## Scenario 6: Offline Events Creation
   _Designed by: David Santiago Ortiz Almanza_
 
