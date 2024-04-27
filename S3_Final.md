@@ -278,11 +278,7 @@ In our application, implementing local storage strategies is crucial for enhanci
 2. **Reliability:** Users can rely on the app to function effectively even when they are offline, which is crucial for mobile applications where constant connectivity cannot be guaranteed.
 3. **Data Integrity:** By syncing data whenever the internet connection is available, we ensure that the user's information remains up-to-date across all devices.
 
-#### **Challenges Addressed:**
-- **Eventual Connectivity:** This strategy is part of our broader eventual connectivity approach, where the app continues to provide functionality during intermittent network availability.
-- **User Expectation:** Meeting user expectations for constant access to their information, regardless of their internet connection status.
 
-This local storage strategy not only ensures operational resilience but also significantly enhances user satisfaction by providing uninterrupted access to key features of the application.
 
 **Related:** [Flutter#88](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/88) - [Flutter#104](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/104) - [Flutter#105](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/105)
 
