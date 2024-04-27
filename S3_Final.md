@@ -41,6 +41,8 @@ https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/7e9d607a-3311-47
 
 - ### Connectivity status
 
+This feature checks and displays the internet connection status of the device. Users can see whether they are connected to the internet . This is particularly useful in a mobile application where connectivity may frequently change due to location or network shifts.
+
 **Related:** [Flutter#121](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/121) 
 
 https://github.com/ISIS3510-202410-Team-13/Flutter/assets/78111224/da1154ba-67cb-4a2f-8059-30b0fd8b2bdf
@@ -49,6 +51,8 @@ https://github.com/ISIS3510-202410-Team-13/Flutter/assets/78111224/da1154ba-67cb
 
 - ### Functional Search Bars 
 
+This feature implements functional search bars across friends and groups sections of the application, allowing users to perform quick and efficient searches. These search bars are capable of filtering results in real-time based on the entered text, improving the navigation and accessibility of information.
+
 **Related:** [Flutter#82](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/82) 
 
 https://github.com/ISIS3510-202410-Team-13/Flutter/assets/78111224/f2b92da5-f3dd-4340-b58c-4f48d7a90b56
@@ -56,6 +60,8 @@ https://github.com/ISIS3510-202410-Team-13/Flutter/assets/78111224/f2b92da5-f3dd
 
 
 - ### User sign-up and sign-in w/ credentials
+
+This functionality allows users to sign up and log in using credentials such as email and password. This ensures that access to the application is secure and user information remains private and safe. Additionally, it facilitates the customization and storage of user data.
 
 **Related:** [Flutter#103](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/103) 
 
@@ -69,6 +75,9 @@ https://github.com/ISIS3510-202410-Team-13/Flutter/assets/68788933/2e1fae5b-775d
 
 
 - ### Create/renderize personal events
+
+This functionality enables users to create personal events that can be visualized on the calendar [age.Users can manage their events by setting details such as date, time, and description, making it easier to organize their activities and commitments.
+
 
 **Related:** [Flutter#97](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/97) -  [Flutter#106](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/106) 
 
