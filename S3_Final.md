@@ -229,6 +229,22 @@ _Developed by: Juan Sebastian Urrea Lopez_
 
 - ## Create New Event
 
+  _Designed by: David Santiago Ortiz Almanza_
+
+  - **ID:** 4
+  
+  - **Event description:** The user creates an important event that must remember in its calendar however its in a place without internet connection.
+
+  - **System response:** The event is saved locally and shown within the application. Once the internet connection is restored, the application checks locally for events that require synchronization and attempts to synchronize each one with the server.
+
+  - **Possible Anti-patterns:** #4 Lost Content, #9 Unexpected Result from Background Process.
+
+  - **Caching and retrieving strategy:** Generic Fallback.
+
+  - **Storage type:** Hive.
+
+  - **Stored data type:** Key Value Pair (<string, Event>)
+
 - ## Connectivity Status
 
 # Local Storage Strategies
