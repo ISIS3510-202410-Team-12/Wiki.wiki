@@ -62,8 +62,12 @@ The actions of filtering friends and groups showed increased frame times and occ
 
 The performance analysis identified key areas where the application can be optimized to enhance user experience. The initial login process, while resource-intensive, stabilizes quickly and efficiently. However, event creation and the recommendation tool for places present opportunities for optimization due to their high computational demands. Additionally, filtering friends and groups, combined with the presence of oversized images, further impacts performance. Addressing these issues through optimization strategies will result in a more responsive and user-friendly application. Implementing these changes will not only improve performance but also increase user satisfaction and engagement.
 
-![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/c3184f57-3d05-4400-89e0-54afd8fe23ae)
-![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/e935beb8-6c52-48e4-adfe-4a5597aab4f2)
+### Oversized Images Analysis
+
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/c3184f57-3d05-4400-89e0-54afd8fe23ae" width="325">
+<img src="https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/e935beb8-6c52-48e4-adfe-4a5597aab4f2" width="325">
+
+We observe issues with GPU rendering upon entering the calendar and home section. Specifically, the most significant problem occurs when attempting to render the main image of the view. Upon entering the detail and using the profiling tool that highlights and flips images occupying substantial space, we can see that this main image is indeed causing the issue. This could be resolved by reducing the resolution of the image, as its size ensures that the reduction in quality will not be noticeable. This adjustment would decrease the load on the GPU and enhance the overall performance.
 
 ## Overdrawing Analysis
 
