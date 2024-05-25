@@ -47,7 +47,23 @@ UniSchedule's value proposition lies in its ability to simplify schedule managem
 
 https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/f4e8861f-37ad-4c89-ba34-8c011212303f
 
+### Login Process
 
+During the initial login process, a notable increase in frame time was observed, particularly in the UI thread. This surge is attributed to the heavy computations and data loading necessary for authentication and setting up the user environment. The UI thread experienced significant activity as it processed the login credentials and initialized the user's session. Despite the initial spike, the system demonstrated efficient handling of these tasks, stabilizing quickly. This indicates that while the login process is resource-intensive, the current implementation manages it effectively without prolonged performance degradation.
+
+### Event Creation and Recommendation Tool
+
+When creating events, another significant rise in frame time was recorded. The increased activity in the UI thread during this period is aligned with the complexity of rendering new event forms and updating the calendar view. The recommendation tool for places also caused noticeable spikes in frame time. This tool performs intensive computations to filter and suggest suitable locations, resulting in temporary performance hits. These spikes, although momentary, highlight the computational demands of the recommendation algorithm and suggest that optimization in this area could lead to a smoother user experience.
+
+### Filtering Friends and Groups
+
+The actions of filtering friends and groups showed increased frame times and occasional jank, indicating that these operations are adding substantial load to the system. The analysis revealed that this was further exacerbated by oversized images in the home and calendar tabs, which significantly added to the rendering load. These oversized images caused additional strain on the UI thread, leading to frame drops and an overall decrease in responsiveness. Optimizing image sizes and implementing better image loading strategies could mitigate these issues and improve the performance during filtering operations.
+
+
+The performance analysis identified key areas where the application can be optimized to enhance user experience. The initial login process, while resource-intensive, stabilizes quickly and efficiently. However, event creation and the recommendation tool for places present opportunities for optimization due to their high computational demands. Additionally, filtering friends and groups, combined with the presence of oversized images, further impacts performance. Addressing these issues through optimization strategies will result in a more responsive and user-friendly application. Implementing these changes will not only improve performance but also increase user satisfaction and engagement.
+
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/c3184f57-3d05-4400-89e0-54afd8fe23ae)
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/e935beb8-6c52-48e4-adfe-4a5597aab4f2)
 
 ## Overdrawing Analysis
 
