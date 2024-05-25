@@ -92,7 +92,7 @@ During the initial login process, a significant number of instances were created
 
 ### Event Creation and Recommendation Tool
 
-Creating events and using the recommendation tool for places also resulted in notable memory usage spikes. Classes such as `_$GroupModelImpl` and `_$FriendModelImpl`, which are involved in managing event data and recommendations, showed increased instances and memory allocation. The memory data indicates that these objects are predominantly allocated in the new space, with minimal promotion to the old space, suggesting efficient short-term memory usage. Nevertheless, the high instance counts and sizes highlight potential areas for optimization. For example, refactoring these classes to reduce object creation overhead or employing object pooling techniques could significantly enhance memory efficiency.
+Creating events and using the recommendation tool for places also resulted in notable memory usage spikes. Classes such as `_$GroupModel` and `_$FriendModel`, which are involved in managing event data and recommendations, showed increased instances and memory allocation. The memory data indicates that these objects are predominantly allocated in the new space, with minimal promotion to the old space, suggesting efficient short-term memory usage. Nevertheless, the high instance counts and sizes highlight potential areas for optimization. For example, refactoring these classes to reduce object creation overhead or employing object pooling techniques could significantly enhance memory efficiency.
 
 ### Filtering Friends and Groups
 
