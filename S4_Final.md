@@ -69,6 +69,13 @@ The performance analysis identified key areas where the application can be optim
 
 https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/e7fffceb-481b-456f-91c1-ebc92a986601
 
+
+In the "UniSchedule" app, it was observed that there is no overdraw as the Android debug tool paints everything blue, except during interactions external to the application such as when the keyboard is deployed for typing.
+
+Regarding repainting, generally, the app does not exhibit excessive repainting. However, in sections where text fields are written into or when the date and time of an event are changed, some repainting of those sections occurs. The most significant problem was detected during the creation of events when adding participants and labels, as it caused repainting of a large portion of the event creation form.
+
+This minimal overdraw indicates efficient UI layering and resource usage, a positive aspect for the "UniSchedule" app. On the other hand, the repainting observed in specific interactions could impact user experience and performance. The excessive repainting during event creation suggests potential inefficiencies in how state changes are managed within the form. Optimizing these interactions could improve the overall performance and responsiveness of the application.
+
 ## Memory Management Analysis
 
 
