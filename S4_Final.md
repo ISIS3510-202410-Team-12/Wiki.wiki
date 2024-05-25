@@ -41,6 +41,13 @@ UniSchedule enhances user experience by providing clear communication about conn
 UniSchedule's value proposition lies in its ability to simplify schedule management, enhance productivity, ensure security, provide reliable offline functionality, continuously improve through feedback, generate sustainable revenue, deliver personalized recommendations, and maintain clear communication. By addressing the key pain points of university students and offering a comprehensive, reliable, and user-friendly solution, UniSchedule positions itself as an essential tool for effective time management and coordination. This holistic approach not only meets the immediate needs of users but also fosters long-term engagement and trust in the app.
 
 # Micro-Optimization Strategies
+
+
+https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/e7fffceb-481b-456f-91c1-ebc92a986601
+
+
+
+
 # Features Delivered
 ## Sprint 2
 
