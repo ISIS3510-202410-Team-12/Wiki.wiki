@@ -44,6 +44,11 @@ UniSchedule's value proposition lies in its ability to simplify schedule managem
 
 ## GPU Rendering Analysis
 
+
+https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/f4e8861f-37ad-4c89-ba34-8c011212303f
+
+
+
 ## Overdrawing Analysis
 
 https://github.com/ISIS3510-202410-Team-13/Wiki/assets/69651671/e7fffceb-481b-456f-91c1-ebc92a986601
