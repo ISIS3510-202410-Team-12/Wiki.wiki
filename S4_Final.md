@@ -83,6 +83,28 @@ This minimal overdraw indicates efficient UI layering and resource usage, a posi
 ## Memory Management Analysis
 
 
+https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/a277cdf8-7f85-4270-bda2-e681afb7c497
+
+
+### Login Process
+
+During the initial login process, a significant number of instances were created, particularly for classes related to UI rendering and data handling. Notably, the `Frame` and `_Node` classes exhibited high instance counts and memory usage, which is expected due to the intensive operations required for setting up the user interface and loading user data. Despite the temporary increase in memory usage, these instances were effectively managed, with a substantial portion allocated in the new space, indicating efficient garbage collection. However, there were isolated instances of memory leaks associated with the `Frame` class that need addressing to prevent long-term performance degradation.
+
+### Event Creation and Recommendation Tool
+
+Creating events and using the recommendation tool for places also resulted in notable memory usage spikes. Classes such as `_$GroupModelImpl` and `_$FriendModelImpl`, which are involved in managing event data and recommendations, showed increased instances and memory allocation. The memory data indicates that these objects are predominantly allocated in the new space, with minimal promotion to the old space, suggesting efficient short-term memory usage. Nevertheless, the high instance counts and sizes highlight potential areas for optimization. For example, refactoring these classes to reduce object creation overhead or employing object pooling techniques could significantly enhance memory efficiency.
+
+### Filtering Friends and Groups
+
+Filtering friends and groups revealed increased memory allocation, particularly for classes handling UI components and data models. The `EqualUnmodifiableListView` class showed a significant number of instances, reflecting the demand for managing filtered lists. Additionally, memory fragmentation issues were detected, leading to increased garbage collection overhead. To mitigate this, implementing more efficient data structures and algorithms for filtering operations is recommended. This will not only reduce memory usage but also enhance the application's responsiveness during intensive filtering tasks.
+
+
+
+
+![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/c99a095c-be25-4881-a8a6-d499358eb6c6)
+
+Overall, the memory management analysis identified key areas for optimization to improve the application's performance and stability. While the initial login process and short-term memory usage during event creation and recommendations are managed efficiently, there are opportunities to optimize object creation and reuse. Addressing memory leaks, optimizing data structures for filtering operations, and reducing memory fragmentation will further enhance the application's responsiveness and user experience. Implementing these optimizations will lead to better memory management, reduced latency, and increased user satisfaction.
+
 # Features Delivered
 ## Sprint 2
 
