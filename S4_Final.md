@@ -522,5 +522,22 @@ https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/f84f785b-c971-4a
 # Ethics Video
 # Sprint 4 Contributions
 ## David Santiago Ortiz
+
+- Add New Group View - [Flutter#134](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/134)
+- Implement Background Thread for External Notifications - [Flutter#142](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/142)
+- Implement Group Creation Feature - [Flutter#148](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/148)
+- Enhance Group Creation with ECs - [Flutter#151](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/151)
+
 ## Juan Esteban Cuéllar
+
+- Implement Notification View with Custom Widgets - [Flutter#133](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/133)
+- Add Local Storage for Notifications - [Flutter#144](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/144)
+- Improve Connectivity Handling in Notifications View - [Flutter#146](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/146)
+- Implement Image Caching for Notifications - [Flutter#149](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/149)
+
 ## Juan Sebastian Urrea
+
+- Develop Place Recommendation Analytics - [Flutter#130](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/130)
+- Create Chat View Interface - [Flutter#152](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/152)
+- Implement Chat Features (Send and Receive Messages) - [Flutter#153](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/153)
+- Enhance Chat with Connectivity, Local Storage, and Caching - [Flutter#154](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/154)
