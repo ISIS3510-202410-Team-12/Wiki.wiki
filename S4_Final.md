@@ -190,16 +190,15 @@ https://github.com/ISIS3510-202410-Team-13/Flutter/assets/78111224/5c9c736f-f905
 
 1. **Group Creation**
 
-lineas
-
+This functionality allows users to create groups by specifying details such as the group name, members, and a representative color. This makes it easier to organize activities and commitments, as users can effectively visualize and manage their groups on the calendar.
 
 **Related:** [Flutter#148](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/148)
 
 https://github.com/ISIS3510-202410-Team-13/Flutter/assets/69651671/7ae3d425-a2ed-47f3-ae5d-1c6d9fedae1a
 
-2. **Notification broadcasting**
+2. **Notification broadcasting** 
 
-lineas
+This functionality enables users to receive notifications about external events such as updates and news of the Unischedule App. This feature keeps users informed and connected with the latest developments relevant to their interests and activities.
 
 **Related:** [Flutter#142](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/142)
 
