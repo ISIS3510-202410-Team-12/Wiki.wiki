@@ -264,10 +264,7 @@ The caching strategy we implemented involves storing images in notifications to 
 
 * **Offline Support**: Cached images are available when the device is offline, ensuring that the notifications view remains functional and visually complete.
 
-#### **Advantages of This Approach:**
-1. **Performance**: Significantly improves image loading times by fetching images from the local cache instead of the network.
-2. **User Experience**: Provides a seamless experience with fast-loading images, even in offline mode.
-3. **Efficiency**: Reduces network calls, thereby saving bandwidth and improving the app’s responsiveness.
+
 
 **Related:** [Flutter#149](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/149)
 
