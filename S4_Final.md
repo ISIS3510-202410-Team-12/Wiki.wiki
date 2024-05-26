@@ -260,7 +260,7 @@ Our eventual connectivity strategies in Sprint 4 include several key components 
 
 * **Notification Handling**: When the device is offline, a special connectivity notification is displayed at the top of the notification list, informing the user about the lack of internet connection and its potential impact on missing new notifications. This is implemented through the `ConnectivityNotification` class and integrated within the notifications view.
 
-* **Chat Handling**: When the device is offline, a special connectivity notification is displayed at the top of the Chat list, informing the user about the lack of internet connection and its potential impact on missing new messages. This is implemented through the `ConnectivityNotification` class and integrated within the Chat view.
+* **Chat Handling**: When the device is offline, a special connectivity notification is displayed at the top of the Chat list, informing the user about the lack of internet connection and its potential impact on missing new messages. 
 
 * **Group Creation**: In the group creation functionality, we now preemptively check the internet connection before allowing the user to proceed with creating a group. If there is no internet connection, the option to create a group is disabled. Additionally, the button undergoes a visual transformation—changing its color and text—to clearly indicate to the user that group creation requires an internet connection. This preemptive check is crucial as creating a group involves multiple database operations that could impact several users, thereby necessitating reliable connectivity to ensure data consistency and prevent potential conflicts.
 
