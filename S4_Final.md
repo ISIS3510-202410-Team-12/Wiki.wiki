@@ -260,7 +260,7 @@ Our eventual connectivity strategies in Sprint 4 include several key components 
 
 * **Notification Handling**: When the device is offline, a special connectivity notification is displayed at the top of the notification list, informing the user about the lack of internet connection and its potential impact on missing new notifications. This is implemented through the `ConnectivityNotification` class and integrated within the notifications view.
 
-* **Chat Handling**: When the device is offline, a special connectivity notification is displayed at the top of the Chat list, informing the user about the lack of internet connection and its potential impact on missing new messages. 
+* **Chat Handling**: When the device is offline, a special connectivity notification is displayed at the top of the Chat list, informing the user about the lack of internet connection and its potential impact on missing new messages. Unsent messages are saved in a queue and will be sent as soon as internet connection becomes available again.
 
 * **Group Creation**: In the group creation functionality, we now preemptively check the internet connection before allowing the user to proceed with creating a group. If there is no internet connection, the option to create a group is disabled. Additionally, the button undergoes a visual transformation—changing its color and text—to clearly indicate to the user that group creation requires an internet connection. This preemptive check is crucial as creating a group involves multiple database operations that could impact several users, thereby necessitating reliable connectivity to ensure data consistency and prevent potential conflicts.
 
@@ -284,7 +284,7 @@ In our application, implementing local storage strategies is crucial for enhanci
 
 * **Notifications**: Notifications are stored locally using Hive. This allows users to access their notifications offline. When the device regains connectivity, any new notifications are synchronized and displayed.
 
-* **Chat**: Chats are stored locally using Hive. The chat messages, participants information and last typed text are included in the Hive Box. This allows users to read their chats offline. Users can not send new messages while offline, but are promptly notified as soon as connectivity comes back and all the new data is fetched from the database.
+* **Chat**: Chats are stored locally using Hive. The chat messages, participants information and last typed text are included in the Hive Box. This allows users to read their chats offline. Users can send new messages while offline, which are promptly notified as soon as connectivity comes back and all the new data is updated in the database.
 
 * **Efficiency and Performance**: Accessing data from local storage is significantly faster than fetching it over the internet. This leads to quicker load times and a smoother user experience.
 
