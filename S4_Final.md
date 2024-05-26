@@ -1,3 +1,52 @@
+# Table of Contents
+
+1. [UniSchedule Value Proposition](#unischedule-value-proposition)
+    - [Problem Addressed](#problem-addressed)
+    - [Simplifying Complex Schedule Coordination](#simplifying-complex-schedule-coordination)
+    - [Enhancing Productivity and Time Management](#enhancing-productivity-and-time-management)
+    - [Ensuring Security and Privacy](#ensuring-security-and-privacy)
+    - [Providing Reliable Offline Functionality](#providing-reliable-offline-functionality)
+    - [Enabling Continuous Improvement through Feedback](#enabling-continuous-improvement-through-feedback)
+    - [Generating Sustainable Revenue](#generating-sustainable-revenue)
+    - [Delivering Personalized Recommendations](#delivering-personalized-recommendations)
+    - [Ensuring Clear Communication and User Awareness](#ensuring-clear-communication-and-user-awareness)
+    - [The App you were waiting for!](#the-app-you-were-waiting-for)
+
+2. [Micro-Optimization Strategies](#micro-optimization-strategies)
+    - [GPU Rendering Analysis](#gpu-rendering-analysis)
+        - [Login Process](#login-process)
+        - [Event Creation and Recommendation Tool](#event-creation-and-recommendation-tool)
+        - [Filtering Friends and Groups](#filtering-friends-and-groups)
+        - [Oversized Images Analysis](#oversized-images-analysis)
+    - [Overdrawing Analysis](#overdrawing-analysis)
+    - [Memory Management Analysis](#memory-management-analysis)
+        - [Login Process](#login-process-1)
+        - [Event Creation and Recommendation Tool](#event-creation-and-recommendation-tool-1)
+        - [Filtering Friends and Groups](#filtering-friends-and-groups-1)
+
+3. [Features Delivered](#features-delivered)
+    - [Sprint 2](#sprint-2)
+    - [Sprint 3](#sprint-3)
+    - [Sprint 4](#sprint-4)
+
+4. [Business Questions (BQs)](#business-questions-bqs)
+    - [Type 1: Crashlytics and Telemetry](#type-1-crashlytics-and-telemetry)
+    - [Type 2: User Experience](#type-2-user-experience)
+    - [Type 3: Feature Usage](#type-3-feature-usage)
+    - [Type 4: Monetization](#type-4-monetization)
+    - [Type 5: Cross-category](#type-5-cross-category)
+
+5. [Implemented Eventual Connectivity Strategies](#implemented-eventual-connectivity-strategies)
+6. [Implemented Local Storage Strategies](#implemented-local-storage-strategies)
+7. [Implemented Multithreading Strategies](#implemented-multithreading-strategies)
+8. [Implemented Caching Strategies](#implemented-caching-strategies)
+9. [Ethics Video](#ethics-video)
+10. [Sprint 4 Contributions](#sprint-4-contributions)
+    - [David Santiago Ortiz](#david-santiago-ortiz)
+    - [Juan Esteban Cuéllar](#juan-esteban-cu%C3%A9llar)
+    - [Juan Sebastian Urrea](#juan-sebastian-urrea)
+
+
 # UniSchedule Value Proposition
 
 ## Problem Addressed
