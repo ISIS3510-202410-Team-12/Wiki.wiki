@@ -36,14 +36,13 @@ By leveraging smart algorithms and data from the AvailableSpaces service, UniSch
 
 UniSchedule enhances user experience by providing clear communication about connectivity status and feature availability. Real-time indicators and notifications keep users informed about their internet connection status and any impact on app functionality, preventing confusion and ensuring transparency.
 
-## The App you were waiting for...
+## The App you were waiting for!
 
 UniSchedule's value proposition lies in its ability to simplify schedule management, enhance productivity, ensure security, provide reliable offline functionality, continuously improve through feedback, generate sustainable revenue, deliver personalized recommendations, and maintain clear communication. By addressing the key pain points of university students and offering a comprehensive, reliable, and user-friendly solution, UniSchedule positions itself as an essential tool for effective time management and coordination. This holistic approach not only meets the immediate needs of users but also fosters long-term engagement and trust in the app.
 
 # Micro-Optimization Strategies
 
 ## GPU Rendering Analysis
-
 
 https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/f4e8861f-37ad-4c89-ba34-8c011212303f
 
@@ -99,13 +98,12 @@ Creating events and using the recommendation tool for places also resulted in no
 Filtering friends and groups revealed increased memory allocation, particularly for classes handling UI components and data models. The `EqualUnmodifiableListView` class showed a significant number of instances, reflecting the demand for managing filtered lists. Additionally, memory fragmentation issues were detected, leading to increased garbage collection overhead. To mitigate this, implementing more efficient data structures and algorithms for filtering operations is recommended. This will not only reduce memory usage but also enhance the application's responsiveness during intensive filtering tasks.
 
 
-
-
 ![image](https://github.com/ISIS3510-202410-Team-13/Wiki/assets/78111224/c99a095c-be25-4881-a8a6-d499358eb6c6)
 
 Overall, the memory management analysis identified key areas for optimization to improve the application's performance and stability. While the initial login process and short-term memory usage during event creation and recommendations are managed efficiently, there are opportunities to optimize object creation and reuse. Addressing memory leaks, optimizing data structures for filtering operations, and reducing memory fragmentation will further enhance the application's responsiveness and user experience. Implementing these optimizations will lead to better memory management, reduced latency, and increased user satisfaction.
 
 # Features Delivered
+
 ## Sprint 2
 
 1. **Biometrical Authentication**
@@ -203,6 +201,12 @@ This functionality enables users to receive notifications about external events 
 **Related:** [Flutter#142](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/142) - [Flutter#133](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/133)
 
 https://github.com/ISIS3510-202410-Team-13/Flutter/assets/69651671/c2c3ce6c-da7c-464f-925e-c8df901bb2bc
+
+3. **Peer-to-peer Chat**
+
+This new feature enables seamless communication between users within the UniSchedule app. Users can exchange messages in real-time, facilitating instant communication and quick decision-making. Leveraging Firebase Firestore integration, chat messages are securely stored, ensuring reliability and data integrity.
+
+**Related** [Flutter#152](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/152) - [Flutter#153](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/153) - [Flutter#154](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/154)
 
 # Business Questions (BQs)
 ## Sprint 2
