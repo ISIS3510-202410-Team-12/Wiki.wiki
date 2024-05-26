@@ -269,12 +269,13 @@ Our eventual connectivity strategies in Sprint 4 include several key components 
 * **Local Storage for Chats**: Chats information is stored in local storage using Hive. This ensures that users can access their messages even when offline. New messages received while offline are saved locally and displayed the next time the app is opened.
 
 
-**Related:** [Flutter#146](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/146) - [Flutter#151](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/151)
+**Related:** [Flutter#146](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/146) - [Flutter#151](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/151) - [Flutter#154](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/154)
 
 https://github.com/ISIS3510-202410-Team-13/Flutter/assets/78111224/80f069dc-5aca-4f5e-84f0-47fd6575697c
 
 https://github.com/ISIS3510-202410-Team-13/Flutter/assets/69651671/647d0867-fd2b-4680-a1f1-8280d63158f8
 
+https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/c90d915a-1aa9-4490-8ecc-bad79bb1e7c7
 
 # Implemented Local Storage Strategies
 
@@ -295,9 +296,11 @@ In our application, implementing local storage strategies is crucial for enhanci
 2. **Reliability**: Users can rely on the app to function effectively even when they are offline, which is crucial for mobile applications where constant connectivity cannot be guaranteed.
 3. **Data Integrity**: By syncing data whenever the internet connection is available, we ensure that the user's information remains up-to-date across all devices.
 
-**Related:** [Flutter#144](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/144) 
+**Related:** [Flutter#144](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/144) - [Flutter#154](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/154)
 
 https://github.com/ISIS3510-202410-Team-13/Flutter/assets/78111224/b97ca199-e98b-45f5-b397-804de19dcdf4
+
+https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/9d984c5f-c463-46ca-bcbc-dcc403104160
 
 # Implemented Multithreading Strategies
 
@@ -305,7 +308,7 @@ https://github.com/ISIS3510-202410-Team-13/Flutter/assets/78111224/b97ca199-e98b
 
 In this Sprint, we further enhanced our multi-threading approach by introducing a dedicated "Background Thread" for various services within our application. This thread continuously monitors external events, ensuring immediate interaction within the app without disrupting ongoing user activities. A key implementation includes a background thread that remains vigilant for external notifications, such as the launch of new features. When such events occur, the application is promptly notified, allowing for seamless communication to the user. Likewise, our Chat features use Streams to update themselves based on changes detected in Firestore documents automatically. This strategy ensures that our application can handle these events efficiently without blocking the main thread, thus maintaining a smooth and responsive user experience.
 
-Related: [Flutter#142](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/142) 
+Related: [Flutter#142](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/142) - [Flutter#154](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/154)
 
 https://github.com/ISIS3510-202410-Team-13/Flutter/assets/69651671/c2c3ce6c-da7c-464f-925e-c8df901bb2bc
 
@@ -324,7 +327,7 @@ The caching strategy we implemented in Sprint 4 involves storing images and text
 
 * **Cache typed text in Chat**: To enhance UX, we cache the text typed by the user on each different chat it has. This way, even if the app closes unexpectedly or the user loses connectivity, it can stay calmed knowing that the app will remember its message the next time it opens the app.
 
-**Related:** [Flutter#149](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/149)
+**Related:** [Flutter#149](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/149) - [Flutter#154](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/154)
 
 
 https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/f84f785b-c971-4a4c-890b-8996eef082fa
