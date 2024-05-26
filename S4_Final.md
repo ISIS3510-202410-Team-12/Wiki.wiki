@@ -215,7 +215,9 @@ This new feature enables seamless communication between users within the UniSche
 
 # Implemented Eventual Connectivity Strategies
 
-Our eventual connectivity strategies includes several key components to ensure a seamless user experience, even in offline scenarios:
+> Check out the strategies we implemented in previous sprints [here](https://github.com/ISIS3510-202410-Team-13/Wiki/wiki/S3_Final#eventual-connectivity-scenarios)!
+
+Our eventual connectivity strategies in Sprint 4 include several key components to ensure a seamless user experience, even in offline scenarios:
 
 * **Notification Handling**: When the device is offline, a special connectivity notification is displayed at the top of the notification list, informing the user about the lack of internet connection and its potential impact on missing new notifications. This is implemented through the `ConnectivityNotification` class and integrated within the notifications view.
 
@@ -232,7 +234,9 @@ https://github.com/ISIS3510-202410-Team-13/Flutter/assets/69651671/647d0867-fd2b
 
 # Implemented Local Storage Strategies
 
-In our application, implementing local storage strategies is crucial for enhancing offline functionality and providing a seamless user experience, even in the absence of an internet connection. Here’s a detailed breakdown of our local storage implementation:
+> Check out the strategies we implemented in previous sprints [here](https://github.com/ISIS3510-202410-Team-13/Wiki/wiki/S3_Final#implemented-local-storage-strategies)!
+
+In our application, implementing local storage strategies is crucial for enhancing offline functionality and providing a seamless user experience, even in the absence of an internet connection. Here’s a detailed breakdown of our local storage implementation for Sprint 4:
 
 * **Notifications**: Notifications are stored locally using Hive. This allows users to access their notifications offline. When the device regains connectivity, any new notifications are synchronized and displayed.
 
@@ -251,7 +255,9 @@ https://github.com/ISIS3510-202410-Team-13/Flutter/assets/78111224/b97ca199-e98b
 
 # Implemented Multithreading Strategies
 
-In this sprint, we further enhanced our multi-threading approach by introducing a dedicated "Background Thread" for various services within our application. This thread continuously monitors external events, ensuring immediate interaction within the app without disrupting ongoing user activities. A key implementation includes a background thread that remains vigilant for external notifications, such as the launch of new features. When such events occur, the application is promptly notified, allowing for seamless communication to the user. This strategy ensures that our application can handle these notifications efficiently without blocking the main thread, thus maintaining a smooth and responsive user experience.
+> Check out the strategies we implemented in previous sprints [here](https://github.com/ISIS3510-202410-Team-13/Wiki/wiki/S3_Final#implemented-multi-threading-strategy)!
+
+In this Sprint, we further enhanced our multi-threading approach by introducing a dedicated "Background Thread" for various services within our application. This thread continuously monitors external events, ensuring immediate interaction within the app without disrupting ongoing user activities. A key implementation includes a background thread that remains vigilant for external notifications, such as the launch of new features. When such events occur, the application is promptly notified, allowing for seamless communication to the user. This strategy ensures that our application can handle these notifications efficiently without blocking the main thread, thus maintaining a smooth and responsive user experience.
 
 Related: [Flutter#142](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/142) 
 
@@ -260,7 +266,9 @@ https://github.com/ISIS3510-202410-Team-13/Flutter/assets/69651671/c2c3ce6c-da7c
 
 # Implemented Caching Strategies
 
-The caching strategy we implemented involves storing images in notifications to enhance application performance and support eventual connectivity. Here’s a detailed breakdown:
+> Check out the strategies we implemented in previous sprints [here](https://github.com/ISIS3510-202410-Team-13/Wiki/wiki/S3_Final#implemented-caching-strategies)!
+
+The caching strategy we implemented in Sprint 4 involves storing images in notifications to enhance application performance and support eventual connectivity. Here’s a detailed breakdown:
 
 * **Image Caching**: We integrated the `cached_network_image` package to cache images used in notifications. This ensures that images are loaded quickly and are available even when the device is offline.
   
