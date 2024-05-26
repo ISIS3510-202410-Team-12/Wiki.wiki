@@ -198,12 +198,16 @@ Our eventual connectivity strategies includes several key components to ensure a
 
 * **Notification Handling**: When the device is offline, a special connectivity notification is displayed at the top of the notification list, informing the user about the lack of internet connection and its potential impact on missing new notifications. This is implemented through the `ConnectivityNotification` class and integrated within the notifications view.
 
+* **Group Creation**: In the group creation functionality, we now preemptively check the internet connection before allowing the user to proceed with creating a group. If there is no internet connection, the option to create a group is disabled. Additionally, the button undergoes a visual transformation—changing its color and text—to clearly indicate to the user that group creation requires an internet connection. This preemptive check is crucial as creating a group involves multiple database operations that could impact several users, thereby necessitating reliable connectivity to ensure data consistency and prevent potential conflicts.
+
 * **Local Storage for Notifications**: Notifications are stored in local storage using Hive. This ensures that users can access their notifications even when offline. New notifications received while offline are saved locally and displayed the next time the app is opened.
 
-**Related:** [Flutter#146](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/146) 
-
+**Related:** [Flutter#146](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/146), [Flutter#151](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/151)
 
 https://github.com/ISIS3510-202410-Team-13/Flutter/assets/78111224/80f069dc-5aca-4f5e-84f0-47fd6575697c
+
+https://github.com/ISIS3510-202410-Team-13/Flutter/assets/69651671/647d0867-fd2b-4680-a1f1-8280d63158f8
+
 
 # Implemented Local Storage Strategies
 
@@ -225,6 +229,13 @@ In our application, implementing local storage strategies is crucial for enhanci
 https://github.com/ISIS3510-202410-Team-13/Flutter/assets/78111224/b97ca199-e98b-45f5-b397-804de19dcdf4
 
 # Implemented Multithreading Strategies
+
+In this sprint, we further enhanced our multi-threading approach by introducing a dedicated "Background Thread" for various services within our application. This thread continuously monitors external events, ensuring immediate interaction within the app without disrupting ongoing user activities. A key implementation includes a background thread that remains vigilant for external notifications, such as the launch of new features. When such events occur, the application is promptly notified, allowing for seamless communication to the user. This strategy ensures that our application can handle these notifications efficiently without blocking the main thread, thus maintaining a smooth and responsive user experience.
+
+Related: [Flutter#142](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/142) 
+
+https://github.com/ISIS3510-202410-Team-13/Flutter/assets/69651671/c2c3ce6c-da7c-464f-925e-c8df901bb2bc
+
 
 # Implemented Caching Strategies
 
