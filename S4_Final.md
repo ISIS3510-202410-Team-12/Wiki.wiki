@@ -216,41 +216,227 @@ https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/2c588a1f-3e14-46
 
 > We mark with * the BQs that we classified as Type 5, which means that they can belong to more than one category.
 
-## Type 1 (Crashlytics and Telemetry)
+## Type 1: Crashlytics and Telemetry
 
-- (Sprint 2) **BQ 1.1**: What are the most reported bugs in UniSchedule?
-- (Sprint 3) **BQ 1.2**: Which manufacturers report the most amount of bugs?
-- (Sprint 3) **BQ 1.3**: Which Operative Systems report the most amount of bugs?
-- (Sprint 3) **BQ 1.4**: Which device models report the most amount of bugs?
-- (Sprint 4) **BQ 1.5**: Which versions of UniSchedule app report the most bugs?
-- (Sprint 4) **BQ 1.6**: What is the trend behind the amount of bugs reported during the last week?
+### BQ 1.1
+**Question**: What are the most reported bugs in UniSchedule?  
+**Relevance**: This question is essential for maintaining the quality and reliability of the app. By identifying the most frequently reported bugs, the development team can prioritize fixes that will have the most significant impact on user experience and satisfaction.  
+**Type Justification**: This question is categorized under Type 1 because it relies on crash reports and telemetry data to identify recurring issues within the app. Understanding these bugs allows for targeted improvements and a more stable application.  
+**Sprint Developed**: 2
 
-## Type 2 (User Experience)
+### BQ 1.2
+**Question**: Which manufacturers report the most amount of bugs?  
+**Relevance**: Knowing which device manufacturers are associated with the most bugs can help the development team focus on optimizing the app for those specific devices. This can lead to better performance and fewer issues for a significant portion of the user base.  
+**Type Justification**: This question falls under Type 1 as it uses telemetry data to analyze and identify patterns in bug reports based on device manufacturers. This data-driven approach helps in targeting the most problematic areas.  
+**Sprint Developed**: 3
 
-- (Sprint 2) **BQ 2.1**: Which university majors spend the most time per scheduled meeting? _* (Also Type 4)_
-- (Sprint 2) **BQ 2.2**: At which times and days of the week do users schedule the most meetings? _* (Also Type 4)_
-- (Sprint 2) **BQ 2.3**: Which user type scheduled the most amount of meetings in the last week?
-- (Sprint 2) **BQ 2.4**: Which university buildings ranked the best during last week meetings? _* (Also Type 4)_
-- (Sprint 2) **BQ 2.5**: What is the average availability score per building during the last week?
-- (Sprint 2) **BQ 2.6**: What is the distribution of user-provided ratings within the app?
-- (Sprint 3) **BQ 2.7**: What is the average satisfaction of each type of user?
-- (Sprint 3) **BQ 2.8**: How has the user satisfaction score changed over time?
-- (Sprint 3) **BQ 2.9**: How do users rate the place recommendations service?
-- (Sprint 4) **BQ 2.10**: Which on-campus buildings did users rate the best for available spaces? _* (Also Type 4)_
+### BQ 1.3
+**Question**: Which Operative Systems report the most amount of bugs?  
+**Relevance**: Identifying which operating systems report the most bugs can guide the development team to address OS-specific issues, ensuring better compatibility and performance across different platforms.  
+**Type Justification**: This is a Type 1 question because it leverages telemetry and crash report data to analyze the frequency and nature of bugs across different operating systems, facilitating targeted troubleshooting and enhancements.  
+**Sprint Developed**: 3
 
-## Type 3 (Feature Usage)
+### BQ 1.4
+**Question**: Which device models report the most amount of bugs?  
+**Relevance**: By pinpointing which device models experience the most bugs, the development team can prioritize testing and optimization for these devices, improving overall user experience and reducing frustration for a large user base.  
+**Type Justification**: This question is categorized under Type 1 as it focuses on analyzing telemetry data to understand bug reports based on specific device models, enabling more precise and effective improvements.  
+**Sprint Developed**: 3
 
-- (Sprint 3) **BQ 3.1**: Which cities do users log-in from the most? _* (Also Type 4)_
-- (Sprint 3) **BQ 3.2**: How many unique users have we reached so far? _* (Also Type 4)_
-- (Sprint 4) **BQ 3.3**: What is the average number of days that users have been using the app? _* (Also Type 4)_
-- (Sprint 4) **BQ 3.4**: How many user events have we captured within the app over time? _* (Also Type 4)_
+### BQ 1.5
+**Question**: Which versions of UniSchedule app report the most bugs?  
+**Relevance**: Understanding which app versions report the most bugs can help the development team identify and fix version-specific issues. This ensures that new releases are stable and previous issues are resolved.  
+**Type Justification**: This is a Type 1 question because it involves analyzing telemetry and crash report data across different app versions to track and address bugs, ensuring continuous improvement and stability.  
+**Sprint Developed**: 4
 
-## Type 4 (Monetization)
+### BQ 1.6
+**Question**: What is the trend behind the amount of bugs reported during the last week?  
+**Relevance**: Tracking the trend of bug reports over the last week helps in identifying new or escalating issues promptly, allowing for quick fixes and maintaining a high level of app performance and reliability.  
+**Type Justification**: This question is categorized under Type 1 as it relies on telemetry data to monitor and analyze the trend of bug reports, providing insights for timely interventions and quality assurance.  
+**Sprint Developed**: 4
 
-- (Sprint 2) **BQ 4.1**: How much time do users spent in UniSchedule per session? _* (Also Type 3)_
-- (Sprint 2) **BQ 4.2**: Which views do users spent the most time in? _* (Also Type 3)_
-- (Sprint 3) **BQ 4.3**: What is the trend behind the average duration per session in the last month? _* (Also Type 3)_
-- (Sprint 4) **BQ 4.4**: What is change in the distribution of visited pages within the last month? _* (Also Type 3)_
+## Type 2: User Experience
+
+### BQ 2.1
+**Question**: Which university majors spend the most time per scheduled meeting?  
+**Relevance**: This information can help tailor features and resources to specific majors, improving their user experience by understanding their unique needs and usage patterns.  
+**Type Justification**: This question is Type 2 because it focuses on user behavior to enhance their experience by providing insights that can be used to customize the app's functionality for different user groups.  
+**Sprint Developed**: 2
+
+### BQ 2.2
+**Question**: At which times and days of the week do users schedule the most meetings?  
+**Relevance**: Identifying peak times for meetings can help in optimizing app performance during these periods and ensuring that the app can handle high traffic efficiently.  
+**Type Justification**: This question falls under Type 2 as it aims to improve user experience by understanding and accommodating users' scheduling habits and preferences.  
+**Sprint Developed**: 2
+
+### BQ 2.3
+**Question**: Which user type scheduled the most amount of meetings in the last week?  
+**Relevance**: Knowing which user types are the most active helps in tailoring support and features to meet the needs of these users, enhancing their overall experience with the app.  
+**Type Justification**: This is a Type 2 question because it focuses on user engagement and behavior to improve the app's usability and satisfaction for different user types.  
+**Sprint Developed**: 2
+
+### BQ 2.4
+**Question**: Which university buildings ranked the best during last week meetings?  
+**Relevance**: Identifying top-ranked buildings can help in promoting these locations to other users and understanding what features or characteristics make them popular.  
+**Type Justification**: This question is Type 2 as it seeks to enhance user experience by leveraging feedback to highlight and replicate successful meeting locations.  
+**Sprint Developed**: 2
+
+### BQ 2.5
+**Question**: What is the average availability score per building during the last week?  
+**Relevance**: This helps in identifying buildings with high or low availability, allowing for better planning and allocation of resources to improve user experience.  
+**Type Justification**: This question is categorized under Type 2 because it focuses on user feedback and behavior to improve the functionality and accessibility of university buildings.  
+**Sprint Developed**: 2
+
+### BQ 2.6
+**Question**: What is the distribution of user-provided ratings within the app?  
+**Relevance**: Understanding how users rate different aspects of the app provides insights into areas that are performing well and those that need improvement.  
+**Type Justification**: This is a Type 2 question as it uses user feedback to enhance the overall experience by addressing concerns and improving high-rated features.  
+**Sprint Developed**: 2
+
+### BQ 2.7
+**Question**: What is the average satisfaction of each type of user?  
+**Relevance**: Knowing the average satisfaction levels of different user types helps in customizing the app to better meet their needs and increase overall satisfaction.  
+**Type Justification**: This question is Type 2 because it analyzes user feedback to improve the experience for different user demographics.  
+**Sprint Developed**: 3
+
+### BQ 2.8
+**Question**: How has the user satisfaction score changed over time?  
+**Relevance**: Tracking changes in user satisfaction over time helps in assessing the impact of updates and changes, guiding future improvements.  
+**Type Justification**: This question falls under Type 2 as it involves monitoring user feedback trends to continually enhance the app's user experience.  
+**Sprint Developed**: 3
+
+### BQ 2.9
+**Question**: How do users rate the place recommendations service?  
+**Relevance**: User ratings of the place recommendations service can guide enhancements to this feature, ensuring it meets user expectations and improves overall satisfaction.  
+**Type Justification**: This question is categorized under Type 2 because it focuses on user feedback regarding a specific feature to improve its usability and effectiveness.  
+**Sprint Developed**: 3
+
+### BQ 2.10
+**Question**: Which on-campus buildings did users rate the best for available spaces?  
+**Relevance**: This helps in identifying the best-rated buildings for available spaces, guiding other users and informing improvements to less-rated buildings.  
+**Type Justification**: This question is Type 2 because it leverages user feedback to enhance the overall user experience by promoting highly rated locations.  
+**Sprint Developed**: 4
+
+## Type 3: Feature Usage
+
+### BQ 3.1
+**Question**: Which cities do users log-in from the most?  
+**Relevance**: Understanding the geographic distribution of users helps in tailoring features, marketing efforts, and support to those regions, improving user satisfaction and engagement.  
+**Type Justification**: This is a Type 3 question because it analyzes feature usage based on user location, providing insights for targeted improvements and support.  
+**Sprint Developed**: 3
+
+### BQ 3.2
+**Question**: How many unique users have we reached so far?  
+**Relevance**: Knowing the number of unique users helps in understanding the app's reach and growth, informing marketing and development strategies.  
+**Type Justification**: This question falls under Type 3 as it focuses on metrics related to user engagement and reach, which are critical for evaluating the app's performance.  
+**Sprint Developed**: 3
+
+### BQ 3.3
+**Question**: What is the average number of days that users have been using the app?  
+**Relevance**: Understanding user retention helps in evaluating long-term engagement and identifying areas for improvement to keep users active.  
+**Type Justification**: This is a Type 3 question as it delves into usage duration metrics to assess and enhance user engagement over time.  
+**Sprint Developed**: 4
+
+### BQ 3.4
+**Question**: How many user events have we captured within the app over time?  
+**Relevance**: Tracking user events helps in understanding engagement and usage patterns, informing future development and feature enhancements.  
+**Type Justification**: This question is categorized under Type 3 as it focuses on the accumulation of usage data to evaluate and improve user engagement.  
+**Sprint Developed**
+
+: 4
+
+## Type 4: Monetization
+
+### BQ 4.1
+**Question**: How much time do users spend in UniSchedule per session?  
+**Relevance**: This helps in understanding user engagement, identifying opportunities to enhance session duration, and potentially increasing monetization through ads or premium features.  
+**Type Justification**: This is a Type 4 question because it relates to monetization by analyzing user engagement and session duration, which are key metrics for revenue generation.  
+**Sprint Developed**: 2
+
+### BQ 4.2
+**Question**: Which views do users spend the most time in?  
+**Relevance**: Identifying the most engaging views can guide feature improvements, content placement, and advertising strategies to maximize user interaction and monetization opportunities.  
+**Type Justification**: This question falls under Type 4 as it focuses on user engagement metrics that can inform monetization strategies and enhance feature usage.  
+**Sprint Developed**: 2
+
+### BQ 4.3
+**Question**: What is the trend behind the average duration per session in the last month?  
+**Relevance**: Understanding trends in session duration helps in assessing engagement levels and the impact of recent updates, guiding future improvements to maximize user retention and monetization.  
+**Type Justification**: This is a Type 4 question because it tracks user engagement trends, which are crucial for evaluating the app's performance and optimizing monetization strategies.  
+**Sprint Developed**: 3
+
+### BQ 4.4
+**Question**: What is the change in the distribution of visited pages within the last month?  
+**Relevance**: Analyzing changes in page visits helps in understanding user interests and optimizing content placement and navigation, enhancing user experience and monetization potential.  
+**Type Justification**: This question is categorized under Type 4 as it focuses on user engagement metrics to inform content strategy and monetization efforts.  
+**Sprint Developed**: 4
+
+## Type 5: Cross-category
+
+### BQ 2.1 (Also Type 4)
+**Question**: Which university majors spend the most time per scheduled meeting?  
+**Relevance**: This insight can help tailor features and resources to specific majors, improving their user experience by understanding their unique needs and usage patterns. Additionally, it can inform targeted advertising and premium offerings for high-engagement majors.  
+**Type Justification**: This question is both Type 2 and Type 4 because it aims to enhance user experience by understanding usage patterns and leveraging these insights for monetization through targeted ads or premium content.  
+**Sprint Developed**: 2
+
+### BQ 2.2 (Also Type 4)
+**Question**: At which times and days of the week do users schedule the most meetings?  
+**Relevance**: Identifying peak times for meetings can help in optimizing app performance during these periods and ensuring that the app can handle high traffic efficiently. Additionally, understanding these patterns can guide the placement of ads or promotions during high-usage periods.  
+**Type Justification**: This question falls under both Type 2 and Type 4 as it seeks to enhance user experience through understanding scheduling patterns and leveraging these insights for monetization.  
+**Sprint Developed**: 2
+
+### BQ 2.4 (Also Type 4)
+**Question**: Which university buildings ranked the best during last week meetings?  
+**Relevance**: Identifying top-ranked buildings can help in promoting these locations to other users and understanding what features or characteristics make them popular. Additionally, these insights can guide advertising and sponsorship opportunities within these popular locations.  
+**Type Justification**: This question is both Type 2 and Type 4 as it aims to improve user satisfaction by highlighting successful meeting locations and exploring monetization opportunities through promotions and sponsorships.  
+**Sprint Developed**: 2
+
+### BQ 3.1 (Also Type 4)
+**Question**: Which cities do users log-in from the most?  
+**Relevance**: Understanding the geographic distribution of users helps in tailoring features, marketing efforts, and support to those regions, improving user satisfaction and engagement. Additionally, it can guide regional marketing and monetization strategies.  
+**Type Justification**: This is both Type 3 and Type 4 because it analyzes feature usage based on user location, providing insights for targeted improvements and monetization strategies.  
+**Sprint Developed**: 3
+
+### BQ 3.2 (Also Type 4)
+**Question**: How many unique users have we reached so far?  
+**Relevance**: Knowing the number of unique users helps in understanding the app's reach and growth, informing marketing and development strategies. Additionally, it aids in evaluating the app's market penetration and potential for monetization.  
+**Type Justification**: This question falls under both Type 3 and Type 4 as it focuses on metrics related to user engagement and reach, critical for evaluating the app's performance and monetization potential.  
+**Sprint Developed**: 3
+
+### BQ 3.3 (Also Type 4)
+**Question**: What is the average number of days that users have been using the app?  
+**Relevance**: Understanding user retention helps in evaluating long-term engagement and identifying areas for improvement to keep users active. Additionally, it provides insights into user loyalty and potential for monetization through long-term engagement.  
+**Type Justification**: This is both Type 3 and Type 4 because it delves into usage duration metrics to assess and enhance user engagement and inform monetization strategies.  
+**Sprint Developed**: 4
+
+### BQ 3.4 (Also Type 4)
+**Question**: How many user events have we captured within the app over time?  
+**Relevance**: Tracking user events helps in understanding engagement and usage patterns, informing future development and feature enhancements. Additionally, it provides data for targeted marketing and monetization strategies.  
+**Type Justification**: This question is both Type 3 and Type 4 as it focuses on the accumulation of usage data to evaluate and improve user engagement and inform monetization strategies.  
+**Sprint Developed**: 4
+
+### BQ 4.1 (Also Type 3)
+**Question**: How much time do users spend in UniSchedule per session?  
+**Relevance**: This helps in understanding user engagement, identifying opportunities to enhance session duration, and potentially increasing monetization through ads or premium features. Additionally, it provides insights into how users interact with the app.  
+**Type Justification**: This is both Type 4 and Type 3 because it relates to monetization by analyzing user engagement and session duration and understanding feature usage.  
+**Sprint Developed**: 2
+
+### BQ 4.2 (Also Type 3)
+**Question**: Which views do users spend the most time in?  
+**Relevance**: Identifying the most engaging views can guide feature improvements, content placement, and advertising strategies to maximize user interaction and monetization opportunities. Additionally, it helps in understanding how users navigate the app.  
+**Type Justification**: This question falls under both Type 4 and Type 3 as it focuses on user engagement metrics that can inform monetization strategies and feature usage analysis.  
+**Sprint Developed**: 2
+
+### BQ 4.3 (Also Type 3)
+**Question**: What is the trend behind the average duration per session in the last month?  
+**Relevance**: Understanding trends in session duration helps in assessing engagement levels and the impact of recent updates, guiding future improvements to maximize user retention and monetization. Additionally, it provides insights into how changes in the app affect user behavior.  
+**Type Justification**: This is both Type 4 and Type 3 because it tracks user engagement trends for monetization analysis and provides insights into feature usage patterns.  
+**Sprint Developed**: 3
+
+### BQ 4.4 (Also Type 3)
+**Question**: What is the change in the distribution of visited pages within the last month?  
+**Relevance**: Analyzing changes in page visits helps in understanding user interests and optimizing content placement and navigation, enhancing user experience and monetization potential. Additionally, it provides insights into user navigation and engagement patterns.  
+**Type Justification**: This question is both Type 4 and Type 3 as it focuses on user engagement metrics to inform content strategy and monetization efforts, and feature usage analysis.  
+**Sprint Developed**: 4
 
 # Implemented Eventual Connectivity Strategies
 
