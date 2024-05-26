@@ -202,7 +202,7 @@ Our eventual connectivity strategies includes several key components to ensure a
 
 * **Local Storage for Notifications**: Notifications are stored in local storage using Hive. This ensures that users can access their notifications even when offline. New notifications received while offline are saved locally and displayed the next time the app is opened.
 
-**Related:** [Flutter#146](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/146), [Flutter#151](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/151)
+**Related:** [Flutter#146](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/146) - [Flutter#151](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/151)
 
 https://github.com/ISIS3510-202410-Team-13/Flutter/assets/78111224/80f069dc-5aca-4f5e-84f0-47fd6575697c
 
