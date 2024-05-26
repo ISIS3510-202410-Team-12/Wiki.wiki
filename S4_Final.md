@@ -327,6 +327,11 @@ The caching strategy we implemented in Sprint 4 involves storing images and text
 **Related:** [Flutter#149](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/149)
 
 
+https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/f84f785b-c971-4a4c-890b-8996eef082fa
+
+
+
+
 # Ethics Video
 # Sprint 4 Contributions
 ## David Santiago Ortiz
