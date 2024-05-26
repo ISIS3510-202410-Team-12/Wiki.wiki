@@ -221,9 +221,14 @@ Our eventual connectivity strategies in Sprint 4 include several key components 
 
 * **Notification Handling**: When the device is offline, a special connectivity notification is displayed at the top of the notification list, informing the user about the lack of internet connection and its potential impact on missing new notifications. This is implemented through the `ConnectivityNotification` class and integrated within the notifications view.
 
+* **Chat Handling**: When the device is offline, a special connectivity notification is displayed at the top of the Chat list, informing the user about the lack of internet connection and its potential impact on missing new messages. This is implemented through the `ConnectivityNotification` class and integrated within the Chat view.
+
 * **Group Creation**: In the group creation functionality, we now preemptively check the internet connection before allowing the user to proceed with creating a group. If there is no internet connection, the option to create a group is disabled. Additionally, the button undergoes a visual transformation—changing its color and text—to clearly indicate to the user that group creation requires an internet connection. This preemptive check is crucial as creating a group involves multiple database operations that could impact several users, thereby necessitating reliable connectivity to ensure data consistency and prevent potential conflicts.
 
 * **Local Storage for Notifications**: Notifications are stored in local storage using Hive. This ensures that users can access their notifications even when offline. New notifications received while offline are saved locally and displayed the next time the app is opened.
+
+* **Local Storage for Chats**: Chats information is stored in local storage using Hive. This ensures that users can access their messages even when offline. New messages received while offline are saved locally and displayed the next time the app is opened.
+
 
 **Related:** [Flutter#146](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/146) - [Flutter#151](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/151)
 
@@ -239,6 +244,8 @@ https://github.com/ISIS3510-202410-Team-13/Flutter/assets/69651671/647d0867-fd2b
 In our application, implementing local storage strategies is crucial for enhancing offline functionality and providing a seamless user experience, even in the absence of an internet connection. Here’s a detailed breakdown of our local storage implementation for Sprint 4:
 
 * **Notifications**: Notifications are stored locally using Hive. This allows users to access their notifications offline. When the device regains connectivity, any new notifications are synchronized and displayed.
+
+* **Chat**: Chats are stored locally using Hive. The chat messages, participants information and last typed text are included in the Hive Box. This allows users to read their chats offline. Users can not send new messages while offline, but are promptly notified as soon as connectivity comes back and all the new data is fetched from the database.
 
 * **Efficiency and Performance**: Accessing data from local storage is significantly faster than fetching it over the internet. This leads to quicker load times and a smoother user experience.
 
@@ -257,7 +264,7 @@ https://github.com/ISIS3510-202410-Team-13/Flutter/assets/78111224/b97ca199-e98b
 
 > Check out the strategies we implemented in previous sprints [here](https://github.com/ISIS3510-202410-Team-13/Wiki/wiki/S3_Final#implemented-multi-threading-strategy)!
 
-In this Sprint, we further enhanced our multi-threading approach by introducing a dedicated "Background Thread" for various services within our application. This thread continuously monitors external events, ensuring immediate interaction within the app without disrupting ongoing user activities. A key implementation includes a background thread that remains vigilant for external notifications, such as the launch of new features. When such events occur, the application is promptly notified, allowing for seamless communication to the user. This strategy ensures that our application can handle these notifications efficiently without blocking the main thread, thus maintaining a smooth and responsive user experience.
+In this Sprint, we further enhanced our multi-threading approach by introducing a dedicated "Background Thread" for various services within our application. This thread continuously monitors external events, ensuring immediate interaction within the app without disrupting ongoing user activities. A key implementation includes a background thread that remains vigilant for external notifications, such as the launch of new features. When such events occur, the application is promptly notified, allowing for seamless communication to the user. Likewise, our Chat features use Streams to update themselves based on changes detected in Firestore documents automatically. This strategy ensures that our application can handle these events efficiently without blocking the main thread, thus maintaining a smooth and responsive user experience.
 
 Related: [Flutter#142](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/142) 
 
@@ -268,15 +275,15 @@ https://github.com/ISIS3510-202410-Team-13/Flutter/assets/69651671/c2c3ce6c-da7c
 
 > Check out the strategies we implemented in previous sprints [here](https://github.com/ISIS3510-202410-Team-13/Wiki/wiki/S3_Final#implemented-caching-strategies)!
 
-The caching strategy we implemented in Sprint 4 involves storing images in notifications to enhance application performance and support eventual connectivity. Here’s a detailed breakdown:
+The caching strategy we implemented in Sprint 4 involves storing images and text in notifications and chats to enhance application performance and support eventual connectivity. Here’s a detailed breakdown:
 
-* **Image Caching**: We integrated the `cached_network_image` package to cache images used in notifications. This ensures that images are loaded quickly and are available even when the device is offline.
+* **Image Caching**: We integrated the `cached_network_image` package to cache images used in notifications and chats. This ensures that images are loaded quickly and are available even when the device is offline.
   
 * **Performance Improvement**: Caching images reduces the load on the network and accelerates image rendering, providing a better user experience.
 
-* **Offline Support**: Cached images are available when the device is offline, ensuring that the notifications view remains functional and visually complete.
+* **Offline Support**: Cached images are available when the device is offline, ensuring that the notifications and chat views remain functional and visually complete.
 
-
+* **Cache typed text in Chat**: To enhance UX, we cache the text typed by the user on each different chat it has. This way, even if the app closes unexpectedly or the user loses connectivity, it can stay calmed knowing that the app will remember its message the next time it opens the app.
 
 **Related:** [Flutter#149](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/149)
 
