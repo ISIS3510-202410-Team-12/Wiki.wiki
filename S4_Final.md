@@ -216,12 +216,12 @@ This new feature enables seamless communication between users within the UniSche
 
 ## Type 1 (Crashlytics and Telemetry)
 
-- (Sprint 3) **BQ 1.1**: What are the most reported bugs in UniSchedule?
+- (Sprint 2) **BQ 1.1**: What are the most reported bugs in UniSchedule?
 - (Sprint 3) **BQ 1.2**: Which manufacturers report the most amount of bugs?
 - (Sprint 3) **BQ 1.3**: Which Operative Systems report the most amount of bugs?
 - (Sprint 3) **BQ 1.4**: Which device models report the most amount of bugs?
-- (Sprint 3) **BQ 1.5**: Which versions of UniSchedule app report the most bugs?
-- (Sprint 3) **BQ 1.6**: What is the trend behind the amount of bugs reported during the last week?
+- (Sprint 4) **BQ 1.5**: Which versions of UniSchedule app report the most bugs?
+- (Sprint 4) **BQ 1.6**: What is the trend behind the amount of bugs reported during the last week?
 
 ## Type 2 (User Experience)
 
@@ -231,24 +231,24 @@ This new feature enables seamless communication between users within the UniSche
 - (Sprint 2) **BQ 2.4**: Which university buildings ranked the best during last week meetings? _* (Also Type 4)_
 - (Sprint 2) **BQ 2.5**: What is the average availability score per building during the last week?
 - (Sprint 2) **BQ 2.6**: What is the distribution of user-provided ratings within the app?
-- (Sprint 2) **BQ 2.7**: What is the average satisfaction of each type of user?
-- (Sprint 2) **BQ 2.8**: How has the user satisfaction score changed over time?
+- (Sprint 3) **BQ 2.7**: What is the average satisfaction of each type of user?
+- (Sprint 3) **BQ 2.8**: How has the user satisfaction score changed over time?
 - (Sprint 3) **BQ 2.9**: How do users rate the place recommendations service?
-- (Sprint 3) **BQ 2.10**: Which on-campus buildings did users rate the best for available spaces? _* (Also Type 4)_
+- (Sprint 4) **BQ 2.10**: Which on-campus buildings did users rate the best for available spaces? _* (Also Type 4)_
 
 ## Type 3 (Feature Usage)
 
 - (Sprint 3) **BQ 3.1**: Which cities do users log-in from the most? _* (Also Type 4)_
 - (Sprint 3) **BQ 3.2**: How many unique users have we reached so far? _* (Also Type 4)_
-- (Sprint 3) **BQ 3.3**: What is the average number of days that users have been using the app? _* (Also Type 4)_
-- (Sprint 3) **BQ 3.4**: How many user events have we captured within the app over time? _* (Also Type 4)_
+- (Sprint 4) **BQ 3.3**: What is the average number of days that users have been using the app? _* (Also Type 4)_
+- (Sprint 4) **BQ 3.4**: How many user events have we captured within the app over time? _* (Also Type 4)_
 
 ## Type 4 (Monetization)
 
 - (Sprint 2) **BQ 4.1**: How much time do users spent in UniSchedule per session? _* (Also Type 3)_
 - (Sprint 2) **BQ 4.2**: Which views do users spent the most time in? _* (Also Type 3)_
 - (Sprint 3) **BQ 4.3**: What is the trend behind the average duration per session in the last month? _* (Also Type 3)_
-- (Sprint 3) **BQ 4.4**: What is change in the distribution of visited pages within the last month? _* (Also Type 3)_
+- (Sprint 4) **BQ 4.4**: What is change in the distribution of visited pages within the last month? _* (Also Type 3)_
 
 # Implemented Eventual Connectivity Strategies
 
