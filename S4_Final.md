@@ -191,10 +191,59 @@ https://github.com/ISIS3510-202410-Team-13/Flutter/assets/78111224/5c9c736f-f905
 ## Sprint 2
 ## Sprint 3
 ## Sprint 4
-# Eventual Connectivity Strategies
-# Local Storage Strategies
-# Multi-Threading Strategies
-# Caching Strategies
+
+# Implemented Eventual Connectivity Strategies
+
+Our eventual connectivity strategies includes several key components to ensure a seamless user experience, even in offline scenarios:
+
+* **Notification Handling**: When the device is offline, a special connectivity notification is displayed at the top of the notification list, informing the user about the lack of internet connection and its potential impact on missing new notifications. This is implemented through the `ConnectivityNotification` class and integrated within the notifications view.
+
+* **Local Storage for Notifications**: Notifications are stored in local storage using Hive. This ensures that users can access their notifications even when offline. New notifications received while offline are saved locally and displayed the next time the app is opened.
+
+**Related:** [Flutter#146](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/146) 
+
+
+https://github.com/ISIS3510-202410-Team-13/Flutter/assets/78111224/80f069dc-5aca-4f5e-84f0-47fd6575697c
+
+# Implemented Local Storage Strategies
+
+In our application, implementing local storage strategies is crucial for enhancing offline functionality and providing a seamless user experience, even in the absence of an internet connection. Here’s a detailed breakdown of our local storage implementation:
+
+* **Notifications**: Notifications are stored locally using Hive. This allows users to access their notifications offline. When the device regains connectivity, any new notifications are synchronized and displayed.
+
+* **Efficiency and Performance**: Accessing data from local storage is significantly faster than fetching it over the internet. This leads to quicker load times and a smoother user experience.
+
+* **Reliability and Data Integrity**: Users can rely on the app to function effectively even when offline. By syncing data whenever an internet connection is available, we ensure that the user's information remains up-to-date.
+
+#### **Advantages of This Approach:**
+1. **Enhanced Performance**: Accessing data from local storage is significantly faster than fetching it over the internet, leading to quicker load times and a smoother user experience.
+2. **Reliability**: Users can rely on the app to function effectively even when they are offline, which is crucial for mobile applications where constant connectivity cannot be guaranteed.
+3. **Data Integrity**: By syncing data whenever the internet connection is available, we ensure that the user's information remains up-to-date across all devices.
+
+**Related:** [Flutter#144](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/144) 
+
+https://github.com/ISIS3510-202410-Team-13/Flutter/assets/78111224/b97ca199-e98b-45f5-b397-804de19dcdf4
+
+# Implemented Multithreading Strategies
+
+# Implemented Caching Strategies
+
+The caching strategy we implemented involves storing images in notifications to enhance application performance and support eventual connectivity. Here’s a detailed breakdown:
+
+* **Image Caching**: We integrated the `cached_network_image` package to cache images used in notifications. This ensures that images are loaded quickly and are available even when the device is offline.
+  
+* **Performance Improvement**: Caching images reduces the load on the network and accelerates image rendering, providing a better user experience.
+
+* **Offline Support**: Cached images are available when the device is offline, ensuring that the notifications view remains functional and visually complete.
+
+#### **Advantages of This Approach:**
+1. **Performance**: Significantly improves image loading times by fetching images from the local cache instead of the network.
+2. **User Experience**: Provides a seamless experience with fast-loading images, even in offline mode.
+3. **Efficiency**: Reduces network calls, thereby saving bandwidth and improving the app’s responsiveness.
+
+**Related:** [Flutter#149](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/149)
+
+
 # Ethics Video
 # Sprint 4 Contributions
 ## David Santiago Ortiz
