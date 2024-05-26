@@ -187,6 +187,24 @@ https://github.com/ISIS3510-202410-Team-13/Flutter/assets/78111224/5c9c736f-f905
 
 
 ## Sprint 4
+
+1. **Group Creation**
+
+lineas
+
+
+**Related:** [Flutter#148](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/148)
+
+https://github.com/ISIS3510-202410-Team-13/Flutter/assets/69651671/7ae3d425-a2ed-47f3-ae5d-1c6d9fedae1a
+
+2. **Notification broadcasting**
+
+lineas
+
+**Related:** [Flutter#142](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/142)
+
+https://github.com/ISIS3510-202410-Team-13/Flutter/assets/69651671/c2c3ce6c-da7c-464f-925e-c8df901bb2bc
+
 # Business Questions (BQs)
 ## Sprint 2
 ## Sprint 3
