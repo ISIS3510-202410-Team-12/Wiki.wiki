@@ -214,8 +214,6 @@ https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/2c588a1f-3e14-46
 
 > We have re-numbered the BQs according to the final Analytics Dashboard. Some were also slightly modified to reflect the things we learned in the process, including which insights would be the most relevant to learn from our users!
 
-> We mark with * the BQs that we classified as Type 5, which means that they can belong to more than one category.
-
 ## Type 1: Crashlytics and Telemetry
 
 ### BQ 1.1
@@ -340,9 +338,7 @@ https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/2c588a1f-3e14-46
 **Question**: How many user events have we captured within the app over time?  
 **Relevance**: Tracking user events helps in understanding engagement and usage patterns, informing future development and feature enhancements.  
 **Type Justification**: This question is categorized under Type 3 as it focuses on the accumulation of usage data to evaluate and improve user engagement.  
-**Sprint Developed**
-
-: 4
+**Sprint Developed**: 4
 
 ## Type 4: Monetization
 
@@ -371,6 +367,8 @@ https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/2c588a1f-3e14-46
 **Sprint Developed**: 4
 
 ## Type 5: Cross-category
+
+> Here we highlight the BQs that we classified as Type 5, which means that they can belong to more than one category. Notice we mentioned them previously because we followed the structure of the Analytics Pipeline; however, we also included them in this special section to differentiate them from the rest.
 
 ### BQ 2.1 (Also Type 4)
 **Question**: Which university majors spend the most time per scheduled meeting?  
