@@ -208,6 +208,8 @@ This new feature enables seamless communication between users within the UniSche
 
 **Related** [Flutter#152](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/152) - [Flutter#153](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/153) - [Flutter#154](https://github.com/ISIS3510-202410-Team-13/Flutter/pull/154)
 
+https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/2c588a1f-3e14-4677-8a13-01b57e818661
+
 # Business Questions (BQs)
 
 > We have re-numbered the BQs according to the final Analytics Dashboard. Some were also slightly modified to reflect the things we learned in the process, including which insights would be the most relevant to learn from our users!
