@@ -569,6 +569,8 @@ https://github.com/ISIS3510-202410-Team-13/Wiki/assets/68788933/f84f785b-c971-4a
 
 
 # Ethics Video
+
+[Ethics Video Sprint 4](https://youtu.be/iG4vrSW6yY4)
 # Sprint 4 Contributions
 ## David Santiago Ortiz
 
